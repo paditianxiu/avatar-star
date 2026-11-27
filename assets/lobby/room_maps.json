@@ -1,0 +1,226 @@
+{
+  "random": {
+    "id": "random",
+    "name": "随机地图",
+    "preview": "res://assets/lobby/skinc_smallmap_level_random.png"
+  },
+  "modes": {
+    "team": [
+      {
+        "id": "level11",
+        "name": "钟楼小镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level11.png"
+      },
+      {
+        "id": "level8",
+        "name": "破风古镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level8.png"
+      },
+      {
+        "id": "level12",
+        "name": "夜晚古镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level12.png"
+      },
+      {
+        "id": "level13",
+        "name": "爱琴海角",
+        "preview": "res://assets/lobby/skinc_smallmap_level13.png"
+      },
+      {
+        "id": "level17",
+        "name": "异星战场",
+        "preview": "res://assets/lobby/skinc_smallmap_level17.png"
+      },
+      {
+        "id": "level3",
+        "name": "山顶古镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level3.png"
+      },
+      {
+        "id": "level6",
+        "name": "沉船小岛",
+        "preview": "res://assets/lobby/skinc_smallmap_level6.png"
+      },
+      {
+        "id": "level9",
+        "name": "英雄遗迹",
+        "preview": "res://assets/lobby/skinc_smallmap_level9.png"
+      },
+      {
+        "id": "level24",
+        "name": "复活矿场",
+        "preview": "res://assets/lobby/skinc_smallmap_level24.png"
+      },
+      {
+        "id": "level27",
+        "name": "爱琴庭院",
+        "preview": "res://assets/lobby/skinc_smallmap_level27.png"
+      },
+      {
+        "id": "level29",
+        "name": "圣诞钟楼",
+        "preview": "res://assets/lobby/skinc_smallmap_level29.png"
+      },
+      {
+        "id": "level30",
+        "name": "春节古镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level30.png"
+      },
+      {
+        "id": "level31",
+        "name": "异星工厂",
+        "preview": "res://assets/lobby/skinc_smallmap_level31.png"
+      },
+      {
+        "id": "level37",
+        "name": "爱琴广场",
+        "preview": "res://assets/lobby/skinc_smallmap_level37.png"
+      }
+    ],
+    "point": [
+      {
+        "id": "level1",
+        "name": "钟楼小镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level1.png"
+      },
+      {
+        "id": "level2",
+        "name": "英雄遗迹",
+        "preview": "res://assets/lobby/skinc_smallmap_level2.png"
+      },
+      {
+        "id": "level10",
+        "name": "夜晚古镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level10.png"
+      },
+      {
+        "id": "level21",
+        "name": "爱琴海角",
+        "preview": "res://assets/lobby/skinc_smallmap_level21.png"
+      },
+      {
+        "id": "level22",
+        "name": "异星战场",
+        "preview": "res://assets/lobby/skinc_smallmap_level22.png"
+      },
+      {
+        "id": "level25",
+        "name": "复活神像",
+        "preview": "res://assets/lobby/skinc_smallmap_level25.png"
+      },
+      {
+        "id": "level28",
+        "name": "圣诞钟楼",
+        "preview": "res://assets/lobby/skinc_smallmap_level28.png"
+      },
+      {
+        "id": "level36",
+        "name": "爱琴广场",
+        "preview": "res://assets/lobby/skinc_smallmap_level36.png"
+      }
+    ],
+    "flag": [
+      {
+        "id": "level5",
+        "name": "山顶古镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level5.png"
+      },
+      {
+        "id": "level7",
+        "name": "沉船小岛",
+        "preview": "res://assets/lobby/skinc_smallmap_level7.png"
+      },
+      {
+        "id": "level16",
+        "name": "爱琴集市",
+        "preview": "res://assets/lobby/skinc_smallmap_level16.png"
+      },
+      {
+        "id": "level18",
+        "name": "异星公路",
+        "preview": "res://assets/lobby/skinc_smallmap_level18.png"
+      },
+      {
+        "id": "level26",
+        "name": "小镇危机",
+        "preview": "res://assets/lobby/skinc_smallmap_level26.png"
+      },
+      {
+        "id": "level32",
+        "name": "荷塘古镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level32.png"
+      },
+      {
+        "id": "level33",
+        "name": "爱琴广场",
+        "preview": "res://assets/lobby/skinc_smallmap_level33.png"
+      },
+      {
+        "id": "level34",
+        "name": "复活群岛",
+        "preview": "res://assets/lobby/skinc_smallmap_level34.png"
+      }
+    ],
+    "treasure": [
+      {
+        "id": "level14",
+        "name": "爱琴小巷",
+        "preview": "res://assets/lobby/skinc_smallmap_level14.png"
+      },
+      {
+        "id": "level19",
+        "name": "异星宝藏",
+        "preview": "res://assets/lobby/skinc_smallmap_level19.png"
+      },
+      {
+        "id": "level20",
+        "name": "龙脉宝穴",
+        "preview": "res://assets/lobby/skinc_smallmap_level20.png"
+      },
+      {
+        "id": "level23",
+        "name": "公爵宝藏",
+        "preview": "res://assets/lobby/skinc_smallmap_level23.png"
+      },
+      {
+        "id": "level35",
+        "name": "复活宝岛",
+        "preview": "res://assets/lobby/skinc_smallmap_level35.png"
+      }
+    ],
+    "elimination": [
+      {
+        "id": "level40",
+        "name": "曙光小镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level40.png"
+      },
+      {
+        "id": "level41",
+        "name": "钟楼小镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level41.png"
+      },
+      {
+        "id": "level42",
+        "name": "爱琴广场",
+        "preview": "res://assets/lobby/skinc_smallmap_level42.png"
+      },
+      {
+        "id": "level1004",
+        "name": "能源矿山高地",
+        "preview": "res://assets/lobby/skinc_smallmap_level1004.png"
+      },
+      {
+        "id": "level1005",
+        "name": "能源矿山中心",
+        "preview": "res://assets/lobby/skinc_smallmap_level1005.png"
+      }
+    ],
+    "bomb": [
+      {
+        "id": "level45",
+        "name": "湖畔小镇",
+        "preview": "res://assets/lobby/skinc_smallmap_level45.png"
+      }
+    ]
+  }
+}

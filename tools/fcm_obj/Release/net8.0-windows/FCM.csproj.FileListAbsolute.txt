@@ -1,0 +1,14 @@
+C:\Users\padi\Documents\avatar-star\tools\fcm_build\FCM.exe
+C:\Users\padi\Documents\avatar-star\tools\fcm_build\FCM.deps.json
+C:\Users\padi\Documents\avatar-star\tools\fcm_build\FCM.runtimeconfig.json
+C:\Users\padi\Documents\avatar-star\tools\fcm_build\FCM.dll
+C:\Users\padi\Documents\avatar-star\tools\fcm_build\FCM.pdb
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\FCM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\FCM.AssemblyInfoInputs.cache
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\FCM.AssemblyInfo.cs
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\FCM.csproj.CoreCompileInputs.cache
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\FCM.dll
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\refint\FCM.dll
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\FCM.pdb
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\FCM.genruntimeconfig.cache
+C:\Users\padi\Documents\avatar-star\tools\fcm_obj\Release\net8.0-windows\ref\FCM.dll

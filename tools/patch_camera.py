@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path(r'C:\Users\padi\Documents\avatar-star\scripts\character_creation.gd')
+t=p.read_text(encoding='utf-8')
+t=t.replace('viewport_container.position = Vector2(305, 68)', 'viewport_container.position = Vector2(195, 62)')
+t=t.replace('\tvar camera := Camera3D.new()\n\tcamera.projection = Camera3D.PROJECTION_ORTHOGONAL\n\tcamera.size = 2.2\n\tcamera.position = Vector3(0, 1.68, 3.4)\n\tcamera.current = true\n\tviewport.add_child(camera)\n\tcamera.look_at(Vector3(0, 1.68, 0), Vector3.UP)', '\tvar camera := Camera3D.new()\n\tcamera.projection = Camera3D.PROJECTION_PERSPECTIVE\n\tcamera.fov = 24.0\n\tcamera.position = Vector3(0, 0.92, 4.0)\n\tcamera.current = true\n\tviewport.add_child(camera)\n\tcamera.look_at(Vector3(0, 0.82, 0), Vector3.UP)')
+t=t.replace('avatar_preview.position.x = 0.04', 'avatar_preview.position.x = 0.0')
+t=t.replace('viewport_container.position.y = 92.0', 'viewport_container.position.y = 82.0')
+t=t.replace('page_tween.tween_property(viewport_container, "position:y", 68.0, 0.58)', 'page_tween.tween_property(viewport_container, "position:y", 62.0, 0.58)')
+p.write_text(t,encoding='utf-8')
+print('camera updated')

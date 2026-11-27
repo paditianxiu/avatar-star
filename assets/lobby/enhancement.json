@@ -1,0 +1,16 @@
+{
+  "max_level": 20,
+  "gold_cost": 3000,
+  "materials": {"wim_steel": 3, "wim_composite": 3},
+  "base_experience": 120,
+  "same_weapon_multiplier": 2,
+  "booster_id": "intensify_luck",
+  "booster_quantity": 2,
+  "booster_multiplier": 2,
+  "converter_id": "intensify_translation",
+  "converter_quantity": 1,
+  "inherit_ratio": 0.25,
+  "damage_percent_per_level": 5,
+  "experience_per_level": [40, 80, 160, 280, 440, 640, 920, 1280, 1760, 2360, 3120, 4080, 5240, 6320, 14960, 18000, 22000, 28000, 36000, 48000],
+  "purchases": {"intensify_luck": {"gold": 1000, "quantity": 2}, "intensify_translation": {"gold": 1500, "quantity": 1}}
+}

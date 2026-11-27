@@ -1,0 +1,2906 @@
+[
+  {
+    "id": "smg_01",
+    "family": "smg",
+    "name": "冲锋枪 · 01",
+    "icon": "res://assets/lobby/weapons/smg_01.png"
+  },
+  {
+    "id": "smg_02",
+    "family": "smg",
+    "name": "冲锋枪 · 02",
+    "icon": "res://assets/lobby/weapons/smg_02.png"
+  },
+  {
+    "id": "smg_03",
+    "family": "smg",
+    "name": "冲锋枪 · 03",
+    "icon": "res://assets/lobby/weapons/smg_03.png"
+  },
+  {
+    "id": "smg_04",
+    "family": "smg",
+    "name": "冲锋枪 · 04",
+    "icon": "res://assets/lobby/weapons/smg_04.png"
+  },
+  {
+    "id": "smg_05",
+    "family": "smg",
+    "name": "冲锋枪 · 05",
+    "icon": "res://assets/lobby/weapons/smg_05.png"
+  },
+  {
+    "id": "smg_06",
+    "family": "smg",
+    "name": "冲锋枪 · 06",
+    "icon": "res://assets/lobby/weapons/smg_06.png"
+  },
+  {
+    "id": "smg_07",
+    "family": "smg",
+    "name": "冲锋枪 · 07",
+    "icon": "res://assets/lobby/weapons/smg_07.png"
+  },
+  {
+    "id": "smg_08",
+    "family": "smg",
+    "name": "冲锋枪 · 08",
+    "icon": "res://assets/lobby/weapons/smg_08.png"
+  },
+  {
+    "id": "smg_09",
+    "family": "smg",
+    "name": "冲锋枪 · 09",
+    "icon": "res://assets/lobby/weapons/smg_09.png"
+  },
+  {
+    "id": "smg_10",
+    "family": "smg",
+    "name": "冲锋枪 · 10",
+    "icon": "res://assets/lobby/weapons/smg_10.png"
+  },
+  {
+    "id": "smg_11",
+    "family": "smg",
+    "name": "冲锋枪 · 11",
+    "icon": "res://assets/lobby/weapons/smg_11.png"
+  },
+  {
+    "id": "smg_12",
+    "family": "smg",
+    "name": "冲锋枪 · 12",
+    "icon": "res://assets/lobby/weapons/smg_12.png"
+  },
+  {
+    "id": "smg_13",
+    "family": "smg",
+    "name": "冲锋枪 · 13",
+    "icon": "res://assets/lobby/weapons/smg_13.png"
+  },
+  {
+    "id": "smg_14",
+    "family": "smg",
+    "name": "冲锋枪 · 14",
+    "icon": "res://assets/lobby/weapons/smg_14.png"
+  },
+  {
+    "id": "smg_15",
+    "family": "smg",
+    "name": "冲锋枪 · 15",
+    "icon": "res://assets/lobby/weapons/smg_15.png"
+  },
+  {
+    "id": "smg_16",
+    "family": "smg",
+    "name": "冲锋枪 · 16",
+    "icon": "res://assets/lobby/weapons/smg_16.png"
+  },
+  {
+    "id": "smg_17",
+    "family": "smg",
+    "name": "冲锋枪 · 17",
+    "icon": "res://assets/lobby/weapons/smg_17.png"
+  },
+  {
+    "id": "smg_20",
+    "family": "smg",
+    "name": "冲锋枪 · 20",
+    "icon": "res://assets/lobby/weapons/smg_20.png"
+  },
+  {
+    "id": "smg_21",
+    "family": "smg",
+    "name": "冲锋枪 · 21",
+    "icon": "res://assets/lobby/weapons/smg_21.png"
+  },
+  {
+    "id": "smg_22",
+    "family": "smg",
+    "name": "冲锋枪 · 22",
+    "icon": "res://assets/lobby/weapons/smg_22.png"
+  },
+  {
+    "id": "smg_23",
+    "family": "smg",
+    "name": "冲锋枪 · 23",
+    "icon": "res://assets/lobby/weapons/smg_23.png"
+  },
+  {
+    "id": "smg_24",
+    "family": "smg",
+    "name": "冲锋枪 · 24",
+    "icon": "res://assets/lobby/weapons/smg_24.png"
+  },
+  {
+    "id": "smg_26",
+    "family": "smg",
+    "name": "冲锋枪 · 26",
+    "icon": "res://assets/lobby/weapons/smg_26.png"
+  },
+  {
+    "id": "smg_27",
+    "family": "smg",
+    "name": "冲锋枪 · 27",
+    "icon": "res://assets/lobby/weapons/smg_27.png"
+  },
+  {
+    "id": "smg_28",
+    "family": "smg",
+    "name": "冲锋枪 · 28",
+    "icon": "res://assets/lobby/weapons/smg_28.png"
+  },
+  {
+    "id": "smg_29",
+    "family": "smg",
+    "name": "冲锋枪 · 29",
+    "icon": "res://assets/lobby/weapons/smg_29.png"
+  },
+  {
+    "id": "smg_30",
+    "family": "smg",
+    "name": "冲锋枪 · 30",
+    "icon": "res://assets/lobby/weapons/smg_30.png"
+  },
+  {
+    "id": "smg_31",
+    "family": "smg",
+    "name": "冲锋枪 · 31",
+    "icon": "res://assets/lobby/weapons/smg_31.png"
+  },
+  {
+    "id": "smg_32",
+    "family": "smg",
+    "name": "冲锋枪 · 32",
+    "icon": "res://assets/lobby/weapons/smg_32.png"
+  },
+  {
+    "id": "smg_33",
+    "family": "smg",
+    "name": "冲锋枪 · 33",
+    "icon": "res://assets/lobby/weapons/smg_33.png"
+  },
+  {
+    "id": "smg_34",
+    "family": "smg",
+    "name": "冲锋枪 · 34",
+    "icon": "res://assets/lobby/weapons/smg_34.png"
+  },
+  {
+    "id": "smg_36",
+    "family": "smg",
+    "name": "冲锋枪 · 36",
+    "icon": "res://assets/lobby/weapons/smg_36.png"
+  },
+  {
+    "id": "smg_38",
+    "family": "smg",
+    "name": "冲锋枪 · 38",
+    "icon": "res://assets/lobby/weapons/smg_38.png"
+  },
+  {
+    "id": "smg_39",
+    "family": "smg",
+    "name": "冲锋枪 · 39",
+    "icon": "res://assets/lobby/weapons/smg_39.png"
+  },
+  {
+    "id": "smg_40",
+    "family": "smg",
+    "name": "冲锋枪 · 40",
+    "icon": "res://assets/lobby/weapons/smg_40.png"
+  },
+  {
+    "id": "smg_41",
+    "family": "smg",
+    "name": "冲锋枪 · 41",
+    "icon": "res://assets/lobby/weapons/smg_41.png"
+  },
+  {
+    "id": "smg_42",
+    "family": "smg",
+    "name": "冲锋枪 · 42",
+    "icon": "res://assets/lobby/weapons/smg_42.png"
+  },
+  {
+    "id": "smg_44",
+    "family": "smg",
+    "name": "冲锋枪 · 44",
+    "icon": "res://assets/lobby/weapons/smg_44.png"
+  },
+  {
+    "id": "smg_45",
+    "family": "smg",
+    "name": "冲锋枪 · 45",
+    "icon": "res://assets/lobby/weapons/smg_45.png"
+  },
+  {
+    "id": "smg_46",
+    "family": "smg",
+    "name": "冲锋枪 · 46",
+    "icon": "res://assets/lobby/weapons/smg_46.png"
+  },
+  {
+    "id": "smg_51",
+    "family": "smg",
+    "name": "冲锋枪 · 51",
+    "icon": "res://assets/lobby/weapons/smg_51.png"
+  },
+  {
+    "id": "shotgun_01",
+    "family": "shotgun",
+    "name": "霰弹枪 · 01",
+    "icon": "res://assets/lobby/weapons/shotgun_01.png"
+  },
+  {
+    "id": "shotgun_02",
+    "family": "shotgun",
+    "name": "霰弹枪 · 02",
+    "icon": "res://assets/lobby/weapons/shotgun_02.png"
+  },
+  {
+    "id": "shotgun_03",
+    "family": "shotgun",
+    "name": "霰弹枪 · 03",
+    "icon": "res://assets/lobby/weapons/shotgun_03.png"
+  },
+  {
+    "id": "shotgun_04",
+    "family": "shotgun",
+    "name": "霰弹枪 · 04",
+    "icon": "res://assets/lobby/weapons/shotgun_04.png"
+  },
+  {
+    "id": "shotgun_05",
+    "family": "shotgun",
+    "name": "霰弹枪 · 05",
+    "icon": "res://assets/lobby/weapons/shotgun_05.png"
+  },
+  {
+    "id": "shotgun_06",
+    "family": "shotgun",
+    "name": "霰弹枪 · 06",
+    "icon": "res://assets/lobby/weapons/shotgun_06.png"
+  },
+  {
+    "id": "shotgun_07",
+    "family": "shotgun",
+    "name": "霰弹枪 · 07",
+    "icon": "res://assets/lobby/weapons/shotgun_07.png"
+  },
+  {
+    "id": "shotgun_08",
+    "family": "shotgun",
+    "name": "霰弹枪 · 08",
+    "icon": "res://assets/lobby/weapons/shotgun_08.png"
+  },
+  {
+    "id": "shotgun_09",
+    "family": "shotgun",
+    "name": "霰弹枪 · 09",
+    "icon": "res://assets/lobby/weapons/shotgun_09.png"
+  },
+  {
+    "id": "shotgun_10",
+    "family": "shotgun",
+    "name": "霰弹枪 · 10",
+    "icon": "res://assets/lobby/weapons/shotgun_10.png"
+  },
+  {
+    "id": "shotgun_11",
+    "family": "shotgun",
+    "name": "霰弹枪 · 11",
+    "icon": "res://assets/lobby/weapons/shotgun_11.png"
+  },
+  {
+    "id": "shotgun_12",
+    "family": "shotgun",
+    "name": "霰弹枪 · 12",
+    "icon": "res://assets/lobby/weapons/shotgun_12.png"
+  },
+  {
+    "id": "shotgun_13",
+    "family": "shotgun",
+    "name": "霰弹枪 · 13",
+    "icon": "res://assets/lobby/weapons/shotgun_13.png"
+  },
+  {
+    "id": "shotgun_14",
+    "family": "shotgun",
+    "name": "霰弹枪 · 14",
+    "icon": "res://assets/lobby/weapons/shotgun_14.png"
+  },
+  {
+    "id": "shotgun_15",
+    "family": "shotgun",
+    "name": "霰弹枪 · 15",
+    "icon": "res://assets/lobby/weapons/shotgun_15.png"
+  },
+  {
+    "id": "shotgun_16",
+    "family": "shotgun",
+    "name": "霰弹枪 · 16",
+    "icon": "res://assets/lobby/weapons/shotgun_16.png"
+  },
+  {
+    "id": "shotgun_17",
+    "family": "shotgun",
+    "name": "霰弹枪 · 17",
+    "icon": "res://assets/lobby/weapons/shotgun_17.png"
+  },
+  {
+    "id": "shotgun_20",
+    "family": "shotgun",
+    "name": "霰弹枪 · 20",
+    "icon": "res://assets/lobby/weapons/shotgun_20.png"
+  },
+  {
+    "id": "shotgun_21",
+    "family": "shotgun",
+    "name": "霰弹枪 · 21",
+    "icon": "res://assets/lobby/weapons/shotgun_21.png"
+  },
+  {
+    "id": "shotgun_26",
+    "family": "shotgun",
+    "name": "霰弹枪 · 26",
+    "icon": "res://assets/lobby/weapons/shotgun_26.png"
+  },
+  {
+    "id": "shotgun_27",
+    "family": "shotgun",
+    "name": "霰弹枪 · 27",
+    "icon": "res://assets/lobby/weapons/shotgun_27.png"
+  },
+  {
+    "id": "shotgun_28",
+    "family": "shotgun",
+    "name": "霰弹枪 · 28",
+    "icon": "res://assets/lobby/weapons/shotgun_28.png"
+  },
+  {
+    "id": "shotgun_30",
+    "family": "shotgun",
+    "name": "霰弹枪 · 30",
+    "icon": "res://assets/lobby/weapons/shotgun_30.png"
+  },
+  {
+    "id": "shotgun_31",
+    "family": "shotgun",
+    "name": "霰弹枪 · 31",
+    "icon": "res://assets/lobby/weapons/shotgun_31.png"
+  },
+  {
+    "id": "shotgun_33",
+    "family": "shotgun",
+    "name": "霰弹枪 · 33",
+    "icon": "res://assets/lobby/weapons/shotgun_33.png"
+  },
+  {
+    "id": "shotgun_34",
+    "family": "shotgun",
+    "name": "霰弹枪 · 34",
+    "icon": "res://assets/lobby/weapons/shotgun_34.png"
+  },
+  {
+    "id": "shotgun_36",
+    "family": "shotgun",
+    "name": "霰弹枪 · 36",
+    "icon": "res://assets/lobby/weapons/shotgun_36.png"
+  },
+  {
+    "id": "shotgun_38",
+    "family": "shotgun",
+    "name": "霰弹枪 · 38",
+    "icon": "res://assets/lobby/weapons/shotgun_38.png"
+  },
+  {
+    "id": "shotgun_39",
+    "family": "shotgun",
+    "name": "霰弹枪 · 39",
+    "icon": "res://assets/lobby/weapons/shotgun_39.png"
+  },
+  {
+    "id": "shotgun_40",
+    "family": "shotgun",
+    "name": "霰弹枪 · 40",
+    "icon": "res://assets/lobby/weapons/shotgun_40.png"
+  },
+  {
+    "id": "shotgun_41",
+    "family": "shotgun",
+    "name": "霰弹枪 · 41",
+    "icon": "res://assets/lobby/weapons/shotgun_41.png"
+  },
+  {
+    "id": "shotgun_42",
+    "family": "shotgun",
+    "name": "霰弹枪 · 42",
+    "icon": "res://assets/lobby/weapons/shotgun_42.png"
+  },
+  {
+    "id": "shotgun_44",
+    "family": "shotgun",
+    "name": "霰弹枪 · 44",
+    "icon": "res://assets/lobby/weapons/shotgun_44.png"
+  },
+  {
+    "id": "shotgun_45",
+    "family": "shotgun",
+    "name": "霰弹枪 · 45",
+    "icon": "res://assets/lobby/weapons/shotgun_45.png"
+  },
+  {
+    "id": "bow_01",
+    "family": "bow",
+    "name": "复合弓 · 01",
+    "icon": "res://assets/lobby/weapons/bow_01.png"
+  },
+  {
+    "id": "bow_02",
+    "family": "bow",
+    "name": "复合弓 · 02",
+    "icon": "res://assets/lobby/weapons/bow_02.png"
+  },
+  {
+    "id": "bow_03",
+    "family": "bow",
+    "name": "复合弓 · 03",
+    "icon": "res://assets/lobby/weapons/bow_03.png"
+  },
+  {
+    "id": "bow_04",
+    "family": "bow",
+    "name": "复合弓 · 04",
+    "icon": "res://assets/lobby/weapons/bow_04.png"
+  },
+  {
+    "id": "bow_05",
+    "family": "bow",
+    "name": "复合弓 · 05",
+    "icon": "res://assets/lobby/weapons/bow_05.png"
+  },
+  {
+    "id": "bow_06",
+    "family": "bow",
+    "name": "复合弓 · 06",
+    "icon": "res://assets/lobby/weapons/bow_06.png"
+  },
+  {
+    "id": "bow_07",
+    "family": "bow",
+    "name": "复合弓 · 07",
+    "icon": "res://assets/lobby/weapons/bow_07.png"
+  },
+  {
+    "id": "bow_08",
+    "family": "bow",
+    "name": "复合弓 · 08",
+    "icon": "res://assets/lobby/weapons/bow_08.png"
+  },
+  {
+    "id": "bow_09",
+    "family": "bow",
+    "name": "复合弓 · 09",
+    "icon": "res://assets/lobby/weapons/bow_09.png"
+  },
+  {
+    "id": "bow_10",
+    "family": "bow",
+    "name": "复合弓 · 10",
+    "icon": "res://assets/lobby/weapons/bow_10.png"
+  },
+  {
+    "id": "bow_11",
+    "family": "bow",
+    "name": "复合弓 · 11",
+    "icon": "res://assets/lobby/weapons/bow_11.png"
+  },
+  {
+    "id": "bow_12",
+    "family": "bow",
+    "name": "复合弓 · 12",
+    "icon": "res://assets/lobby/weapons/bow_12.png"
+  },
+  {
+    "id": "bow_13",
+    "family": "bow",
+    "name": "复合弓 · 13",
+    "icon": "res://assets/lobby/weapons/bow_13.png"
+  },
+  {
+    "id": "bow_14",
+    "family": "bow",
+    "name": "复合弓 · 14",
+    "icon": "res://assets/lobby/weapons/bow_14.png"
+  },
+  {
+    "id": "bow_15",
+    "family": "bow",
+    "name": "复合弓 · 15",
+    "icon": "res://assets/lobby/weapons/bow_15.png"
+  },
+  {
+    "id": "bow_16",
+    "family": "bow",
+    "name": "复合弓 · 16",
+    "icon": "res://assets/lobby/weapons/bow_16.png"
+  },
+  {
+    "id": "bow_17",
+    "family": "bow",
+    "name": "复合弓 · 17",
+    "icon": "res://assets/lobby/weapons/bow_17.png"
+  },
+  {
+    "id": "bow_20",
+    "family": "bow",
+    "name": "复合弓 · 20",
+    "icon": "res://assets/lobby/weapons/bow_20.png"
+  },
+  {
+    "id": "bow_21",
+    "family": "bow",
+    "name": "复合弓 · 21",
+    "icon": "res://assets/lobby/weapons/bow_21.png"
+  },
+  {
+    "id": "bow_22",
+    "family": "bow",
+    "name": "复合弓 · 22",
+    "icon": "res://assets/lobby/weapons/bow_22.png"
+  },
+  {
+    "id": "bow_25",
+    "family": "bow",
+    "name": "复合弓 · 25",
+    "icon": "res://assets/lobby/weapons/bow_25.png"
+  },
+  {
+    "id": "bow_26",
+    "family": "bow",
+    "name": "复合弓 · 26",
+    "icon": "res://assets/lobby/weapons/bow_26.png"
+  },
+  {
+    "id": "bow_27",
+    "family": "bow",
+    "name": "复合弓 · 27",
+    "icon": "res://assets/lobby/weapons/bow_27.png"
+  },
+  {
+    "id": "bow_28",
+    "family": "bow",
+    "name": "复合弓 · 28",
+    "icon": "res://assets/lobby/weapons/bow_28.png"
+  },
+  {
+    "id": "bow_29",
+    "family": "bow",
+    "name": "复合弓 · 29",
+    "icon": "res://assets/lobby/weapons/bow_29.png"
+  },
+  {
+    "id": "bow_30",
+    "family": "bow",
+    "name": "复合弓 · 30",
+    "icon": "res://assets/lobby/weapons/bow_30.png"
+  },
+  {
+    "id": "bow_31",
+    "family": "bow",
+    "name": "复合弓 · 31",
+    "icon": "res://assets/lobby/weapons/bow_31.png"
+  },
+  {
+    "id": "bow_32",
+    "family": "bow",
+    "name": "复合弓 · 32",
+    "icon": "res://assets/lobby/weapons/bow_32.png"
+  },
+  {
+    "id": "bow_33",
+    "family": "bow",
+    "name": "复合弓 · 33",
+    "icon": "res://assets/lobby/weapons/bow_33.png"
+  },
+  {
+    "id": "bow_34",
+    "family": "bow",
+    "name": "复合弓 · 34",
+    "icon": "res://assets/lobby/weapons/bow_34.png"
+  },
+  {
+    "id": "bow_35",
+    "family": "bow",
+    "name": "复合弓 · 35",
+    "icon": "res://assets/lobby/weapons/bow_35.png"
+  },
+  {
+    "id": "bow_36",
+    "family": "bow",
+    "name": "复合弓 · 36",
+    "icon": "res://assets/lobby/weapons/bow_36.png"
+  },
+  {
+    "id": "bow_38",
+    "family": "bow",
+    "name": "复合弓 · 38",
+    "icon": "res://assets/lobby/weapons/bow_38.png"
+  },
+  {
+    "id": "bow_39",
+    "family": "bow",
+    "name": "复合弓 · 39",
+    "icon": "res://assets/lobby/weapons/bow_39.png"
+  },
+  {
+    "id": "bow_40",
+    "family": "bow",
+    "name": "复合弓 · 40",
+    "icon": "res://assets/lobby/weapons/bow_40.png"
+  },
+  {
+    "id": "bow_41",
+    "family": "bow",
+    "name": "复合弓 · 41",
+    "icon": "res://assets/lobby/weapons/bow_41.png"
+  },
+  {
+    "id": "bow_42",
+    "family": "bow",
+    "name": "复合弓 · 42",
+    "icon": "res://assets/lobby/weapons/bow_42.png"
+  },
+  {
+    "id": "bow_43",
+    "family": "bow",
+    "name": "复合弓 · 43",
+    "icon": "res://assets/lobby/weapons/bow_43.png"
+  },
+  {
+    "id": "bow_44",
+    "family": "bow",
+    "name": "复合弓 · 44",
+    "icon": "res://assets/lobby/weapons/bow_44.png"
+  },
+  {
+    "id": "bow_45",
+    "family": "bow",
+    "name": "复合弓 · 45",
+    "icon": "res://assets/lobby/weapons/bow_45.png"
+  },
+  {
+    "id": "bow_47",
+    "family": "bow",
+    "name": "复合弓 · 47",
+    "icon": "res://assets/lobby/weapons/bow_47.png"
+  },
+  {
+    "id": "pistol_01",
+    "family": "pistol",
+    "name": "手枪 · 01",
+    "icon": "res://assets/lobby/weapons/pistol_01.png"
+  },
+  {
+    "id": "pistol_02",
+    "family": "pistol",
+    "name": "手枪 · 02",
+    "icon": "res://assets/lobby/weapons/pistol_02.png"
+  },
+  {
+    "id": "pistol_03",
+    "family": "pistol",
+    "name": "手枪 · 03",
+    "icon": "res://assets/lobby/weapons/pistol_03.png"
+  },
+  {
+    "id": "pistol_04",
+    "family": "pistol",
+    "name": "手枪 · 04",
+    "icon": "res://assets/lobby/weapons/pistol_04.png"
+  },
+  {
+    "id": "pistol_05",
+    "family": "pistol",
+    "name": "手枪 · 05",
+    "icon": "res://assets/lobby/weapons/pistol_05.png"
+  },
+  {
+    "id": "pistol_06",
+    "family": "pistol",
+    "name": "手枪 · 06",
+    "icon": "res://assets/lobby/weapons/pistol_06.png"
+  },
+  {
+    "id": "pistol_07",
+    "family": "pistol",
+    "name": "手枪 · 07",
+    "icon": "res://assets/lobby/weapons/pistol_07.png"
+  },
+  {
+    "id": "pistol_08",
+    "family": "pistol",
+    "name": "手枪 · 08",
+    "icon": "res://assets/lobby/weapons/pistol_08.png"
+  },
+  {
+    "id": "pistol_09",
+    "family": "pistol",
+    "name": "手枪 · 09",
+    "icon": "res://assets/lobby/weapons/pistol_09.png"
+  },
+  {
+    "id": "pistol_10",
+    "family": "pistol",
+    "name": "手枪 · 10",
+    "icon": "res://assets/lobby/weapons/pistol_10.png"
+  },
+  {
+    "id": "pistol_11",
+    "family": "pistol",
+    "name": "手枪 · 11",
+    "icon": "res://assets/lobby/weapons/pistol_11.png"
+  },
+  {
+    "id": "pistol_12",
+    "family": "pistol",
+    "name": "手枪 · 12",
+    "icon": "res://assets/lobby/weapons/pistol_12.png"
+  },
+  {
+    "id": "pistol_13",
+    "family": "pistol",
+    "name": "手枪 · 13",
+    "icon": "res://assets/lobby/weapons/pistol_13.png"
+  },
+  {
+    "id": "pistol_14",
+    "family": "pistol",
+    "name": "手枪 · 14",
+    "icon": "res://assets/lobby/weapons/pistol_14.png"
+  },
+  {
+    "id": "pistol_15",
+    "family": "pistol",
+    "name": "手枪 · 15",
+    "icon": "res://assets/lobby/weapons/pistol_15.png"
+  },
+  {
+    "id": "pistol_16",
+    "family": "pistol",
+    "name": "手枪 · 16",
+    "icon": "res://assets/lobby/weapons/pistol_16.png"
+  },
+  {
+    "id": "pistol_17",
+    "family": "pistol",
+    "name": "手枪 · 17",
+    "icon": "res://assets/lobby/weapons/pistol_17.png"
+  },
+  {
+    "id": "pistol_20",
+    "family": "pistol",
+    "name": "手枪 · 20",
+    "icon": "res://assets/lobby/weapons/pistol_20.png"
+  },
+  {
+    "id": "pistol_21",
+    "family": "pistol",
+    "name": "手枪 · 21",
+    "icon": "res://assets/lobby/weapons/pistol_21.png"
+  },
+  {
+    "id": "pistol_26",
+    "family": "pistol",
+    "name": "手枪 · 26",
+    "icon": "res://assets/lobby/weapons/pistol_26.png"
+  },
+  {
+    "id": "pistol_27",
+    "family": "pistol",
+    "name": "手枪 · 27",
+    "icon": "res://assets/lobby/weapons/pistol_27.png"
+  },
+  {
+    "id": "pistol_28",
+    "family": "pistol",
+    "name": "手枪 · 28",
+    "icon": "res://assets/lobby/weapons/pistol_28.png"
+  },
+  {
+    "id": "pistol_30",
+    "family": "pistol",
+    "name": "手枪 · 30",
+    "icon": "res://assets/lobby/weapons/pistol_30.png"
+  },
+  {
+    "id": "pistol_31",
+    "family": "pistol",
+    "name": "手枪 · 31",
+    "icon": "res://assets/lobby/weapons/pistol_31.png"
+  },
+  {
+    "id": "pistol_33",
+    "family": "pistol",
+    "name": "手枪 · 33",
+    "icon": "res://assets/lobby/weapons/pistol_33.png"
+  },
+  {
+    "id": "pistol_34",
+    "family": "pistol",
+    "name": "手枪 · 34",
+    "icon": "res://assets/lobby/weapons/pistol_34.png"
+  },
+  {
+    "id": "pistol_36",
+    "family": "pistol",
+    "name": "手枪 · 36",
+    "icon": "res://assets/lobby/weapons/pistol_36.png"
+  },
+  {
+    "id": "pistol_38",
+    "family": "pistol",
+    "name": "手枪 · 38",
+    "icon": "res://assets/lobby/weapons/pistol_38.png"
+  },
+  {
+    "id": "pistol_39",
+    "family": "pistol",
+    "name": "手枪 · 39",
+    "icon": "res://assets/lobby/weapons/pistol_39.png"
+  },
+  {
+    "id": "pistol_40",
+    "family": "pistol",
+    "name": "手枪 · 40",
+    "icon": "res://assets/lobby/weapons/pistol_40.png"
+  },
+  {
+    "id": "pistol_41",
+    "family": "pistol",
+    "name": "手枪 · 41",
+    "icon": "res://assets/lobby/weapons/pistol_41.png"
+  },
+  {
+    "id": "pistol_42",
+    "family": "pistol",
+    "name": "手枪 · 42",
+    "icon": "res://assets/lobby/weapons/pistol_42.png"
+  },
+  {
+    "id": "pistol_44",
+    "family": "pistol",
+    "name": "手枪 · 44",
+    "icon": "res://assets/lobby/weapons/pistol_44.png"
+  },
+  {
+    "id": "pistol_45",
+    "family": "pistol",
+    "name": "手枪 · 45",
+    "icon": "res://assets/lobby/weapons/pistol_45.png"
+  },
+  {
+    "id": "sniperrifle_01",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 01",
+    "icon": "res://assets/lobby/weapons/sniperrifle_01.png"
+  },
+  {
+    "id": "sniperrifle_02",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 02",
+    "icon": "res://assets/lobby/weapons/sniperrifle_02.png"
+  },
+  {
+    "id": "sniperrifle_03",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 03",
+    "icon": "res://assets/lobby/weapons/sniperrifle_03.png"
+  },
+  {
+    "id": "sniperrifle_04",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 04",
+    "icon": "res://assets/lobby/weapons/sniperrifle_04.png"
+  },
+  {
+    "id": "sniperrifle_05",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 05",
+    "icon": "res://assets/lobby/weapons/sniperrifle_05.png"
+  },
+  {
+    "id": "sniperrifle_06",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 06",
+    "icon": "res://assets/lobby/weapons/sniperrifle_06.png"
+  },
+  {
+    "id": "sniperrifle_07",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 07",
+    "icon": "res://assets/lobby/weapons/sniperrifle_07.png"
+  },
+  {
+    "id": "sniperrifle_08",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 08",
+    "icon": "res://assets/lobby/weapons/sniperrifle_08.png"
+  },
+  {
+    "id": "sniperrifle_09",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 09",
+    "icon": "res://assets/lobby/weapons/sniperrifle_09.png"
+  },
+  {
+    "id": "sniperrifle_10",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 10",
+    "icon": "res://assets/lobby/weapons/sniperrifle_10.png"
+  },
+  {
+    "id": "sniperrifle_11",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 11",
+    "icon": "res://assets/lobby/weapons/sniperrifle_11.png"
+  },
+  {
+    "id": "sniperrifle_12",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 12",
+    "icon": "res://assets/lobby/weapons/sniperrifle_12.png"
+  },
+  {
+    "id": "sniperrifle_13",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 13",
+    "icon": "res://assets/lobby/weapons/sniperrifle_13.png"
+  },
+  {
+    "id": "sniperrifle_14",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 14",
+    "icon": "res://assets/lobby/weapons/sniperrifle_14.png"
+  },
+  {
+    "id": "sniperrifle_15",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 15",
+    "icon": "res://assets/lobby/weapons/sniperrifle_15.png"
+  },
+  {
+    "id": "sniperrifle_16",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 16",
+    "icon": "res://assets/lobby/weapons/sniperrifle_16.png"
+  },
+  {
+    "id": "sniperrifle_17",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 17",
+    "icon": "res://assets/lobby/weapons/sniperrifle_17.png"
+  },
+  {
+    "id": "sniperrifle_20",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 20",
+    "icon": "res://assets/lobby/weapons/sniperrifle_20.png"
+  },
+  {
+    "id": "sniperrifle_21",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 21",
+    "icon": "res://assets/lobby/weapons/sniperrifle_21.png"
+  },
+  {
+    "id": "sniperrifle_22",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 22",
+    "icon": "res://assets/lobby/weapons/sniperrifle_22.png"
+  },
+  {
+    "id": "sniperrifle_23",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 23",
+    "icon": "res://assets/lobby/weapons/sniperrifle_23.png"
+  },
+  {
+    "id": "sniperrifle_24",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 24",
+    "icon": "res://assets/lobby/weapons/sniperrifle_24.png"
+  },
+  {
+    "id": "sniperrifle_26",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 26",
+    "icon": "res://assets/lobby/weapons/sniperrifle_26.png"
+  },
+  {
+    "id": "sniperrifle_27",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 27",
+    "icon": "res://assets/lobby/weapons/sniperrifle_27.png"
+  },
+  {
+    "id": "sniperrifle_28",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 28",
+    "icon": "res://assets/lobby/weapons/sniperrifle_28.png"
+  },
+  {
+    "id": "sniperrifle_29",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 29",
+    "icon": "res://assets/lobby/weapons/sniperrifle_29.png"
+  },
+  {
+    "id": "sniperrifle_30",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 30",
+    "icon": "res://assets/lobby/weapons/sniperrifle_30.png"
+  },
+  {
+    "id": "sniperrifle_31",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 31",
+    "icon": "res://assets/lobby/weapons/sniperrifle_31.png"
+  },
+  {
+    "id": "sniperrifle_32",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 32",
+    "icon": "res://assets/lobby/weapons/sniperrifle_32.png"
+  },
+  {
+    "id": "sniperrifle_33",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 33",
+    "icon": "res://assets/lobby/weapons/sniperrifle_33.png"
+  },
+  {
+    "id": "sniperrifle_34",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 34",
+    "icon": "res://assets/lobby/weapons/sniperrifle_34.png"
+  },
+  {
+    "id": "sniperrifle_36",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 36",
+    "icon": "res://assets/lobby/weapons/sniperrifle_36.png"
+  },
+  {
+    "id": "sniperrifle_38",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 38",
+    "icon": "res://assets/lobby/weapons/sniperrifle_38.png"
+  },
+  {
+    "id": "sniperrifle_39",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 39",
+    "icon": "res://assets/lobby/weapons/sniperrifle_39.png"
+  },
+  {
+    "id": "sniperrifle_40",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 40",
+    "icon": "res://assets/lobby/weapons/sniperrifle_40.png"
+  },
+  {
+    "id": "sniperrifle_41",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 41",
+    "icon": "res://assets/lobby/weapons/sniperrifle_41.png"
+  },
+  {
+    "id": "sniperrifle_42",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 42",
+    "icon": "res://assets/lobby/weapons/sniperrifle_42.png"
+  },
+  {
+    "id": "sniperrifle_44",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 44",
+    "icon": "res://assets/lobby/weapons/sniperrifle_44.png"
+  },
+  {
+    "id": "sniperrifle_45",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 45",
+    "icon": "res://assets/lobby/weapons/sniperrifle_45.png"
+  },
+  {
+    "id": "sniperrifle_46",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 46",
+    "icon": "res://assets/lobby/weapons/sniperrifle_46.png"
+  },
+  {
+    "id": "sniperrifle_51",
+    "family": "sniperrifle",
+    "name": "狙击枪 · 51",
+    "icon": "res://assets/lobby/weapons/sniperrifle_51.png"
+  },
+  {
+    "id": "knives_01",
+    "family": "knives",
+    "name": "短刀 · 01",
+    "icon": "res://assets/lobby/weapons/knives_01.png"
+  },
+  {
+    "id": "knives_02",
+    "family": "knives",
+    "name": "短刀 · 02",
+    "icon": "res://assets/lobby/weapons/knives_02.png"
+  },
+  {
+    "id": "knives_03",
+    "family": "knives",
+    "name": "短刀 · 03",
+    "icon": "res://assets/lobby/weapons/knives_03.png"
+  },
+  {
+    "id": "knives_04",
+    "family": "knives",
+    "name": "短刀 · 04",
+    "icon": "res://assets/lobby/weapons/knives_04.png"
+  },
+  {
+    "id": "knives_05",
+    "family": "knives",
+    "name": "短刀 · 05",
+    "icon": "res://assets/lobby/weapons/knives_05.png"
+  },
+  {
+    "id": "knives_06",
+    "family": "knives",
+    "name": "短刀 · 06",
+    "icon": "res://assets/lobby/weapons/knives_06.png"
+  },
+  {
+    "id": "knives_07",
+    "family": "knives",
+    "name": "短刀 · 07",
+    "icon": "res://assets/lobby/weapons/knives_07.png"
+  },
+  {
+    "id": "knives_08",
+    "family": "knives",
+    "name": "短刀 · 08",
+    "icon": "res://assets/lobby/weapons/knives_08.png"
+  },
+  {
+    "id": "knives_09",
+    "family": "knives",
+    "name": "短刀 · 09",
+    "icon": "res://assets/lobby/weapons/knives_09.png"
+  },
+  {
+    "id": "knives_10",
+    "family": "knives",
+    "name": "短刀 · 10",
+    "icon": "res://assets/lobby/weapons/knives_10.png"
+  },
+  {
+    "id": "knives_11",
+    "family": "knives",
+    "name": "短刀 · 11",
+    "icon": "res://assets/lobby/weapons/knives_11.png"
+  },
+  {
+    "id": "knives_12",
+    "family": "knives",
+    "name": "短刀 · 12",
+    "icon": "res://assets/lobby/weapons/knives_12.png"
+  },
+  {
+    "id": "knives_13",
+    "family": "knives",
+    "name": "短刀 · 13",
+    "icon": "res://assets/lobby/weapons/knives_13.png"
+  },
+  {
+    "id": "knives_14",
+    "family": "knives",
+    "name": "短刀 · 14",
+    "icon": "res://assets/lobby/weapons/knives_14.png"
+  },
+  {
+    "id": "knives_15",
+    "family": "knives",
+    "name": "短刀 · 15",
+    "icon": "res://assets/lobby/weapons/knives_15.png"
+  },
+  {
+    "id": "knives_16",
+    "family": "knives",
+    "name": "短刀 · 16",
+    "icon": "res://assets/lobby/weapons/knives_16.png"
+  },
+  {
+    "id": "knives_17",
+    "family": "knives",
+    "name": "短刀 · 17",
+    "icon": "res://assets/lobby/weapons/knives_17.png"
+  },
+  {
+    "id": "knives_20",
+    "family": "knives",
+    "name": "短刀 · 20",
+    "icon": "res://assets/lobby/weapons/knives_20.png"
+  },
+  {
+    "id": "knives_21",
+    "family": "knives",
+    "name": "短刀 · 21",
+    "icon": "res://assets/lobby/weapons/knives_21.png"
+  },
+  {
+    "id": "knives_22",
+    "family": "knives",
+    "name": "短刀 · 22",
+    "icon": "res://assets/lobby/weapons/knives_22.png"
+  },
+  {
+    "id": "knives_25",
+    "family": "knives",
+    "name": "短刀 · 25",
+    "icon": "res://assets/lobby/weapons/knives_25.png"
+  },
+  {
+    "id": "knives_26",
+    "family": "knives",
+    "name": "短刀 · 26",
+    "icon": "res://assets/lobby/weapons/knives_26.png"
+  },
+  {
+    "id": "knives_27",
+    "family": "knives",
+    "name": "短刀 · 27",
+    "icon": "res://assets/lobby/weapons/knives_27.png"
+  },
+  {
+    "id": "knives_28",
+    "family": "knives",
+    "name": "短刀 · 28",
+    "icon": "res://assets/lobby/weapons/knives_28.png"
+  },
+  {
+    "id": "knives_29",
+    "family": "knives",
+    "name": "短刀 · 29",
+    "icon": "res://assets/lobby/weapons/knives_29.png"
+  },
+  {
+    "id": "knives_30",
+    "family": "knives",
+    "name": "短刀 · 30",
+    "icon": "res://assets/lobby/weapons/knives_30.png"
+  },
+  {
+    "id": "knives_31",
+    "family": "knives",
+    "name": "短刀 · 31",
+    "icon": "res://assets/lobby/weapons/knives_31.png"
+  },
+  {
+    "id": "knives_32",
+    "family": "knives",
+    "name": "短刀 · 32",
+    "icon": "res://assets/lobby/weapons/knives_32.png"
+  },
+  {
+    "id": "knives_33",
+    "family": "knives",
+    "name": "短刀 · 33",
+    "icon": "res://assets/lobby/weapons/knives_33.png"
+  },
+  {
+    "id": "knives_34",
+    "family": "knives",
+    "name": "短刀 · 34",
+    "icon": "res://assets/lobby/weapons/knives_34.png"
+  },
+  {
+    "id": "knives_35",
+    "family": "knives",
+    "name": "短刀 · 35",
+    "icon": "res://assets/lobby/weapons/knives_35.png"
+  },
+  {
+    "id": "knives_36",
+    "family": "knives",
+    "name": "短刀 · 36",
+    "icon": "res://assets/lobby/weapons/knives_36.png"
+  },
+  {
+    "id": "knives_38",
+    "family": "knives",
+    "name": "短刀 · 38",
+    "icon": "res://assets/lobby/weapons/knives_38.png"
+  },
+  {
+    "id": "knives_39",
+    "family": "knives",
+    "name": "短刀 · 39",
+    "icon": "res://assets/lobby/weapons/knives_39.png"
+  },
+  {
+    "id": "knives_40",
+    "family": "knives",
+    "name": "短刀 · 40",
+    "icon": "res://assets/lobby/weapons/knives_40.png"
+  },
+  {
+    "id": "knives_41",
+    "family": "knives",
+    "name": "短刀 · 41",
+    "icon": "res://assets/lobby/weapons/knives_41.png"
+  },
+  {
+    "id": "knives_42",
+    "family": "knives",
+    "name": "短刀 · 42",
+    "icon": "res://assets/lobby/weapons/knives_42.png"
+  },
+  {
+    "id": "knives_43",
+    "family": "knives",
+    "name": "短刀 · 43",
+    "icon": "res://assets/lobby/weapons/knives_43.png"
+  },
+  {
+    "id": "knives_44",
+    "family": "knives",
+    "name": "短刀 · 44",
+    "icon": "res://assets/lobby/weapons/knives_44.png"
+  },
+  {
+    "id": "knives_45",
+    "family": "knives",
+    "name": "短刀 · 45",
+    "icon": "res://assets/lobby/weapons/knives_45.png"
+  },
+  {
+    "id": "knives_47",
+    "family": "knives",
+    "name": "短刀 · 47",
+    "icon": "res://assets/lobby/weapons/knives_47.png"
+  },
+  {
+    "id": "knives_sh01",
+    "family": "knives",
+    "name": "短刀 · SH01",
+    "icon": "res://assets/lobby/weapons/knives_sh01.png"
+  },
+  {
+    "id": "knives_sh02",
+    "family": "knives",
+    "name": "短刀 · SH02",
+    "icon": "res://assets/lobby/weapons/knives_sh02.png"
+  },
+  {
+    "id": "knives_sh03",
+    "family": "knives",
+    "name": "短刀 · SH03",
+    "icon": "res://assets/lobby/weapons/knives_sh03.png"
+  },
+  {
+    "id": "knives_sh04",
+    "family": "knives",
+    "name": "短刀 · SH04",
+    "icon": "res://assets/lobby/weapons/knives_sh04.png"
+  },
+  {
+    "id": "knives_sh05",
+    "family": "knives",
+    "name": "短刀 · SH05",
+    "icon": "res://assets/lobby/weapons/knives_sh05.png"
+  },
+  {
+    "id": "knives_sh06",
+    "family": "knives",
+    "name": "短刀 · SH06",
+    "icon": "res://assets/lobby/weapons/knives_sh06.png"
+  },
+  {
+    "id": "grenade_01",
+    "family": "grenade",
+    "name": "手雷 · 01",
+    "icon": "res://assets/lobby/weapons/grenade_01.png"
+  },
+  {
+    "id": "grenade_02",
+    "family": "grenade",
+    "name": "手雷 · 02",
+    "icon": "res://assets/lobby/weapons/grenade_02.png"
+  },
+  {
+    "id": "grenade_05",
+    "family": "grenade",
+    "name": "手雷 · 05",
+    "icon": "res://assets/lobby/weapons/grenade_05.png"
+  },
+  {
+    "id": "grenade_08",
+    "family": "grenade",
+    "name": "手雷 · 08",
+    "icon": "res://assets/lobby/weapons/grenade_08.png"
+  },
+  {
+    "id": "grenade_09",
+    "family": "grenade",
+    "name": "手雷 · 09",
+    "icon": "res://assets/lobby/weapons/grenade_09.png"
+  },
+  {
+    "id": "grenade_10",
+    "family": "grenade",
+    "name": "手雷 · 10",
+    "icon": "res://assets/lobby/weapons/grenade_10.png"
+  },
+  {
+    "id": "grenade_101",
+    "family": "grenade",
+    "name": "手雷 · 101",
+    "icon": "res://assets/lobby/weapons/grenade_101.png"
+  },
+  {
+    "id": "grenade_102",
+    "family": "grenade",
+    "name": "手雷 · 102",
+    "icon": "res://assets/lobby/weapons/grenade_102.png"
+  },
+  {
+    "id": "grenade_103",
+    "family": "grenade",
+    "name": "手雷 · 103",
+    "icon": "res://assets/lobby/weapons/grenade_103.png"
+  },
+  {
+    "id": "grenade_11",
+    "family": "grenade",
+    "name": "手雷 · 11",
+    "icon": "res://assets/lobby/weapons/grenade_11.png"
+  },
+  {
+    "id": "grenade_13",
+    "family": "grenade",
+    "name": "手雷 · 13",
+    "icon": "res://assets/lobby/weapons/grenade_13.png"
+  },
+  {
+    "id": "grenade_15",
+    "family": "grenade",
+    "name": "手雷 · 15",
+    "icon": "res://assets/lobby/weapons/grenade_15.png"
+  },
+  {
+    "id": "grenade_21",
+    "family": "grenade",
+    "name": "手雷 · 21",
+    "icon": "res://assets/lobby/weapons/grenade_21.png"
+  },
+  {
+    "id": "grenade_22",
+    "family": "grenade",
+    "name": "手雷 · 22",
+    "icon": "res://assets/lobby/weapons/grenade_22.png"
+  },
+  {
+    "id": "grenade_26",
+    "family": "grenade",
+    "name": "手雷 · 26",
+    "icon": "res://assets/lobby/weapons/grenade_26.png"
+  },
+  {
+    "id": "grenade_27",
+    "family": "grenade",
+    "name": "手雷 · 27",
+    "icon": "res://assets/lobby/weapons/grenade_27.png"
+  },
+  {
+    "id": "grenade_28",
+    "family": "grenade",
+    "name": "手雷 · 28",
+    "icon": "res://assets/lobby/weapons/grenade_28.png"
+  },
+  {
+    "id": "grenade_29",
+    "family": "grenade",
+    "name": "手雷 · 29",
+    "icon": "res://assets/lobby/weapons/grenade_29.png"
+  },
+  {
+    "id": "grenade_30",
+    "family": "grenade",
+    "name": "手雷 · 30",
+    "icon": "res://assets/lobby/weapons/grenade_30.png"
+  },
+  {
+    "id": "grenade_31",
+    "family": "grenade",
+    "name": "手雷 · 31",
+    "icon": "res://assets/lobby/weapons/grenade_31.png"
+  },
+  {
+    "id": "grenade_33",
+    "family": "grenade",
+    "name": "手雷 · 33",
+    "icon": "res://assets/lobby/weapons/grenade_33.png"
+  },
+  {
+    "id": "grenade_34",
+    "family": "grenade",
+    "name": "手雷 · 34",
+    "icon": "res://assets/lobby/weapons/grenade_34.png"
+  },
+  {
+    "id": "grenade_36",
+    "family": "grenade",
+    "name": "手雷 · 36",
+    "icon": "res://assets/lobby/weapons/grenade_36.png"
+  },
+  {
+    "id": "grenade_38",
+    "family": "grenade",
+    "name": "手雷 · 38",
+    "icon": "res://assets/lobby/weapons/grenade_38.png"
+  },
+  {
+    "id": "grenade_39",
+    "family": "grenade",
+    "name": "手雷 · 39",
+    "icon": "res://assets/lobby/weapons/grenade_39.png"
+  },
+  {
+    "id": "grenade_40",
+    "family": "grenade",
+    "name": "手雷 · 40",
+    "icon": "res://assets/lobby/weapons/grenade_40.png"
+  },
+  {
+    "id": "grenade_41",
+    "family": "grenade",
+    "name": "手雷 · 41",
+    "icon": "res://assets/lobby/weapons/grenade_41.png"
+  },
+  {
+    "id": "grenade_42",
+    "family": "grenade",
+    "name": "手雷 · 42",
+    "icon": "res://assets/lobby/weapons/grenade_42.png"
+  },
+  {
+    "id": "grenade_43",
+    "family": "grenade",
+    "name": "手雷 · 43",
+    "icon": "res://assets/lobby/weapons/grenade_43.png"
+  },
+  {
+    "id": "grenade_44",
+    "family": "grenade",
+    "name": "手雷 · 44",
+    "icon": "res://assets/lobby/weapons/grenade_44.png"
+  },
+  {
+    "id": "grenade_45",
+    "family": "grenade",
+    "name": "手雷 · 45",
+    "icon": "res://assets/lobby/weapons/grenade_45.png"
+  },
+  {
+    "id": "grenade_49",
+    "family": "grenade",
+    "name": "手雷 · 49",
+    "icon": "res://assets/lobby/weapons/grenade_49.png"
+  },
+  {
+    "id": "grenade_50",
+    "family": "grenade",
+    "name": "手雷 · 50",
+    "icon": "res://assets/lobby/weapons/grenade_50.png"
+  },
+  {
+    "id": "rpg_01",
+    "family": "rpg",
+    "name": "火箭筒 · 01",
+    "icon": "res://assets/lobby/weapons/rpg_01.png"
+  },
+  {
+    "id": "rpg_02",
+    "family": "rpg",
+    "name": "火箭筒 · 02",
+    "icon": "res://assets/lobby/weapons/rpg_02.png"
+  },
+  {
+    "id": "rpg_03",
+    "family": "rpg",
+    "name": "火箭筒 · 03",
+    "icon": "res://assets/lobby/weapons/rpg_03.png"
+  },
+  {
+    "id": "rpg_04",
+    "family": "rpg",
+    "name": "火箭筒 · 04",
+    "icon": "res://assets/lobby/weapons/rpg_04.png"
+  },
+  {
+    "id": "rpg_05",
+    "family": "rpg",
+    "name": "火箭筒 · 05",
+    "icon": "res://assets/lobby/weapons/rpg_05.png"
+  },
+  {
+    "id": "rpg_06",
+    "family": "rpg",
+    "name": "火箭筒 · 06",
+    "icon": "res://assets/lobby/weapons/rpg_06.png"
+  },
+  {
+    "id": "rpg_07",
+    "family": "rpg",
+    "name": "火箭筒 · 07",
+    "icon": "res://assets/lobby/weapons/rpg_07.png"
+  },
+  {
+    "id": "rpg_08",
+    "family": "rpg",
+    "name": "火箭筒 · 08",
+    "icon": "res://assets/lobby/weapons/rpg_08.png"
+  },
+  {
+    "id": "rpg_09",
+    "family": "rpg",
+    "name": "火箭筒 · 09",
+    "icon": "res://assets/lobby/weapons/rpg_09.png"
+  },
+  {
+    "id": "rpg_10",
+    "family": "rpg",
+    "name": "火箭筒 · 10",
+    "icon": "res://assets/lobby/weapons/rpg_10.png"
+  },
+  {
+    "id": "rpg_11",
+    "family": "rpg",
+    "name": "火箭筒 · 11",
+    "icon": "res://assets/lobby/weapons/rpg_11.png"
+  },
+  {
+    "id": "rpg_12",
+    "family": "rpg",
+    "name": "火箭筒 · 12",
+    "icon": "res://assets/lobby/weapons/rpg_12.png"
+  },
+  {
+    "id": "rpg_13",
+    "family": "rpg",
+    "name": "火箭筒 · 13",
+    "icon": "res://assets/lobby/weapons/rpg_13.png"
+  },
+  {
+    "id": "rpg_14",
+    "family": "rpg",
+    "name": "火箭筒 · 14",
+    "icon": "res://assets/lobby/weapons/rpg_14.png"
+  },
+  {
+    "id": "rpg_15",
+    "family": "rpg",
+    "name": "火箭筒 · 15",
+    "icon": "res://assets/lobby/weapons/rpg_15.png"
+  },
+  {
+    "id": "rpg_16",
+    "family": "rpg",
+    "name": "火箭筒 · 16",
+    "icon": "res://assets/lobby/weapons/rpg_16.png"
+  },
+  {
+    "id": "rpg_17",
+    "family": "rpg",
+    "name": "火箭筒 · 17",
+    "icon": "res://assets/lobby/weapons/rpg_17.png"
+  },
+  {
+    "id": "rpg_20",
+    "family": "rpg",
+    "name": "火箭筒 · 20",
+    "icon": "res://assets/lobby/weapons/rpg_20.png"
+  },
+  {
+    "id": "rpg_21",
+    "family": "rpg",
+    "name": "火箭筒 · 21",
+    "icon": "res://assets/lobby/weapons/rpg_21.png"
+  },
+  {
+    "id": "rpg_22",
+    "family": "rpg",
+    "name": "火箭筒 · 22",
+    "icon": "res://assets/lobby/weapons/rpg_22.png"
+  },
+  {
+    "id": "rpg_25",
+    "family": "rpg",
+    "name": "火箭筒 · 25",
+    "icon": "res://assets/lobby/weapons/rpg_25.png"
+  },
+  {
+    "id": "rpg_26",
+    "family": "rpg",
+    "name": "火箭筒 · 26",
+    "icon": "res://assets/lobby/weapons/rpg_26.png"
+  },
+  {
+    "id": "rpg_27",
+    "family": "rpg",
+    "name": "火箭筒 · 27",
+    "icon": "res://assets/lobby/weapons/rpg_27.png"
+  },
+  {
+    "id": "rpg_28",
+    "family": "rpg",
+    "name": "火箭筒 · 28",
+    "icon": "res://assets/lobby/weapons/rpg_28.png"
+  },
+  {
+    "id": "rpg_29",
+    "family": "rpg",
+    "name": "火箭筒 · 29",
+    "icon": "res://assets/lobby/weapons/rpg_29.png"
+  },
+  {
+    "id": "rpg_30",
+    "family": "rpg",
+    "name": "火箭筒 · 30",
+    "icon": "res://assets/lobby/weapons/rpg_30.png"
+  },
+  {
+    "id": "rpg_31",
+    "family": "rpg",
+    "name": "火箭筒 · 31",
+    "icon": "res://assets/lobby/weapons/rpg_31.png"
+  },
+  {
+    "id": "rpg_33",
+    "family": "rpg",
+    "name": "火箭筒 · 33",
+    "icon": "res://assets/lobby/weapons/rpg_33.png"
+  },
+  {
+    "id": "rpg_34",
+    "family": "rpg",
+    "name": "火箭筒 · 34",
+    "icon": "res://assets/lobby/weapons/rpg_34.png"
+  },
+  {
+    "id": "rpg_35",
+    "family": "rpg",
+    "name": "火箭筒 · 35",
+    "icon": "res://assets/lobby/weapons/rpg_35.png"
+  },
+  {
+    "id": "rpg_36",
+    "family": "rpg",
+    "name": "火箭筒 · 36",
+    "icon": "res://assets/lobby/weapons/rpg_36.png"
+  },
+  {
+    "id": "rpg_38",
+    "family": "rpg",
+    "name": "火箭筒 · 38",
+    "icon": "res://assets/lobby/weapons/rpg_38.png"
+  },
+  {
+    "id": "rpg_39",
+    "family": "rpg",
+    "name": "火箭筒 · 39",
+    "icon": "res://assets/lobby/weapons/rpg_39.png"
+  },
+  {
+    "id": "rpg_40",
+    "family": "rpg",
+    "name": "火箭筒 · 40",
+    "icon": "res://assets/lobby/weapons/rpg_40.png"
+  },
+  {
+    "id": "rpg_41",
+    "family": "rpg",
+    "name": "火箭筒 · 41",
+    "icon": "res://assets/lobby/weapons/rpg_41.png"
+  },
+  {
+    "id": "rpg_42",
+    "family": "rpg",
+    "name": "火箭筒 · 42",
+    "icon": "res://assets/lobby/weapons/rpg_42.png"
+  },
+  {
+    "id": "rpg_43",
+    "family": "rpg",
+    "name": "火箭筒 · 43",
+    "icon": "res://assets/lobby/weapons/rpg_43.png"
+  },
+  {
+    "id": "rpg_44",
+    "family": "rpg",
+    "name": "火箭筒 · 44",
+    "icon": "res://assets/lobby/weapons/rpg_44.png"
+  },
+  {
+    "id": "rpg_45",
+    "family": "rpg",
+    "name": "火箭筒 · 45",
+    "icon": "res://assets/lobby/weapons/rpg_45.png"
+  },
+  {
+    "id": "machinegun_01",
+    "family": "machinegun",
+    "name": "机枪 · 01",
+    "icon": "res://assets/lobby/weapons/machinegun_01.png"
+  },
+  {
+    "id": "machinegun_02",
+    "family": "machinegun",
+    "name": "机枪 · 02",
+    "icon": "res://assets/lobby/weapons/machinegun_02.png"
+  },
+  {
+    "id": "machinegun_03",
+    "family": "machinegun",
+    "name": "机枪 · 03",
+    "icon": "res://assets/lobby/weapons/machinegun_03.png"
+  },
+  {
+    "id": "machinegun_04",
+    "family": "machinegun",
+    "name": "机枪 · 04",
+    "icon": "res://assets/lobby/weapons/machinegun_04.png"
+  },
+  {
+    "id": "machinegun_05",
+    "family": "machinegun",
+    "name": "机枪 · 05",
+    "icon": "res://assets/lobby/weapons/machinegun_05.png"
+  },
+  {
+    "id": "machinegun_06",
+    "family": "machinegun",
+    "name": "机枪 · 06",
+    "icon": "res://assets/lobby/weapons/machinegun_06.png"
+  },
+  {
+    "id": "machinegun_07",
+    "family": "machinegun",
+    "name": "机枪 · 07",
+    "icon": "res://assets/lobby/weapons/machinegun_07.png"
+  },
+  {
+    "id": "machinegun_08",
+    "family": "machinegun",
+    "name": "机枪 · 08",
+    "icon": "res://assets/lobby/weapons/machinegun_08.png"
+  },
+  {
+    "id": "machinegun_09",
+    "family": "machinegun",
+    "name": "机枪 · 09",
+    "icon": "res://assets/lobby/weapons/machinegun_09.png"
+  },
+  {
+    "id": "machinegun_10",
+    "family": "machinegun",
+    "name": "机枪 · 10",
+    "icon": "res://assets/lobby/weapons/machinegun_10.png"
+  },
+  {
+    "id": "machinegun_11",
+    "family": "machinegun",
+    "name": "机枪 · 11",
+    "icon": "res://assets/lobby/weapons/machinegun_11.png"
+  },
+  {
+    "id": "machinegun_12",
+    "family": "machinegun",
+    "name": "机枪 · 12",
+    "icon": "res://assets/lobby/weapons/machinegun_12.png"
+  },
+  {
+    "id": "machinegun_13",
+    "family": "machinegun",
+    "name": "机枪 · 13",
+    "icon": "res://assets/lobby/weapons/machinegun_13.png"
+  },
+  {
+    "id": "machinegun_14",
+    "family": "machinegun",
+    "name": "机枪 · 14",
+    "icon": "res://assets/lobby/weapons/machinegun_14.png"
+  },
+  {
+    "id": "machinegun_15",
+    "family": "machinegun",
+    "name": "机枪 · 15",
+    "icon": "res://assets/lobby/weapons/machinegun_15.png"
+  },
+  {
+    "id": "machinegun_16",
+    "family": "machinegun",
+    "name": "机枪 · 16",
+    "icon": "res://assets/lobby/weapons/machinegun_16.png"
+  },
+  {
+    "id": "machinegun_17",
+    "family": "machinegun",
+    "name": "机枪 · 17",
+    "icon": "res://assets/lobby/weapons/machinegun_17.png"
+  },
+  {
+    "id": "machinegun_20",
+    "family": "machinegun",
+    "name": "机枪 · 20",
+    "icon": "res://assets/lobby/weapons/machinegun_20.png"
+  },
+  {
+    "id": "machinegun_21",
+    "family": "machinegun",
+    "name": "机枪 · 21",
+    "icon": "res://assets/lobby/weapons/machinegun_21.png"
+  },
+  {
+    "id": "machinegun_22",
+    "family": "machinegun",
+    "name": "机枪 · 22",
+    "icon": "res://assets/lobby/weapons/machinegun_22.png"
+  },
+  {
+    "id": "machinegun_23",
+    "family": "machinegun",
+    "name": "机枪 · 23",
+    "icon": "res://assets/lobby/weapons/machinegun_23.png"
+  },
+  {
+    "id": "machinegun_24",
+    "family": "machinegun",
+    "name": "机枪 · 24",
+    "icon": "res://assets/lobby/weapons/machinegun_24.png"
+  },
+  {
+    "id": "machinegun_26",
+    "family": "machinegun",
+    "name": "机枪 · 26",
+    "icon": "res://assets/lobby/weapons/machinegun_26.png"
+  },
+  {
+    "id": "machinegun_27",
+    "family": "machinegun",
+    "name": "机枪 · 27",
+    "icon": "res://assets/lobby/weapons/machinegun_27.png"
+  },
+  {
+    "id": "machinegun_28",
+    "family": "machinegun",
+    "name": "机枪 · 28",
+    "icon": "res://assets/lobby/weapons/machinegun_28.png"
+  },
+  {
+    "id": "machinegun_29",
+    "family": "machinegun",
+    "name": "机枪 · 29",
+    "icon": "res://assets/lobby/weapons/machinegun_29.png"
+  },
+  {
+    "id": "machinegun_30",
+    "family": "machinegun",
+    "name": "机枪 · 30",
+    "icon": "res://assets/lobby/weapons/machinegun_30.png"
+  },
+  {
+    "id": "machinegun_31",
+    "family": "machinegun",
+    "name": "机枪 · 31",
+    "icon": "res://assets/lobby/weapons/machinegun_31.png"
+  },
+  {
+    "id": "machinegun_32",
+    "family": "machinegun",
+    "name": "机枪 · 32",
+    "icon": "res://assets/lobby/weapons/machinegun_32.png"
+  },
+  {
+    "id": "machinegun_33",
+    "family": "machinegun",
+    "name": "机枪 · 33",
+    "icon": "res://assets/lobby/weapons/machinegun_33.png"
+  },
+  {
+    "id": "machinegun_34",
+    "family": "machinegun",
+    "name": "机枪 · 34",
+    "icon": "res://assets/lobby/weapons/machinegun_34.png"
+  },
+  {
+    "id": "machinegun_36",
+    "family": "machinegun",
+    "name": "机枪 · 36",
+    "icon": "res://assets/lobby/weapons/machinegun_36.png"
+  },
+  {
+    "id": "machinegun_38",
+    "family": "machinegun",
+    "name": "机枪 · 38",
+    "icon": "res://assets/lobby/weapons/machinegun_38.png"
+  },
+  {
+    "id": "machinegun_39",
+    "family": "machinegun",
+    "name": "机枪 · 39",
+    "icon": "res://assets/lobby/weapons/machinegun_39.png"
+  },
+  {
+    "id": "machinegun_40",
+    "family": "machinegun",
+    "name": "机枪 · 40",
+    "icon": "res://assets/lobby/weapons/machinegun_40.png"
+  },
+  {
+    "id": "machinegun_41",
+    "family": "machinegun",
+    "name": "机枪 · 41",
+    "icon": "res://assets/lobby/weapons/machinegun_41.png"
+  },
+  {
+    "id": "machinegun_42",
+    "family": "machinegun",
+    "name": "机枪 · 42",
+    "icon": "res://assets/lobby/weapons/machinegun_42.png"
+  },
+  {
+    "id": "machinegun_44",
+    "family": "machinegun",
+    "name": "机枪 · 44",
+    "icon": "res://assets/lobby/weapons/machinegun_44.png"
+  },
+  {
+    "id": "machinegun_45",
+    "family": "machinegun",
+    "name": "机枪 · 45",
+    "icon": "res://assets/lobby/weapons/machinegun_45.png"
+  },
+  {
+    "id": "machinegun_46",
+    "family": "machinegun",
+    "name": "机枪 · 46",
+    "icon": "res://assets/lobby/weapons/machinegun_46.png"
+  },
+  {
+    "id": "machinegun_51",
+    "family": "machinegun",
+    "name": "机枪 · 51",
+    "icon": "res://assets/lobby/weapons/machinegun_51.png"
+  },
+  {
+    "id": "grenadelauncher_01",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 01",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_01.png"
+  },
+  {
+    "id": "grenadelauncher_02",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 02",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_02.png"
+  },
+  {
+    "id": "grenadelauncher_03",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 03",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_03.png"
+  },
+  {
+    "id": "grenadelauncher_04",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 04",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_04.png"
+  },
+  {
+    "id": "grenadelauncher_05",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 05",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_05.png"
+  },
+  {
+    "id": "grenadelauncher_06",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 06",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_06.png"
+  },
+  {
+    "id": "grenadelauncher_07",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 07",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_07.png"
+  },
+  {
+    "id": "grenadelauncher_08",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 08",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_08.png"
+  },
+  {
+    "id": "grenadelauncher_12",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 12",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_12.png"
+  },
+  {
+    "id": "grenadelauncher_13",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 13",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_13.png"
+  },
+  {
+    "id": "grenadelauncher_14",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 14",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_14.png"
+  },
+  {
+    "id": "grenadelauncher_15",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 15",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_15.png"
+  },
+  {
+    "id": "grenadelauncher_16",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 16",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_16.png"
+  },
+  {
+    "id": "grenadelauncher_21",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 21",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_21.png"
+  },
+  {
+    "id": "grenadelauncher_22",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 22",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_22.png"
+  },
+  {
+    "id": "grenadelauncher_24",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 24",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_24.png"
+  },
+  {
+    "id": "grenadelauncher_26",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 26",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_26.png"
+  },
+  {
+    "id": "grenadelauncher_27",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 27",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_27.png"
+  },
+  {
+    "id": "grenadelauncher_28",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 28",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_28.png"
+  },
+  {
+    "id": "grenadelauncher_29",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 29",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_29.png"
+  },
+  {
+    "id": "grenadelauncher_31",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 31",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_31.png"
+  },
+  {
+    "id": "grenadelauncher_32",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 32",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_32.png"
+  },
+  {
+    "id": "grenadelauncher_33",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 33",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_33.png"
+  },
+  {
+    "id": "grenadelauncher_34",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 34",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_34.png"
+  },
+  {
+    "id": "grenadelauncher_36",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 36",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_36.png"
+  },
+  {
+    "id": "grenadelauncher_38",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 38",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_38.png"
+  },
+  {
+    "id": "grenadelauncher_39",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 39",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_39.png"
+  },
+  {
+    "id": "grenadelauncher_40",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 40",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_40.png"
+  },
+  {
+    "id": "grenadelauncher_41",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 41",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_41.png"
+  },
+  {
+    "id": "grenadelauncher_42",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 42",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_42.png"
+  },
+  {
+    "id": "grenadelauncher_44",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 44",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_44.png"
+  },
+  {
+    "id": "grenadelauncher_45",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 45",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_45.png"
+  },
+  {
+    "id": "grenadelauncher_46",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 46",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_46.png"
+  },
+  {
+    "id": "grenadelauncher_51",
+    "family": "grenadelauncher",
+    "name": "榴弹发射器 · 51",
+    "icon": "res://assets/lobby/weapons/grenadelauncher_51.png"
+  },
+  {
+    "id": "sprayer_01",
+    "family": "sprayer",
+    "name": "喷雾器 · 01",
+    "icon": "res://assets/lobby/weapons/sprayer_01.png"
+  },
+  {
+    "id": "sprayer_02",
+    "family": "sprayer",
+    "name": "喷雾器 · 02",
+    "icon": "res://assets/lobby/weapons/sprayer_02.png"
+  },
+  {
+    "id": "sprayer_03",
+    "family": "sprayer",
+    "name": "喷雾器 · 03",
+    "icon": "res://assets/lobby/weapons/sprayer_03.png"
+  },
+  {
+    "id": "sprayer_04",
+    "family": "sprayer",
+    "name": "喷雾器 · 04",
+    "icon": "res://assets/lobby/weapons/sprayer_04.png"
+  },
+  {
+    "id": "sprayer_05",
+    "family": "sprayer",
+    "name": "喷雾器 · 05",
+    "icon": "res://assets/lobby/weapons/sprayer_05.png"
+  },
+  {
+    "id": "sprayer_06",
+    "family": "sprayer",
+    "name": "喷雾器 · 06",
+    "icon": "res://assets/lobby/weapons/sprayer_06.png"
+  },
+  {
+    "id": "sprayer_07",
+    "family": "sprayer",
+    "name": "喷雾器 · 07",
+    "icon": "res://assets/lobby/weapons/sprayer_07.png"
+  },
+  {
+    "id": "sprayer_08",
+    "family": "sprayer",
+    "name": "喷雾器 · 08",
+    "icon": "res://assets/lobby/weapons/sprayer_08.png"
+  },
+  {
+    "id": "sprayer_12",
+    "family": "sprayer",
+    "name": "喷雾器 · 12",
+    "icon": "res://assets/lobby/weapons/sprayer_12.png"
+  },
+  {
+    "id": "sprayer_13",
+    "family": "sprayer",
+    "name": "喷雾器 · 13",
+    "icon": "res://assets/lobby/weapons/sprayer_13.png"
+  },
+  {
+    "id": "sprayer_14",
+    "family": "sprayer",
+    "name": "喷雾器 · 14",
+    "icon": "res://assets/lobby/weapons/sprayer_14.png"
+  },
+  {
+    "id": "sprayer_15",
+    "family": "sprayer",
+    "name": "喷雾器 · 15",
+    "icon": "res://assets/lobby/weapons/sprayer_15.png"
+  },
+  {
+    "id": "sprayer_16",
+    "family": "sprayer",
+    "name": "喷雾器 · 16",
+    "icon": "res://assets/lobby/weapons/sprayer_16.png"
+  },
+  {
+    "id": "sprayer_21",
+    "family": "sprayer",
+    "name": "喷雾器 · 21",
+    "icon": "res://assets/lobby/weapons/sprayer_21.png"
+  },
+  {
+    "id": "sprayer_26",
+    "family": "sprayer",
+    "name": "喷雾器 · 26",
+    "icon": "res://assets/lobby/weapons/sprayer_26.png"
+  },
+  {
+    "id": "sprayer_27",
+    "family": "sprayer",
+    "name": "喷雾器 · 27",
+    "icon": "res://assets/lobby/weapons/sprayer_27.png"
+  },
+  {
+    "id": "sprayer_28",
+    "family": "sprayer",
+    "name": "喷雾器 · 28",
+    "icon": "res://assets/lobby/weapons/sprayer_28.png"
+  },
+  {
+    "id": "sprayer_31",
+    "family": "sprayer",
+    "name": "喷雾器 · 31",
+    "icon": "res://assets/lobby/weapons/sprayer_31.png"
+  },
+  {
+    "id": "sprayer_33",
+    "family": "sprayer",
+    "name": "喷雾器 · 33",
+    "icon": "res://assets/lobby/weapons/sprayer_33.png"
+  },
+  {
+    "id": "sprayer_34",
+    "family": "sprayer",
+    "name": "喷雾器 · 34",
+    "icon": "res://assets/lobby/weapons/sprayer_34.png"
+  },
+  {
+    "id": "sprayer_36",
+    "family": "sprayer",
+    "name": "喷雾器 · 36",
+    "icon": "res://assets/lobby/weapons/sprayer_36.png"
+  },
+  {
+    "id": "sprayer_38",
+    "family": "sprayer",
+    "name": "喷雾器 · 38",
+    "icon": "res://assets/lobby/weapons/sprayer_38.png"
+  },
+  {
+    "id": "sprayer_39",
+    "family": "sprayer",
+    "name": "喷雾器 · 39",
+    "icon": "res://assets/lobby/weapons/sprayer_39.png"
+  },
+  {
+    "id": "sprayer_40",
+    "family": "sprayer",
+    "name": "喷雾器 · 40",
+    "icon": "res://assets/lobby/weapons/sprayer_40.png"
+  },
+  {
+    "id": "sprayer_41",
+    "family": "sprayer",
+    "name": "喷雾器 · 41",
+    "icon": "res://assets/lobby/weapons/sprayer_41.png"
+  },
+  {
+    "id": "sprayer_42",
+    "family": "sprayer",
+    "name": "喷雾器 · 42",
+    "icon": "res://assets/lobby/weapons/sprayer_42.png"
+  },
+  {
+    "id": "sprayer_44",
+    "family": "sprayer",
+    "name": "喷雾器 · 44",
+    "icon": "res://assets/lobby/weapons/sprayer_44.png"
+  },
+  {
+    "id": "sprayer_45",
+    "family": "sprayer",
+    "name": "喷雾器 · 45",
+    "icon": "res://assets/lobby/weapons/sprayer_45.png"
+  },
+  {
+    "id": "crossbow_01",
+    "family": "crossbow",
+    "name": "生化弩 · 01",
+    "icon": "res://assets/lobby/weapons/crossbow_01.png"
+  },
+  {
+    "id": "crossbow_02",
+    "family": "crossbow",
+    "name": "生化弩 · 02",
+    "icon": "res://assets/lobby/weapons/crossbow_02.png"
+  },
+  {
+    "id": "crossbow_03",
+    "family": "crossbow",
+    "name": "生化弩 · 03",
+    "icon": "res://assets/lobby/weapons/crossbow_03.png"
+  },
+  {
+    "id": "crossbow_04",
+    "family": "crossbow",
+    "name": "生化弩 · 04",
+    "icon": "res://assets/lobby/weapons/crossbow_04.png"
+  },
+  {
+    "id": "crossbow_05",
+    "family": "crossbow",
+    "name": "生化弩 · 05",
+    "icon": "res://assets/lobby/weapons/crossbow_05.png"
+  },
+  {
+    "id": "crossbow_06",
+    "family": "crossbow",
+    "name": "生化弩 · 06",
+    "icon": "res://assets/lobby/weapons/crossbow_06.png"
+  },
+  {
+    "id": "crossbow_07",
+    "family": "crossbow",
+    "name": "生化弩 · 07",
+    "icon": "res://assets/lobby/weapons/crossbow_07.png"
+  },
+  {
+    "id": "crossbow_08",
+    "family": "crossbow",
+    "name": "生化弩 · 08",
+    "icon": "res://assets/lobby/weapons/crossbow_08.png"
+  },
+  {
+    "id": "crossbow_12",
+    "family": "crossbow",
+    "name": "生化弩 · 12",
+    "icon": "res://assets/lobby/weapons/crossbow_12.png"
+  },
+  {
+    "id": "crossbow_13",
+    "family": "crossbow",
+    "name": "生化弩 · 13",
+    "icon": "res://assets/lobby/weapons/crossbow_13.png"
+  },
+  {
+    "id": "crossbow_14",
+    "family": "crossbow",
+    "name": "生化弩 · 14",
+    "icon": "res://assets/lobby/weapons/crossbow_14.png"
+  },
+  {
+    "id": "crossbow_15",
+    "family": "crossbow",
+    "name": "生化弩 · 15",
+    "icon": "res://assets/lobby/weapons/crossbow_15.png"
+  },
+  {
+    "id": "crossbow_16",
+    "family": "crossbow",
+    "name": "生化弩 · 16",
+    "icon": "res://assets/lobby/weapons/crossbow_16.png"
+  },
+  {
+    "id": "crossbow_21",
+    "family": "crossbow",
+    "name": "生化弩 · 21",
+    "icon": "res://assets/lobby/weapons/crossbow_21.png"
+  },
+  {
+    "id": "crossbow_22",
+    "family": "crossbow",
+    "name": "生化弩 · 22",
+    "icon": "res://assets/lobby/weapons/crossbow_22.png"
+  },
+  {
+    "id": "crossbow_26",
+    "family": "crossbow",
+    "name": "生化弩 · 26",
+    "icon": "res://assets/lobby/weapons/crossbow_26.png"
+  },
+  {
+    "id": "crossbow_27",
+    "family": "crossbow",
+    "name": "生化弩 · 27",
+    "icon": "res://assets/lobby/weapons/crossbow_27.png"
+  },
+  {
+    "id": "crossbow_28",
+    "family": "crossbow",
+    "name": "生化弩 · 28",
+    "icon": "res://assets/lobby/weapons/crossbow_28.png"
+  },
+  {
+    "id": "crossbow_29",
+    "family": "crossbow",
+    "name": "生化弩 · 29",
+    "icon": "res://assets/lobby/weapons/crossbow_29.png"
+  },
+  {
+    "id": "crossbow_31",
+    "family": "crossbow",
+    "name": "生化弩 · 31",
+    "icon": "res://assets/lobby/weapons/crossbow_31.png"
+  },
+  {
+    "id": "crossbow_32",
+    "family": "crossbow",
+    "name": "生化弩 · 32",
+    "icon": "res://assets/lobby/weapons/crossbow_32.png"
+  },
+  {
+    "id": "crossbow_33",
+    "family": "crossbow",
+    "name": "生化弩 · 33",
+    "icon": "res://assets/lobby/weapons/crossbow_33.png"
+  },
+  {
+    "id": "crossbow_34",
+    "family": "crossbow",
+    "name": "生化弩 · 34",
+    "icon": "res://assets/lobby/weapons/crossbow_34.png"
+  },
+  {
+    "id": "crossbow_35",
+    "family": "crossbow",
+    "name": "生化弩 · 35",
+    "icon": "res://assets/lobby/weapons/crossbow_35.png"
+  },
+  {
+    "id": "crossbow_36",
+    "family": "crossbow",
+    "name": "生化弩 · 36",
+    "icon": "res://assets/lobby/weapons/crossbow_36.png"
+  },
+  {
+    "id": "crossbow_38",
+    "family": "crossbow",
+    "name": "生化弩 · 38",
+    "icon": "res://assets/lobby/weapons/crossbow_38.png"
+  },
+  {
+    "id": "crossbow_39",
+    "family": "crossbow",
+    "name": "生化弩 · 39",
+    "icon": "res://assets/lobby/weapons/crossbow_39.png"
+  },
+  {
+    "id": "crossbow_40",
+    "family": "crossbow",
+    "name": "生化弩 · 40",
+    "icon": "res://assets/lobby/weapons/crossbow_40.png"
+  },
+  {
+    "id": "crossbow_41",
+    "family": "crossbow",
+    "name": "生化弩 · 41",
+    "icon": "res://assets/lobby/weapons/crossbow_41.png"
+  },
+  {
+    "id": "crossbow_42",
+    "family": "crossbow",
+    "name": "生化弩 · 42",
+    "icon": "res://assets/lobby/weapons/crossbow_42.png"
+  },
+  {
+    "id": "crossbow_43",
+    "family": "crossbow",
+    "name": "生化弩 · 43",
+    "icon": "res://assets/lobby/weapons/crossbow_43.png"
+  },
+  {
+    "id": "crossbow_44",
+    "family": "crossbow",
+    "name": "生化弩 · 44",
+    "icon": "res://assets/lobby/weapons/crossbow_44.png"
+  },
+  {
+    "id": "crossbow_45",
+    "family": "crossbow",
+    "name": "生化弩 · 45",
+    "icon": "res://assets/lobby/weapons/crossbow_45.png"
+  },
+  {
+    "id": "crossbow_47",
+    "family": "crossbow",
+    "name": "生化弩 · 47",
+    "icon": "res://assets/lobby/weapons/crossbow_47.png"
+  },
+  {
+    "id": "shield_01",
+    "family": "shield",
+    "name": "盾牌 · 01",
+    "icon": "res://assets/lobby/weapons/shield_01.png"
+  },
+  {
+    "id": "shield_02",
+    "family": "shield",
+    "name": "盾牌 · 02",
+    "icon": "res://assets/lobby/weapons/shield_02.png"
+  },
+  {
+    "id": "shield_03",
+    "family": "shield",
+    "name": "盾牌 · 03",
+    "icon": "res://assets/lobby/weapons/shield_03.png"
+  },
+  {
+    "id": "shield_04",
+    "family": "shield",
+    "name": "盾牌 · 04",
+    "icon": "res://assets/lobby/weapons/shield_04.png"
+  },
+  {
+    "id": "shield_05",
+    "family": "shield",
+    "name": "盾牌 · 05",
+    "icon": "res://assets/lobby/weapons/shield_05.png"
+  },
+  {
+    "id": "shield_06",
+    "family": "shield",
+    "name": "盾牌 · 06",
+    "icon": "res://assets/lobby/weapons/shield_06.png"
+  },
+  {
+    "id": "shield_07",
+    "family": "shield",
+    "name": "盾牌 · 07",
+    "icon": "res://assets/lobby/weapons/shield_07.png"
+  },
+  {
+    "id": "shield_08",
+    "family": "shield",
+    "name": "盾牌 · 08",
+    "icon": "res://assets/lobby/weapons/shield_08.png"
+  },
+  {
+    "id": "shield_09",
+    "family": "shield",
+    "name": "盾牌 · 09",
+    "icon": "res://assets/lobby/weapons/shield_09.png"
+  },
+  {
+    "id": "shield_10",
+    "family": "shield",
+    "name": "盾牌 · 10",
+    "icon": "res://assets/lobby/weapons/shield_10.png"
+  },
+  {
+    "id": "shield_11",
+    "family": "shield",
+    "name": "盾牌 · 11",
+    "icon": "res://assets/lobby/weapons/shield_11.png"
+  },
+  {
+    "id": "shield_12",
+    "family": "shield",
+    "name": "盾牌 · 12",
+    "icon": "res://assets/lobby/weapons/shield_12.png"
+  },
+  {
+    "id": "shield_13",
+    "family": "shield",
+    "name": "盾牌 · 13",
+    "icon": "res://assets/lobby/weapons/shield_13.png"
+  },
+  {
+    "id": "shield_14",
+    "family": "shield",
+    "name": "盾牌 · 14",
+    "icon": "res://assets/lobby/weapons/shield_14.png"
+  },
+  {
+    "id": "shield_15",
+    "family": "shield",
+    "name": "盾牌 · 15",
+    "icon": "res://assets/lobby/weapons/shield_15.png"
+  },
+  {
+    "id": "shield_16",
+    "family": "shield",
+    "name": "盾牌 · 16",
+    "icon": "res://assets/lobby/weapons/shield_16.png"
+  },
+  {
+    "id": "shield_17",
+    "family": "shield",
+    "name": "盾牌 · 17",
+    "icon": "res://assets/lobby/weapons/shield_17.png"
+  },
+  {
+    "id": "shield_20",
+    "family": "shield",
+    "name": "盾牌 · 20",
+    "icon": "res://assets/lobby/weapons/shield_20.png"
+  },
+  {
+    "id": "shield_21",
+    "family": "shield",
+    "name": "盾牌 · 21",
+    "icon": "res://assets/lobby/weapons/shield_21.png"
+  },
+  {
+    "id": "shield_26",
+    "family": "shield",
+    "name": "盾牌 · 26",
+    "icon": "res://assets/lobby/weapons/shield_26.png"
+  },
+  {
+    "id": "shield_27",
+    "family": "shield",
+    "name": "盾牌 · 27",
+    "icon": "res://assets/lobby/weapons/shield_27.png"
+  },
+  {
+    "id": "shield_28",
+    "family": "shield",
+    "name": "盾牌 · 28",
+    "icon": "res://assets/lobby/weapons/shield_28.png"
+  },
+  {
+    "id": "shield_30",
+    "family": "shield",
+    "name": "盾牌 · 30",
+    "icon": "res://assets/lobby/weapons/shield_30.png"
+  },
+  {
+    "id": "shield_31",
+    "family": "shield",
+    "name": "盾牌 · 31",
+    "icon": "res://assets/lobby/weapons/shield_31.png"
+  },
+  {
+    "id": "shield_32",
+    "family": "shield",
+    "name": "盾牌 · 32",
+    "icon": "res://assets/lobby/weapons/shield_32.png"
+  },
+  {
+    "id": "shield_33",
+    "family": "shield",
+    "name": "盾牌 · 33",
+    "icon": "res://assets/lobby/weapons/shield_33.png"
+  },
+  {
+    "id": "shield_34",
+    "family": "shield",
+    "name": "盾牌 · 34",
+    "icon": "res://assets/lobby/weapons/shield_34.png"
+  },
+  {
+    "id": "shield_36",
+    "family": "shield",
+    "name": "盾牌 · 36",
+    "icon": "res://assets/lobby/weapons/shield_36.png"
+  },
+  {
+    "id": "shield_38",
+    "family": "shield",
+    "name": "盾牌 · 38",
+    "icon": "res://assets/lobby/weapons/shield_38.png"
+  },
+  {
+    "id": "shield_39",
+    "family": "shield",
+    "name": "盾牌 · 39",
+    "icon": "res://assets/lobby/weapons/shield_39.png"
+  },
+  {
+    "id": "shield_40",
+    "family": "shield",
+    "name": "盾牌 · 40",
+    "icon": "res://assets/lobby/weapons/shield_40.png"
+  },
+  {
+    "id": "shield_41",
+    "family": "shield",
+    "name": "盾牌 · 41",
+    "icon": "res://assets/lobby/weapons/shield_41.png"
+  },
+  {
+    "id": "shield_42",
+    "family": "shield",
+    "name": "盾牌 · 42",
+    "icon": "res://assets/lobby/weapons/shield_42.png"
+  },
+  {
+    "id": "shield_44",
+    "family": "shield",
+    "name": "盾牌 · 44",
+    "icon": "res://assets/lobby/weapons/shield_44.png"
+  },
+  {
+    "id": "shield_45",
+    "family": "shield",
+    "name": "盾牌 · 45",
+    "icon": "res://assets/lobby/weapons/shield_45.png"
+  },
+  {
+    "id": "shield_47",
+    "family": "shield",
+    "name": "盾牌 · 47",
+    "icon": "res://assets/lobby/weapons/shield_47.png"
+  },
+  {
+    "id": "stick_sh01",
+    "family": "stick",
+    "name": "近战武器 · SH01",
+    "icon": "res://assets/lobby/weapons/stick_sh01.png"
+  }
+]

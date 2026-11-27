@@ -1,0 +1,85 @@
+# Backgrounds used by the four class pages.
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/bg_normal02.dds|backgrounds/guardian.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/bg_normal31.dds|backgrounds/gunner.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/bg_normal.dds|backgrounds/assassin.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/bg_normal04.dds|backgrounds/biochemist.png
+
+# Persistent window chrome and page title.
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_windowtop_background01_03.tga|chrome/window_frame.png
+C:/Game/Remake-Game/game-source/AvatarStar_zh_cn_cache/ui/skinf/skin_chara_title2_1.tga|chrome/page_title.png
+
+# Original full-size class portraits and sidebar busts.
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_zhiye02_icon.tga|classes/guardian_full.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_zhiye01_icon.tga|classes/gunner_full.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_zhiye03_icon.tga|classes/assassin_full.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_zhiye04_icon.tga|classes/biochemist_full.png
+C:/Game/Remake-Game/game-source/AvatarStar_zh_cn_cache/ui/skinf/skin_zhiye02_down.tga|classes/guardian_thumb.png
+C:/Game/Remake-Game/game-source/AvatarStar_zh_cn_cache/ui/skinf/skin_zhiye01_down.tga|classes/gunner_thumb.png
+C:/Game/Remake-Game/game-source/AvatarStar_zh_cn_cache/ui/skinf/skin_zhiye03_down.tga|classes/assassin_thumb.png
+C:/Game/Remake-Game/game-source/AvatarStar_zh_cn_cache/ui/skinf/skin_zhiye04_down.tga|classes/biochemist_thumb.png
+
+# Banner artwork for the four original classes.
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_guardian_title.tga|banners/guardian.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_rocker_title.tga|banners/gunner.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_hunter_title.tga|banners/assassin.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chemicalsoldier_title.tga|banners/biochemist.png
+
+# Common painted controls and class symbols.
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_button01_normal_10.tga|controls/button_normal.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_button01_hover_10.tga|controls/button_hover.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_button01_down_10.tga|controls/button_down.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_button01_disabled_10.tga|controls/button_disabled.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_button_icon_backsmall.tga|controls/icon_back.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_button_icon_setupsmall.tga|controls/icon_settings.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chara_BG02_11.tga|controls/info_card.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chara_BG01_title01.tga|controls/attribute_row.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chara_BG01_title02.tga|controls/class_name_plate.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chara_icon_01.tga|controls/trait_off.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chara_icon_02.tga|controls/trait_on.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_icon01.tga|controls/class_icon_guardian.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_icon02.tga|controls/class_icon_gunner.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_icon03.tga|controls/class_icon_assassin.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_icon04.tga|controls/class_icon_biochemist.png
+
+# Settings dialog assets from the original EscMenu / Setting screens.
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_background31.tga|settings/panel_outer.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_playgame_bg13.tga|settings/panel_inner.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_avatarroom_bg06.tga|settings/section_bar.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_info_bg05.tga|settings/section_fill.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_info_closebutton_normal.tga|settings/close_normal.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_info_closebutton_hover.tga|settings/close_hover.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_info_closebutton_down.tga|settings/close_down.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_button02_normal_10.tga|settings/dialog_button_normal.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_button02_hover_10.tga|settings/dialog_button_hover.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_button02_down_10.tga|settings/dialog_button_down.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_combobox_bg_normal.tga|settings/combo_normal.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_combobox_bg_hover.tga|settings/combo_hover.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_combobox_bg_down.tga|settings/combo_down.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_combobox_button_normal.tga|settings/combo_arrow_normal.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_combobox_button_hover.tga|settings/combo_arrow_hover.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_combobox_button_down.tga|settings/combo_arrow_down.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_login_checkbox_on_normal.tga|settings/check_on.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_login_checkbox_off_normal.tga|settings/check_off.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_login_checkbox_on_hover.tga|settings/check_on_hover.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_login_checkbox_off_hover.tga|settings/check_off_hover.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skinf_common_slider01_bg.tga|settings/slider_bg.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skinf_common_slider01_button_normal.tga|settings/slider_thumb.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skinf_common_slider01_button_down.tga|settings/slider_thumb_down.png
+
+# Character creation controls.
+C:/Game/Remake-Game/game-source/AvatarStar_zh_cn_cache/ui/skinf/skin_chara_title3_1.tga|chrome/page_title_create.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chara_icon01_normal.tga|controls/body_type_1.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_chara_icon02_normal.tga|controls/body_type_2.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_pagebar_left_normal.tga|controls/arrow_left.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_pagebar_right_normal.tga|controls/arrow_right.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_weapon_bg01.tga|weapons/bg_01.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_weapon_bg02.tga|weapons/bg_02.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/skin_common_weapon_bg03.tga|weapons/bg_03.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/crossbow_01.tga|weapons/crossbow.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/pistol_11.tga|weapons/pistol.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/knives_01.tga|weapons/knives.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/sniperrifle_11.tga|weapons/sniperrifle.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/grenade_01.tga|weapons/grenade.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/rpg_11.tga|weapons/rpg.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/machinegun_11.tga|weapons/machinegun.png
+C:/Game/Remake-Game/game-source/AvatarStar_cache/ui/skinf/lobby/shotgun_11.tga|weapons/shotgun.png

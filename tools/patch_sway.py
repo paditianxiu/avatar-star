@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path(r'C:\Users\padi\Documents\avatar-star\scripts\avatar_preview.gd')
+t=p.read_text(encoding='utf-8')
+t=t.replace('var hair_sway_nodes: Array[Node3D] = []\n', 'var hair_sway_nodes: Array[Node3D] = []\nvar accessory_sway_nodes: Array[Node3D] = []\n')
+t=t.replace('\thair_sway_nodes.clear()\n\teye_left = null', '\thair_sway_nodes.clear()\n\taccessory_sway_nodes.clear()\n\teye_left = null')
+t=t.replace('\tfor index in range(hair_sway_nodes.size()):\n\t\tvar node := hair_sway_nodes[index]\n\t\tnode.rotation_degrees.z = sin(elapsed * 1.15 + index * 0.8) * (2.4 + index * 0.8)\n\t_update_blink(delta)', '\tfor index in range(hair_sway_nodes.size()):\n\t\tvar node := hair_sway_nodes[index]\n\t\tif is_instance_valid(node):\n\t\t\tnode.rotation_degrees.z = sin(elapsed * 1.15 + index * 0.8) * (2.4 + index * 0.8)\n\tfor index in range(accessory_sway_nodes.size()):\n\t\tvar accessory_node := accessory_sway_nodes[index]\n\t\tif is_instance_valid(accessory_node):\n\t\t\taccessory_node.rotation_degrees.z = sin(elapsed * 1.08 + index * 0.7) * 2.8\n\t_update_blink(delta)')
+t=t.replace('\tfor child in accessory_root.get_children():\n\t\tchild.free()\n\tvar accent: Color = look["accent"]', '\tfor child in accessory_root.get_children():\n\t\tchild.free()\n\taccessory_sway_nodes.clear()\n\tvar accent: Color = look["accent"]')
+t=t.replace('\t\t\thair_sway_nodes.append(scarf)', '\t\t\taccessory_sway_nodes.append(scarf)')
+p.write_text(t,encoding='utf-8')
+print('patched sway nodes')

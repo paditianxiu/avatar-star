@@ -1,0 +1,7139 @@
+{
+  "lobbyMain_013": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_button01_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_button01_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_button01_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_button01_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_033": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_windowtop_background01_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_057": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_normal_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_menu_hover_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_menu_down_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_menu_disabled_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_058": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_info.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_guild.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_mission.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_enhance.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_auction.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_shop.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_avatar.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_lottery.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_059": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_menu_2_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_menu_2_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_menu_2_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_060": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_sign.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_mail.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_mail_new.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_friend.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_setup.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_message.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_message_2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_junxian.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_huodong.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_062": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_online_award.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_063": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_online_award_button_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_online_award_button_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_online_award_button_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_online_award_button_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_064": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_online_award_icon02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_064_2": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_online_award_icon01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_065": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_066": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_gerenxinxi_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_gerenxinxi_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_gerenxinxi_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_gerenxinxi_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_067": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zaixianchongzhi_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_zaixianchongzhi_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_zaixianchongzhi_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_zaixianchongzhi_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_068": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_windowtop_background03_under.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_069": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_message.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_menu_2_message_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_menu_2_message_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_menu_2_message.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_070": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_message_2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_menu_2_message_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_menu_2_message_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_menu_2_message.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_071": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg27.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_072": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_countdown_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_073": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_2_mail_new2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_074": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_buff_vip_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_buff_vip_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_buff_vip_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_075": [
+    {
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_avatarbtn_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_avatarbtn_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_076": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_buff_guaji.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_077": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_enlarge01_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_enlarge01_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_enlarge01_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_enlarge02_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_enlarge02_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_enlarge02_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_078": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_countdown_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_079": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_countdown_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_080": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_countdown_03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_081": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_countdown_04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_082": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_online_award_icon04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_083": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_buff_taopao.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "lobbyMain_expbar": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_expbg.png",
+        "margins": [
+          20,
+          0,
+          20,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_exp.png",
+        "margins": [
+          20,
+          0,
+          20,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_maoxian_expbg.png",
+        "margins": [
+          20,
+          0,
+          20,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_024": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_button03_normal.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_chara_button03_hover.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_chara_button03_down.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_button03_normal.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_chara_button03_hover.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_chara_button03_down.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_chara_button03_disabled.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      }
+    }
+  ],
+  "select_character_029": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_button01_normal_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_button01_hover_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_button01_down_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_button01_disabled_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      }
+    }
+  ],
+  "select_character_031": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye02_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye01_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye03_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye04_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_032": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_bg01_10.png",
+        "margins": [
+          25,
+          25,
+          25,
+          25
+        ]
+      }
+    }
+  ],
+  "select_character_033": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_icon02_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_chara_icon02_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_chara_icon02_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_icon01_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_chara_icon01_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_chara_icon01_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_035": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_title1_1.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_title2_1.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_title3_1.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_037": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_windowtop_background01_03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_038": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_button02_normal_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_button02_hover_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_button02_down_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_button02_disabled_10.png",
+        "margins": [
+          40,
+          25,
+          40,
+          25
+        ]
+      }
+    }
+  ],
+  "select_character_038_02": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_maoxian_button02_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_maoxian_button02_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_maoxian_button02_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_039": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_bg02_11.png",
+        "margins": [
+          0,
+          23,
+          0,
+          23
+        ]
+      }
+    }
+  ],
+  "select_character_040": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_bg01_title01.png",
+        "margins": [
+          30,
+          0,
+          30,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_041": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_icon_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_icon_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_042": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_bg01_title02.png",
+        "margins": [
+          80,
+          0,
+          40,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_043": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye02_icon.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye01_icon.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye03_icon.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhiye04_icon.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_044": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guardian_title.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_rocker_title.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hunter_title.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chemicalsoldier_title.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_045": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_backsmall.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_setupsmall.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_minus.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_046": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_buff_fengting.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "select_character_047": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_bg03.png",
+        "margins": [
+          15,
+          15,
+          15,
+          15
+        ]
+      }
+    }
+  ],
+  "select_character_048": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chara_icon03_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_chara_icon03_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_chara_icon03_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_chara_icon03_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "avatar_mian_087": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_createcard.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_deletecard.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_cancelcreate.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_finishcreate.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_buyall.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_plus.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_button_icon_cancelsmall.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_006": [
+    {
+      "UpButtonNormalImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_up_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "UpButtonHoverImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_up_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "UpButtonDownImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_up_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "UpButtonDisabledImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_up_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownButtonNormalImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_down_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownButtonHoverImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_down_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownButtonDownImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_down_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownButtonDisabledImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_down_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "VSliderNormalImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_normal.png",
+        "margins": [
+          5,
+          4,
+          5,
+          4
+        ]
+      },
+      "VSliderHoverImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_hover.png",
+        "margins": [
+          5,
+          4,
+          5,
+          4
+        ]
+      },
+      "VSliderDownImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_down.png",
+        "margins": [
+          5,
+          4,
+          5,
+          4
+        ]
+      },
+      "VSliderDisabledImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_button_disabled.png",
+        "margins": [
+          5,
+          4,
+          5,
+          4
+        ]
+      },
+      "VBarBackgroundImage": {
+        "path": "res://assets/lobby/skin_gam_scrollbar2_bg.png",
+        "margins": [
+          16,
+          45,
+          16,
+          45
+        ]
+      }
+    }
+  ],
+  "skin_playgame_007": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg01_normal.png",
+        "margins": [
+          66,
+          8,
+          8,
+          8
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_bg01_hover.png",
+        "margins": [
+          66,
+          8,
+          8,
+          8
+        ]
+      },
+      "SelectedImage": {
+        "path": "res://assets/lobby/skin_playgame_bg01_down.png",
+        "margins": [
+          66,
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "skin_playgame_008": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_room_bg02_normal.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_room_bg02_hover.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      },
+      "SelectedImage": {
+        "path": "res://assets/lobby/skin_room_bg03.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_guild_list_bg_disabled.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_009": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_room_bg03_normal.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_room_bg03_hover.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      },
+      "SelectedImage": {
+        "path": "res://assets/lobby/skin_room_bg03.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_guild_list_bg_disabled.png",
+        "margins": [
+          52,
+          0,
+          12,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_010": [
+    {
+      "NormalImage": {
+        "path": "res://assets/lobby/skin_playgame_bg20_normal.png",
+        "margins": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_bg20_hover.png",
+        "margins": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_bg20_down.png",
+        "margins": [
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "SortNormalImage": {
+        "path": "res://assets/lobby/skin_playgame_arrow_2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "SortReverseImage": {
+        "path": "res://assets/lobby/skin_playgame_arrow.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_013": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_room_point_title01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_015": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg05.png",
+        "margins": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  ],
+  "skin_playgame_016": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg04.png",
+        "margins": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  ],
+  "skin_playgame_017": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background21.png",
+        "margins": [
+          35,
+          10,
+          35,
+          20
+        ]
+      }
+    }
+  ],
+  "skin_playgame_023": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_smallmapbg01.png",
+        "margins": [
+          50,
+          0,
+          50,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_024": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background25.png",
+        "margins": [
+          10,
+          0,
+          10,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_030": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tanchubox.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "skin_playgame_030_1": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_maoxian_bg04.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "skin_playgame_030_2": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_maoxian_bg05.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "skin_playgame_032": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background24.png",
+        "margins": [
+          14,
+          14,
+          14,
+          14
+        ]
+      }
+    }
+  ],
+  "skin_playgame_033": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background23.png",
+        "margins": [
+          14,
+          14,
+          14,
+          14
+        ]
+      }
+    }
+  ],
+  "skin_playgame_034": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg19.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_035": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode6_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode6_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode6_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode6_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_036": [
+    {
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode_blank.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "skin_playgame_037": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_button04_normal.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_button04_hover.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_button04_down.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_button02_disabled_10.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      }
+    }
+  ],
+  "personalInfo_064": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background07_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_065": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background09_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background08_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_068": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background02_01.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_083": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background06_01.png",
+        "margins": [
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    }
+  ],
+  "personalInfo_088": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_bg.png",
+        "margins": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    }
+  ],
+  "personalInfo_089": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background_icon01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_090": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background_icon02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_092": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background_icon04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_094": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background_icon05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_095": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/humancard.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_097": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tab11_normal.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_tab11_hover.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_tab11_down.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_tab11_disabled.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_098": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background18.png",
+        "margins": [
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    }
+  ],
+  "personalInfo_099": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background19.png",
+        "margins": [
+          20,
+          40,
+          20,
+          28
+        ]
+      }
+    }
+  ],
+  "personalInfo_101": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_normal_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_hover_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_down_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_disabled_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_102": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_normal_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_hover_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_down_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_disabled_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_103": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background06_1_01.png",
+        "margins": [
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background06_1_01.png",
+        "margins": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    }
+  ],
+  "personalInfo_104": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background17_01.png",
+        "margins": [
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    }
+  ],
+  "personalInfo_121": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tab01_normal.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_tab01_hover.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_tab01_down.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_tab01_disabled.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_124": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background22.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "personalInfo_128": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_line.png",
+        "margins": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "personalInfo_131": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background11_01.png",
+        "margins": [
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    }
+  ],
+  "personalInfo_133": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_skill_minus_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_skill_minus_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_skill_minus_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_skill_minus_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_134": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_skill_plus_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_skill_plus_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_skill_plus_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_skill_plus_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_135": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_skill01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_136": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_skill03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_137": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_skill02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_138": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background_icon10.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_139": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background16_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_140": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background06_lock01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background06_lock04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_143": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_avatarcard.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_145": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_avatarcard_shuiying.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_171": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg01.png",
+        "margins": [
+          20,
+          0,
+          20,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_172": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon02_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_173": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon01_light_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_174": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon04.png",
+        "margins": [
+          20,
+          30,
+          30,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_175": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon03_light_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_176": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_177": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg02_hover_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_179": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light1.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_180": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light3.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_181": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light5.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_182": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light4.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_183": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_184": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_button1_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_hecheng_button1_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_hecheng_button1_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_hecheng_button1_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_185": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_button2_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_hecheng_button2_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_hecheng_button2_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_hecheng_button2_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_186": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_button3_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_hecheng_button3_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_hecheng_button3_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_hecheng_button3_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_200": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_buy_normal.png",
+        "margins": [
+          20,
+          5,
+          20,
+          5
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_hecheng_buy_hover.png",
+        "margins": [
+          20,
+          5,
+          20,
+          5
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_hecheng_buy_down.png",
+        "margins": [
+          20,
+          5,
+          20,
+          5
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_hecheng_buy_disabled.png",
+        "margins": [
+          20,
+          5,
+          20,
+          5
+        ]
+      }
+    }
+  ],
+  "personalInfo_202": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_center1.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_center2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_203": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tabicon_wuqi.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tabicon_daoju.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tabicon_shoushi.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tabicon_zaoxingka.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_204": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background23_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_206": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background32.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "personalInfo_207": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background31.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "personalInfo_208": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background22.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "personalInfo_209": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_success_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_fail_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_fail_04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_fail_09.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_success_03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_success_05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_shengji_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_weapon_up_success_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_210": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background05.png",
+        "margins": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    }
+  ],
+  "personalInfo_211": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_lajitong_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_lajitong_hover.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_lajitong_down.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_lajitong_disabled.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_lajitong_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_212": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_repair_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_repair_hover.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_repair_down.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_repair_disabled.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_repair_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_weaponup": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_weaponup_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_weaponup_hover.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_weaponup_down.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_weaponup_disabled.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_weaponup_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_213": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_allrepair_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_allrepair_hover.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_allrepair_down.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_allrepair_disabled.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      }
+    }
+  ],
+  "select_box_btn": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_select_box_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_select_box_hover.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_select_box_down.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_select_box_disabled.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      }
+    }
+  ],
+  "renew_button": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_renew_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_renew_hover.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_renew_down.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_renew_disabled.png",
+        "margins": [
+          20,
+          0,
+          40,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_214": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg08.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_215": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg04.png",
+        "margins": [
+          14,
+          20,
+          14,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_217": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_218": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon09.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_219": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon10_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon10_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon10_03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon10_04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon10_05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon10_06.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon10_07.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_220": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon07.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon08.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_221": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_222": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon06.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_223": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon_gate01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon_gate02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_224": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg03.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_225": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_bg03.png",
+        "margins": [
+          30,
+          0,
+          30,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_226": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg09.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_227": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_icon11.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_228": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_bg04.png",
+        "margins": [
+          100,
+          0,
+          20,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_229": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_icon01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_icon02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_icon03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_icon04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_icon05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_icon06.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_230": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_info.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_info_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_info_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_guild.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_guild_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_guild_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_shop.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_shop_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_shop_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_auction.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_auction_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_auction_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_avatar.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_avatar_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_avatar_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_enhance.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_enhance_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_enhance_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_mission.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_mission_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_mission_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_tanbao.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_tanbao_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_rank.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_rank_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_rank_light.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_menu_lottery.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_231": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background06_lock05.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_232": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light10.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light06.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light08.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light07.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_light09.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_233": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background06_new.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background07_new.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_234": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_buff_vip.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/explv1.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/explv2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/gblv1.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/gblv2.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_buff_list.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_235": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg04_bar.png",
+        "margins": [
+          10,
+          0,
+          10,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_236": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_fail_05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_fail_07.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_fail_08.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_237": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg10.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_238": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_tab13_normal.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_tab13_hover.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_tab13_down.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_tab11_disabled.png",
+        "margins": [
+          30,
+          20,
+          30,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_239": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg11.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_240": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg12.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg13.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg14.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg15.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_241": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_buff_jinyan.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_243": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg16.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_244": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg04_bar04.png",
+        "margins": [
+          8,
+          0,
+          8,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg04_bar03.png",
+        "margins": [
+          8,
+          0,
+          8,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg04_bar02.png",
+        "margins": [
+          8,
+          0,
+          8,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_245": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_enhancelv_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_enhancelv_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_enhancelv_03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_enhancelv_04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_246": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_bg01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_247": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_button3_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_guazai_button3_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_guazai_button3_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_guazai_button3_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_248": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_triangle_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_triangle_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_249": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_gate01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_gate02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_250": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_shuxing.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_251": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_baojilv.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_danliang.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_jingzhun.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_shanghai.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_shesu.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_shangdansj.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_baojibj.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_shanghaibj.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_icon_gongjisd.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_252": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhizao_button3_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_zhizao_button3_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_zhizao_button3_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_zhizao_button3_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_253": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhizao_bg03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_254": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhizao_bg01.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_255": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhizao_bg04.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_256": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhizao_bg02.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_257": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhizao_bg05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_258": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_guazai_bg02.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "personalInfo_259": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_bg07.png",
+        "margins": [
+          100,
+          0,
+          20,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_260": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_weapon_up_bg_01.png",
+        "margins": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_001": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg01.png",
+        "margins": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_002": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg02.png",
+        "margins": [
+          27,
+          57,
+          45,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_003": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg03.png",
+        "margins": [
+          55,
+          36,
+          55,
+          36
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_004": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg04.png",
+        "margins": [
+          24,
+          0,
+          96,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_005": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg05.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_006": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg06.png",
+        "margins": [
+          90,
+          12,
+          95,
+          35
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_007": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg07.png",
+        "margins": [
+          40,
+          0,
+          23,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_008": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background23_02.png",
+        "margins": [
+          500,
+          0,
+          20,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_009": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon08.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_010": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_line.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_011": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_bg08.png",
+        "margins": [
+          18,
+          36,
+          18,
+          18
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_012": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon11.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_013": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon10.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_014": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon09.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_015": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon12.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_button_off": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_button02_normal.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_pet_button02_hover.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_pet_button02_down.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_pet_button02_disabled.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_button_on": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_button01_normal.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_pet_button01_hover.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_pet_button01_down.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_pet_button02_disabled.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_preview": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_shop_preview.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_mood": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_star": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_icon06.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_pet_expbar": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_exp_bg.png",
+        "margins": [
+          10,
+          0,
+          10,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_pet_exp.png",
+        "margins": [
+          10,
+          0,
+          10,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_quality": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_weapon_bg01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_weapon_bg02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_weapon_bg03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_weapon_bg04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_weapon_bg05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_job": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_icon01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_icon02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_icon03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_icon04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_role_attrib": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_bg06_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_info_bg06_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_info_bg06_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_info_bg06_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_panel_bg_001": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_bg05.png",
+        "margins": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    }
+  ],
+  "lookInfo_002": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_info_closebutton_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_info_closebutton_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_info_closebutton_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_info_closebutton_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "openBox_002": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background24_01.png",
+        "margins": [
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "openBox_004": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_bg01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_bg02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_maoxian_baoxiang_bg01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_zengdiankuang.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_drawer.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_drawer_gold.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_drawer_sliver.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_drawer_copper.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_connector.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "openBox_005": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon01_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon01_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon01_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon01_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "openBox_006": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon02_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon02_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon02_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_baoxiang_icon02_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "openBox_007": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian01_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian01_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian01_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian01_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian02_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian02_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian02_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian02_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian03_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian03_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian03_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian03_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian04_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian04_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian04_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian04_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian05_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian05_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian05_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/baoxiang_zengdian05_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "openBox_008": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg04_bar03.png",
+        "margins": [
+          40,
+          0,
+          40,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_hecheng_bg04_bar02.png",
+        "margins": [
+          40,
+          0,
+          40,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_baoxiang_progress_cover.png",
+        "margins": [
+          40,
+          0,
+          40,
+          0
+        ]
+      }
+    }
+  ],
+  "gainGoods_001": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background27.png",
+        "margins": [
+          50,
+          50,
+          50,
+          50
+        ]
+      }
+    }
+  ],
+  "battle_004": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode1_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode1_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode1_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode1_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode2_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode2_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode2_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode2_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode3_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode3_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode3_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode3_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode4_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode4_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode4_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode4_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode5_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode5_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode5_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode5_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/e.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/e.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/e.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/e.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode8_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode8_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode8_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode8_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_mode10_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_mode10_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_mode10_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_mode10_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "battle_005": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg13.png",
+        "margins": [
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    }
+  ],
+  "battle_012": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg18.png",
+        "margins": [
+          20,
+          16,
+          20,
+          16
+        ]
+      }
+    }
+  ],
+  "battle_013": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg17.png",
+        "margins": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    }
+  ],
+  "battle_020": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg22_05.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg22_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg22_04.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg22_02.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg22_03.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg25.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_bg35.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "page_001": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_left_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "page_002": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_pagebar_right_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "SkinStartGame": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_playgame_button2_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_playgame_button2_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_playgame_button2_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_playgame_button2_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "game_background": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_map.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "themeMode_btn": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button01_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button01_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button01_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button02_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button02_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button02_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button03_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button03_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button03_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button04_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button04_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_button04_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai06_button_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai06_button_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai06_button_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "battle_026": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lianxisai.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_zhanchang.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_chuangxiangleyuan.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_maoxianyuanzheng.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai_jingjichang.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_261": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_avatarcard_hero.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "personalInfo_262": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/herocard.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "battle_033": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai05_button_normal.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai05_button_hover.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_lingyunyaosai05_button_down.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      }
+    }
+  ],
+  "personalInfo_263": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_shop_closebutton_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_shop_closebutton_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_shop_closebutton_down.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "room_textbox": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_avatarroom_bg06.png",
+        "margins": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "ActiveImage": {
+        "path": "res://assets/lobby/skin_avatarroom_bg06_down.png",
+        "margins": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_avatarroom_bg06_disabled_01.png",
+        "margins": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    }
+  ],
+  "room_combo": [
+    {
+      "ButtonNormalImage": {
+        "path": "res://assets/lobby/skin_common_combobox_button_normal.png",
+        "margins": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "ButtonHoverImage": {
+        "path": "res://assets/lobby/skin_common_combobox_button_hover.png",
+        "margins": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "ButtonDownImage": {
+        "path": "res://assets/lobby/skin_common_combobox_button_down.png",
+        "margins": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "ButtonDisabledImage": {
+        "path": "res://assets/lobby/skin_common_combobox_button_disabled.png",
+        "margins": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "TextNormalImage": {
+        "path": "res://assets/lobby/skin_common_combobox_bg_normal.png",
+        "margins": [
+          6,
+          6,
+          0,
+          6
+        ]
+      },
+      "TextHoverImage": {
+        "path": "res://assets/lobby/skin_common_combobox_bg_hover.png",
+        "margins": [
+          6,
+          6,
+          0,
+          6
+        ]
+      },
+      "TextDownImage": {
+        "path": "res://assets/lobby/skin_common_combobox_bg_down.png",
+        "margins": [
+          6,
+          6,
+          0,
+          6
+        ]
+      },
+      "TextDisabledImage": {
+        "path": "res://assets/lobby/skin_common_combobox_bg_disabled.png",
+        "margins": [
+          6,
+          6,
+          0,
+          6
+        ]
+      }
+    }
+  ],
+  "room_checkbox": [
+    {
+      "OnHoverImage": {
+        "path": "res://assets/lobby/skin_login_checkbox_on_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "OffImage": {
+        "path": "res://assets/lobby/skin_login_checkbox_off_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "OnImage": {
+        "path": "res://assets/lobby/skin_login_checkbox_on_normal.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "OffHoverImage": {
+        "path": "res://assets/lobby/skin_login_checkbox_off_hover.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "OnDisabledImage": {
+        "path": "res://assets/lobby/skin_login_checkbox_on_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "OffDisabledImage": {
+        "path": "res://assets/lobby/skin_login_checkbox_off_disabled.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "room_map_card": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background13.png",
+        "margins": [
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      "HoverFrame": {
+        "path": "res://assets/lobby/skin_common_background08_01.png",
+        "margins": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "HighlightFrame": {
+        "path": "res://assets/lobby/skin_common_background08_01.png",
+        "margins": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "EmptyFrame": {
+        "path": "res://assets/lobby/skin_common_background13.png",
+        "margins": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    }
+  ],
+  "room_button": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_button_normal.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_button_hover.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_button_down.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_button_disabled.png",
+        "margins": [
+          20,
+          18,
+          20,
+          18
+        ]
+      }
+    }
+  ],
+  "room_page_index": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_button_normal.png",
+        "margins": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_button_hover.png",
+        "margins": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_button_down.png",
+        "margins": [
+          12,
+          12,
+          12,
+          12
+        ]
+      },
+      "DisabledImage": {
+        "path": "res://assets/lobby/skin_common_button_disabled.png",
+        "margins": [
+          12,
+          12,
+          12,
+          12
+        ]
+      }
+    }
+  ],
+  "item_menu": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_background12.png",
+        "margins": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      "ItemHoverImage": {
+        "path": "res://assets/lobby/skin_common_row.png",
+        "margins": [
+          16,
+          6,
+          16,
+          6
+        ]
+      },
+      "ItemHasSubMenuImage": {
+        "path": "res://assets/lobby/skin_common_menu_01.png",
+        "margins": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "skill_type_select_background": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_jineng_ditu_01.png",
+        "margins": [
+          290,
+          35,
+          290,
+          35
+        ]
+      }
+    }
+  ],
+  "skill_type_select_button": [
+    {
+      "BackgroundImage": {
+        "path": "res://assets/lobby/skin_common_button5_nomal.png",
+        "margins": [
+          20,
+          5,
+          20,
+          5
+        ]
+      },
+      "HoverImage": {
+        "path": "res://assets/lobby/skin_common_button5_hower.png",
+        "margins": [
+          20,
+          5,
+          20,
+          5
+        ]
+      },
+      "DownImage": {
+        "path": "res://assets/lobby/skin_common_button5_down.png",
+        "margins": [
+          20,
+          5,
+          20,
+          5
+        ]
+      }
+    }
+  ]
+}

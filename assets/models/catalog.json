@@ -1,0 +1,178 @@
+{
+  "guardian": [
+    {
+      "model": "guardian",
+      "gender": "male",
+      "outfit": "guardman",
+      "eyes": [
+        "guardman",
+        "guardwoman",
+        "femalecommandos",
+        "heavyman"
+      ],
+      "mouths": [
+        "guardman",
+        "guardwoman",
+        "femalecommandos",
+        "heavyman"
+      ],
+      "headwear_count": 4,
+      "eyes_count": 4,
+      "mouth_count": 4,
+      "accessory_count": 4
+    },
+    {
+      "model": "guardian_female",
+      "gender": "female",
+      "outfit": "guardwoman",
+      "eyes": [
+        "guardwoman",
+        "guardman",
+        "femalecommandos",
+        "heavyman"
+      ],
+      "mouths": [
+        "guardwoman",
+        "guardman",
+        "femalecommandos",
+        "heavyman"
+      ],
+      "headwear_count": 4,
+      "eyes_count": 4,
+      "mouth_count": 4,
+      "accessory_count": 4
+    }
+  ],
+  "assassin": [
+    {
+      "model": "assassin",
+      "gender": "male",
+      "outfit": "malecommandos",
+      "eyes": [
+        "malecommandos",
+        "femalecommandos",
+        "nvhaidao",
+        "guardwoman"
+      ],
+      "mouths": [
+        "malecommandos",
+        "femalecommandos",
+        "nvhaidao",
+        "guardwoman"
+      ],
+      "headwear_count": 4,
+      "eyes_count": 4,
+      "mouth_count": 4,
+      "accessory_count": 4
+    },
+    {
+      "model": "assassin_female",
+      "gender": "female",
+      "outfit": "femalecommandos",
+      "eyes": [
+        "femalecommandos",
+        "nvhaidao",
+        "guardwoman",
+        "guardman"
+      ],
+      "mouths": [
+        "femalecommandos",
+        "nvhaidao",
+        "guardwoman",
+        "guardman"
+      ],
+      "headwear_count": 4,
+      "eyes_count": 4,
+      "mouth_count": 4,
+      "accessory_count": 4
+    }
+  ],
+  "gunner": [
+    {
+      "model": "gunner",
+      "gender": "male",
+      "outfit": "heavyman",
+      "eyes": [
+        "heavyman",
+        "malecommandos",
+        "heiren",
+        "guardman"
+      ],
+      "mouths": [
+        "heavyman",
+        "malecommandos",
+        "heiren",
+        "guardman"
+      ],
+      "headwear_count": 4,
+      "eyes_count": 4,
+      "mouth_count": 4,
+      "accessory_count": 4
+    },
+    {
+      "model": "gunner_female",
+      "gender": "female",
+      "outfit": "heavywoman",
+      "eyes": [
+        "heavywoman",
+        "heavyman",
+        "malecommandos",
+        "heiren"
+      ],
+      "mouths": [
+        "heavywoman",
+        "heavyman",
+        "malecommandos",
+        "heiren"
+      ],
+      "headwear_count": 4,
+      "eyes_count": 4,
+      "mouth_count": 4,
+      "accessory_count": 4
+    }
+  ],
+  "biochemist": [
+    {
+      "model": "biochemist",
+      "gender": "male",
+      "outfit": "shenghuanan00",
+      "eyes": [
+        "heiyansheshou",
+        "nvjing",
+        "jieke",
+        "guardman"
+      ],
+      "mouths": [
+        "heiyansheshou",
+        "nvjing",
+        "jieke",
+        "guardman"
+      ],
+      "headwear_count": 3,
+      "eyes_count": 0,
+      "mouth_count": 0,
+      "accessory_count": 2
+    },
+    {
+      "model": "biochemist_female",
+      "gender": "female",
+      "outfit": "shenghuanv03",
+      "eyes": [
+        "heiyansheshou",
+        "nvjing",
+        "jieke",
+        "guardman"
+      ],
+      "mouths": [
+        "heiyansheshou",
+        "nvjing",
+        "jieke",
+        "guardman"
+      ],
+      "headwear_count": 3,
+      "eyes_count": 0,
+      "mouth_count": 0,
+      "accessory_count": 2
+    }
+  ]
+}

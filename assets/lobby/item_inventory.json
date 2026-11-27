@@ -1,0 +1,5735 @@
+[
+  {
+    "id": "wim_steel",
+    "name": "合金钢",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wim_steel.png",
+    "initial_quantity": 999,
+    "sort_order": 0
+  },
+  {
+    "id": "wim_abrasive",
+    "name": "研磨剂",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wim_abrasive.png",
+    "initial_quantity": 999,
+    "sort_order": 1
+  },
+  {
+    "id": "baoxiang_jin",
+    "name": "黄金宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_jin.png",
+    "initial_quantity": 999,
+    "sort_order": 2
+  },
+  {
+    "id": "yaoshi_jin",
+    "name": "金钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_jin.png",
+    "initial_quantity": 999,
+    "sort_order": 3
+  },
+  {
+    "id": "baoxiang_yin",
+    "name": "白银宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_yin.png",
+    "initial_quantity": 999,
+    "sort_order": 4
+  },
+  {
+    "id": "yaoshi_yin",
+    "name": "银钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_yin.png",
+    "initial_quantity": 999,
+    "sort_order": 5
+  },
+  {
+    "id": "baoxiang_tong",
+    "name": "青铜宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_tong.png",
+    "initial_quantity": 999,
+    "sort_order": 6
+  },
+  {
+    "id": "yaoshi_tong",
+    "name": "铜钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_tong.png",
+    "initial_quantity": 999,
+    "sort_order": 7
+  },
+  {
+    "id": "baoxiang_huwei",
+    "name": "护卫兵宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_huwei.png",
+    "initial_quantity": 999,
+    "sort_order": 8
+  },
+  {
+    "id": "baoxiang_jun",
+    "name": "军用宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_jun.png",
+    "initial_quantity": 999,
+    "sort_order": 9
+  },
+  {
+    "id": "baoxiang_mu",
+    "name": "木宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_mu.png",
+    "initial_quantity": 999,
+    "sort_order": 10
+  },
+  {
+    "id": "baoxiang_shenghuazhuanjia",
+    "name": "生化专家宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_shenghuazhuanjia.png",
+    "initial_quantity": 999,
+    "sort_order": 11
+  },
+  {
+    "id": "baoxiang_tie",
+    "name": "铁宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_tie.png",
+    "initial_quantity": 999,
+    "sort_order": 12
+  },
+  {
+    "id": "baoxiang_tuji",
+    "name": "突击兵宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_tuji.png",
+    "initial_quantity": 999,
+    "sort_order": 13
+  },
+  {
+    "id": "baoxiang_zhongzhuang",
+    "name": "重装兵宝箱",
+    "kind": "chest",
+    "category": 1,
+    "icon": "res://assets/lobby/items/baoxiang_zhongzhuang.png",
+    "initial_quantity": 999,
+    "sort_order": 14
+  },
+  {
+    "id": "avatar_design01",
+    "name": "造型设计券",
+    "kind": "item",
+    "category": 3,
+    "icon": "res://assets/lobby/items/avatar_design01.png",
+    "initial_quantity": 1,
+    "sort_order": 15
+  },
+  {
+    "id": "badge01",
+    "name": "公会徽章 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge01.png",
+    "initial_quantity": 999,
+    "sort_order": 16
+  },
+  {
+    "id": "badge02",
+    "name": "公会徽章 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge02.png",
+    "initial_quantity": 999,
+    "sort_order": 17
+  },
+  {
+    "id": "badge04",
+    "name": "公会徽章 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge04.png",
+    "initial_quantity": 999,
+    "sort_order": 18
+  },
+  {
+    "id": "badge05",
+    "name": "公会徽章 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge05.png",
+    "initial_quantity": 999,
+    "sort_order": 19
+  },
+  {
+    "id": "badge06",
+    "name": "公会徽章 · 06",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge06.png",
+    "initial_quantity": 999,
+    "sort_order": 20
+  },
+  {
+    "id": "badge07",
+    "name": "公会徽章 · 07",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge07.png",
+    "initial_quantity": 999,
+    "sort_order": 21
+  },
+  {
+    "id": "badge08",
+    "name": "公会徽章 · 08",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge08.png",
+    "initial_quantity": 999,
+    "sort_order": 22
+  },
+  {
+    "id": "badge09",
+    "name": "公会徽章 · 09",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge09.png",
+    "initial_quantity": 999,
+    "sort_order": 23
+  },
+  {
+    "id": "badge10",
+    "name": "公会徽章 · 10",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge10.png",
+    "initial_quantity": 999,
+    "sort_order": 24
+  },
+  {
+    "id": "badge11",
+    "name": "公会徽章 · 11",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge11.png",
+    "initial_quantity": 999,
+    "sort_order": 25
+  },
+  {
+    "id": "badge12",
+    "name": "公会徽章 · 12",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge12.png",
+    "initial_quantity": 999,
+    "sort_order": 26
+  },
+  {
+    "id": "badge13",
+    "name": "公会徽章 · 13",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge13.png",
+    "initial_quantity": 999,
+    "sort_order": 27
+  },
+  {
+    "id": "badge14",
+    "name": "公会徽章 · 14",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge14.png",
+    "initial_quantity": 999,
+    "sort_order": 28
+  },
+  {
+    "id": "badge15",
+    "name": "公会徽章 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge15.png",
+    "initial_quantity": 999,
+    "sort_order": 29
+  },
+  {
+    "id": "badge16",
+    "name": "公会徽章 · 16",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge16.png",
+    "initial_quantity": 999,
+    "sort_order": 30
+  },
+  {
+    "id": "badge18",
+    "name": "公会徽章 · 18",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge18.png",
+    "initial_quantity": 999,
+    "sort_order": 31
+  },
+  {
+    "id": "badge19",
+    "name": "公会徽章 · 19",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge19.png",
+    "initial_quantity": 999,
+    "sort_order": 32
+  },
+  {
+    "id": "badge20",
+    "name": "公会徽章 · 20",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge20.png",
+    "initial_quantity": 999,
+    "sort_order": 33
+  },
+  {
+    "id": "badge23",
+    "name": "公会徽章 · 23",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge23.png",
+    "initial_quantity": 999,
+    "sort_order": 34
+  },
+  {
+    "id": "badge25",
+    "name": "公会徽章 · 25",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge25.png",
+    "initial_quantity": 999,
+    "sort_order": 35
+  },
+  {
+    "id": "badge27",
+    "name": "公会徽章 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge27.png",
+    "initial_quantity": 999,
+    "sort_order": 36
+  },
+  {
+    "id": "badge29",
+    "name": "公会徽章 · 29",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge29.png",
+    "initial_quantity": 999,
+    "sort_order": 37
+  },
+  {
+    "id": "badge30",
+    "name": "公会徽章 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge30.png",
+    "initial_quantity": 999,
+    "sort_order": 38
+  },
+  {
+    "id": "badge31",
+    "name": "公会徽章 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge31.png",
+    "initial_quantity": 999,
+    "sort_order": 39
+  },
+  {
+    "id": "badge34",
+    "name": "公会徽章 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge34.png",
+    "initial_quantity": 999,
+    "sort_order": 40
+  },
+  {
+    "id": "badge37",
+    "name": "公会徽章 · 37",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/badge37.png",
+    "initial_quantity": 999,
+    "sort_order": 41
+  },
+  {
+    "id": "bandage_02",
+    "name": "优质绷带",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/bandage_02.png",
+    "initial_quantity": 999,
+    "sort_order": 42
+  },
+  {
+    "id": "bengdai",
+    "name": "绷带",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/bengdai.png",
+    "initial_quantity": 999,
+    "sort_order": 43
+  },
+  {
+    "id": "bird0204",
+    "name": "飞鸟宠物 · 0204",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/bird0204.png",
+    "initial_quantity": 999,
+    "sort_order": 44
+  },
+  {
+    "id": "bird0205",
+    "name": "飞鸟宠物 · 0205",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/bird0205.png",
+    "initial_quantity": 999,
+    "sort_order": 45
+  },
+  {
+    "id": "bird04",
+    "name": "飞鸟宠物 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/bird04.png",
+    "initial_quantity": 999,
+    "sort_order": 46
+  },
+  {
+    "id": "bird05",
+    "name": "飞鸟宠物 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/bird05.png",
+    "initial_quantity": 999,
+    "sort_order": 47
+  },
+  {
+    "id": "blueprint01",
+    "name": "合成图纸 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint01.png",
+    "initial_quantity": 999,
+    "sort_order": 48
+  },
+  {
+    "id": "blueprint02",
+    "name": "合成图纸 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint02.png",
+    "initial_quantity": 999,
+    "sort_order": 49
+  },
+  {
+    "id": "blueprint03",
+    "name": "合成图纸 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint03.png",
+    "initial_quantity": 999,
+    "sort_order": 50
+  },
+  {
+    "id": "blueprint04",
+    "name": "合成图纸 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint04.png",
+    "initial_quantity": 999,
+    "sort_order": 51
+  },
+  {
+    "id": "blueprint05",
+    "name": "合成图纸 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint05.png",
+    "initial_quantity": 999,
+    "sort_order": 52
+  },
+  {
+    "id": "blueprint06",
+    "name": "合成图纸 · 06",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint06.png",
+    "initial_quantity": 999,
+    "sort_order": 53
+  },
+  {
+    "id": "blueprint07",
+    "name": "合成图纸 · 07",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint07.png",
+    "initial_quantity": 999,
+    "sort_order": 54
+  },
+  {
+    "id": "blueprint08",
+    "name": "合成图纸 · 08",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint08.png",
+    "initial_quantity": 999,
+    "sort_order": 55
+  },
+  {
+    "id": "blueprint09",
+    "name": "合成图纸 · 09",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint09.png",
+    "initial_quantity": 999,
+    "sort_order": 56
+  },
+  {
+    "id": "blueprint10",
+    "name": "合成图纸 · 10",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint10.png",
+    "initial_quantity": 999,
+    "sort_order": 57
+  },
+  {
+    "id": "blueprint11",
+    "name": "合成图纸 · 11",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint11.png",
+    "initial_quantity": 999,
+    "sort_order": 58
+  },
+  {
+    "id": "blueprint12",
+    "name": "合成图纸 · 12",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint12.png",
+    "initial_quantity": 999,
+    "sort_order": 59
+  },
+  {
+    "id": "blueprint13",
+    "name": "合成图纸 · 13",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint13.png",
+    "initial_quantity": 999,
+    "sort_order": 60
+  },
+  {
+    "id": "blueprint14",
+    "name": "合成图纸 · 14",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint14.png",
+    "initial_quantity": 999,
+    "sort_order": 61
+  },
+  {
+    "id": "blueprint15",
+    "name": "合成图纸 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint15.png",
+    "initial_quantity": 999,
+    "sort_order": 62
+  },
+  {
+    "id": "blueprint16",
+    "name": "合成图纸 · 16",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint16.png",
+    "initial_quantity": 999,
+    "sort_order": 63
+  },
+  {
+    "id": "blueprint17",
+    "name": "合成图纸 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint17.png",
+    "initial_quantity": 999,
+    "sort_order": 64
+  },
+  {
+    "id": "blueprint18",
+    "name": "合成图纸 · 18",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint18.png",
+    "initial_quantity": 999,
+    "sort_order": 65
+  },
+  {
+    "id": "blueprint19",
+    "name": "合成图纸 · 19",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/blueprint19.png",
+    "initial_quantity": 999,
+    "sort_order": 66
+  },
+  {
+    "id": "book_boss_01",
+    "name": "首领图鉴 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/book_boss_01.png",
+    "initial_quantity": 999,
+    "sort_order": 67
+  },
+  {
+    "id": "book_boss_02",
+    "name": "首领图鉴 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/book_boss_02.png",
+    "initial_quantity": 999,
+    "sort_order": 68
+  },
+  {
+    "id": "book_boss_03",
+    "name": "首领图鉴 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/book_boss_03.png",
+    "initial_quantity": 999,
+    "sort_order": 69
+  },
+  {
+    "id": "book_boss_04",
+    "name": "首领图鉴 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/book_boss_04.png",
+    "initial_quantity": 999,
+    "sort_order": 70
+  },
+  {
+    "id": "book_worldview01",
+    "name": "世界图鉴 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/book_worldview01.png",
+    "initial_quantity": 999,
+    "sort_order": 71
+  },
+  {
+    "id": "card_month_attribute",
+    "name": "月卡 · attribute",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/card_month_attribute.png",
+    "initial_quantity": 999,
+    "sort_order": 72
+  },
+  {
+    "id": "card_month_discount",
+    "name": "月卡 · discount",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/card_month_discount.png",
+    "initial_quantity": 999,
+    "sort_order": 73
+  },
+  {
+    "id": "card_month_gb",
+    "name": "月卡 · gb",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/card_month_gb.png",
+    "initial_quantity": 999,
+    "sort_order": 74
+  },
+  {
+    "id": "card_month_luckycard",
+    "name": "月卡 · luckycard",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/card_month_luckycard.png",
+    "initial_quantity": 999,
+    "sort_order": 75
+  },
+  {
+    "id": "dog0104",
+    "name": "小狗宠物 · 0104",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dog0104.png",
+    "initial_quantity": 999,
+    "sort_order": 76
+  },
+  {
+    "id": "dog0105",
+    "name": "小狗宠物 · 0105",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dog0105.png",
+    "initial_quantity": 999,
+    "sort_order": 77
+  },
+  {
+    "id": "dragon0204",
+    "name": "飞龙宠物 · 0204",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0204.png",
+    "initial_quantity": 999,
+    "sort_order": 78
+  },
+  {
+    "id": "dragon0205",
+    "name": "飞龙宠物 · 0205",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0205.png",
+    "initial_quantity": 999,
+    "sort_order": 79
+  },
+  {
+    "id": "dragon0304",
+    "name": "飞龙宠物 · 0304",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0304.png",
+    "initial_quantity": 999,
+    "sort_order": 80
+  },
+  {
+    "id": "dragon0305",
+    "name": "飞龙宠物 · 0305",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0305.png",
+    "initial_quantity": 999,
+    "sort_order": 81
+  },
+  {
+    "id": "dragon04",
+    "name": "飞龙宠物 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon04.png",
+    "initial_quantity": 999,
+    "sort_order": 82
+  },
+  {
+    "id": "dragon0404",
+    "name": "飞龙宠物 · 0404",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0404.png",
+    "initial_quantity": 999,
+    "sort_order": 83
+  },
+  {
+    "id": "dragon0405",
+    "name": "飞龙宠物 · 0405",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0405.png",
+    "initial_quantity": 999,
+    "sort_order": 84
+  },
+  {
+    "id": "dragon05",
+    "name": "飞龙宠物 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon05.png",
+    "initial_quantity": 999,
+    "sort_order": 85
+  },
+  {
+    "id": "dragon0504",
+    "name": "飞龙宠物 · 0504",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0504.png",
+    "initial_quantity": 999,
+    "sort_order": 86
+  },
+  {
+    "id": "dragon0505",
+    "name": "飞龙宠物 · 0505",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0505.png",
+    "initial_quantity": 999,
+    "sort_order": 87
+  },
+  {
+    "id": "dragon0604",
+    "name": "飞龙宠物 · 0604",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0604.png",
+    "initial_quantity": 999,
+    "sort_order": 88
+  },
+  {
+    "id": "dragon0605",
+    "name": "飞龙宠物 · 0605",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0605.png",
+    "initial_quantity": 999,
+    "sort_order": 89
+  },
+  {
+    "id": "dragon0704",
+    "name": "飞龙宠物 · 0704",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0704.png",
+    "initial_quantity": 999,
+    "sort_order": 90
+  },
+  {
+    "id": "dragon0705",
+    "name": "飞龙宠物 · 0705",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0705.png",
+    "initial_quantity": 999,
+    "sort_order": 91
+  },
+  {
+    "id": "dragon0804",
+    "name": "飞龙宠物 · 0804",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0804.png",
+    "initial_quantity": 999,
+    "sort_order": 92
+  },
+  {
+    "id": "dragon0805",
+    "name": "飞龙宠物 · 0805",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0805.png",
+    "initial_quantity": 999,
+    "sort_order": 93
+  },
+  {
+    "id": "dragon0904",
+    "name": "飞龙宠物 · 0904",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0904.png",
+    "initial_quantity": 999,
+    "sort_order": 94
+  },
+  {
+    "id": "dragon0905",
+    "name": "飞龙宠物 · 0905",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon0905.png",
+    "initial_quantity": 999,
+    "sort_order": 95
+  },
+  {
+    "id": "dragon1004",
+    "name": "飞龙宠物 · 1004",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon1004.png",
+    "initial_quantity": 999,
+    "sort_order": 96
+  },
+  {
+    "id": "dragon1005",
+    "name": "飞龙宠物 · 1005",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/dragon1005.png",
+    "initial_quantity": 999,
+    "sort_order": 97
+  },
+  {
+    "id": "exp150",
+    "name": "50%经验加成卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/exp150.png",
+    "initial_quantity": 999,
+    "sort_order": 98
+  },
+  {
+    "id": "exp200",
+    "name": "100%经验加成卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/exp200.png",
+    "initial_quantity": 999,
+    "sort_order": 99
+  },
+  {
+    "id": "fish01",
+    "name": "小鱼宠物 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/fish01.png",
+    "initial_quantity": 999,
+    "sort_order": 100
+  },
+  {
+    "id": "fish02",
+    "name": "小鱼宠物 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/fish02.png",
+    "initial_quantity": 999,
+    "sort_order": 101
+  },
+  {
+    "id": "fish03",
+    "name": "小鱼宠物 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/fish03.png",
+    "initial_quantity": 999,
+    "sort_order": 102
+  },
+  {
+    "id": "fish04",
+    "name": "小鱼宠物 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/fish04.png",
+    "initial_quantity": 999,
+    "sort_order": 103
+  },
+  {
+    "id": "fish05",
+    "name": "小鱼宠物 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/fish05.png",
+    "initial_quantity": 999,
+    "sort_order": 104
+  },
+  {
+    "id": "food_cookies",
+    "name": "开心饼干",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/food_cookies.png",
+    "initial_quantity": 999,
+    "sort_order": 105
+  },
+  {
+    "id": "food_ham",
+    "name": "火腿",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/food_ham.png",
+    "initial_quantity": 999,
+    "sort_order": 106
+  },
+  {
+    "id": "food_lobster",
+    "name": "龙虾大餐",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/food_lobster.png",
+    "initial_quantity": 999,
+    "sort_order": 107
+  },
+  {
+    "id": "gb10",
+    "name": "10%金币加成卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gb10.png",
+    "initial_quantity": 999,
+    "sort_order": 108
+  },
+  {
+    "id": "gb20",
+    "name": "20%金币加成卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gb20.png",
+    "initial_quantity": 999,
+    "sort_order": 109
+  },
+  {
+    "id": "gb50",
+    "name": "50%金币加成卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gb50.png",
+    "initial_quantity": 999,
+    "sort_order": 110
+  },
+  {
+    "id": "gem2_01",
+    "name": "特殊宝石 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_01.png",
+    "initial_quantity": 999,
+    "sort_order": 111
+  },
+  {
+    "id": "gem2_02",
+    "name": "特殊宝石 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_02.png",
+    "initial_quantity": 999,
+    "sort_order": 112
+  },
+  {
+    "id": "gem2_03",
+    "name": "特殊宝石 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_03.png",
+    "initial_quantity": 999,
+    "sort_order": 113
+  },
+  {
+    "id": "gem2_04",
+    "name": "特殊宝石 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_04.png",
+    "initial_quantity": 999,
+    "sort_order": 114
+  },
+  {
+    "id": "gem2_05",
+    "name": "特殊宝石 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_05.png",
+    "initial_quantity": 999,
+    "sort_order": 115
+  },
+  {
+    "id": "gem2_06",
+    "name": "特殊宝石 · 06",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_06.png",
+    "initial_quantity": 999,
+    "sort_order": 116
+  },
+  {
+    "id": "gem2_07",
+    "name": "特殊宝石 · 07",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_07.png",
+    "initial_quantity": 999,
+    "sort_order": 117
+  },
+  {
+    "id": "gem2_08",
+    "name": "特殊宝石 · 08",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_08.png",
+    "initial_quantity": 999,
+    "sort_order": 118
+  },
+  {
+    "id": "gem2_09",
+    "name": "特殊宝石 · 09",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_09.png",
+    "initial_quantity": 999,
+    "sort_order": 119
+  },
+  {
+    "id": "gem2_10",
+    "name": "特殊宝石 · 10",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_10.png",
+    "initial_quantity": 999,
+    "sort_order": 120
+  },
+  {
+    "id": "gem2_11",
+    "name": "特殊宝石 · 11",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_11.png",
+    "initial_quantity": 999,
+    "sort_order": 121
+  },
+  {
+    "id": "gem2_12",
+    "name": "特殊宝石 · 12",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_12.png",
+    "initial_quantity": 999,
+    "sort_order": 122
+  },
+  {
+    "id": "gem2_13",
+    "name": "特殊宝石 · 13",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_13.png",
+    "initial_quantity": 999,
+    "sort_order": 123
+  },
+  {
+    "id": "gem2_14",
+    "name": "特殊宝石 · 14",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_14.png",
+    "initial_quantity": 999,
+    "sort_order": 124
+  },
+  {
+    "id": "gem2_15",
+    "name": "特殊宝石 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_15.png",
+    "initial_quantity": 999,
+    "sort_order": 125
+  },
+  {
+    "id": "gem2_16",
+    "name": "特殊宝石 · 16",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem2_16.png",
+    "initial_quantity": 999,
+    "sort_order": 126
+  },
+  {
+    "id": "gem_01",
+    "name": "原石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_01.png",
+    "initial_quantity": 999,
+    "sort_order": 127
+  },
+  {
+    "id": "gem_blue02",
+    "name": "纯净的蓝宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_blue02.png",
+    "initial_quantity": 999,
+    "sort_order": 128
+  },
+  {
+    "id": "gem_blue03",
+    "name": "光泽的蓝宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_blue03.png",
+    "initial_quantity": 999,
+    "sort_order": 129
+  },
+  {
+    "id": "gem_blue04",
+    "name": "璀璨的蓝宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_blue04.png",
+    "initial_quantity": 999,
+    "sort_order": 130
+  },
+  {
+    "id": "gem_blue05_01",
+    "name": "罕见的蓝宝石 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_blue05_01.png",
+    "initial_quantity": 999,
+    "sort_order": 131
+  },
+  {
+    "id": "gem_blue05_02",
+    "name": "罕见的蓝宝石 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_blue05_02.png",
+    "initial_quantity": 999,
+    "sort_order": 132
+  },
+  {
+    "id": "gem_blue05_03",
+    "name": "罕见的蓝宝石 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_blue05_03.png",
+    "initial_quantity": 999,
+    "sort_order": 133
+  },
+  {
+    "id": "gem_green02",
+    "name": "纯净的绿宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_green02.png",
+    "initial_quantity": 999,
+    "sort_order": 134
+  },
+  {
+    "id": "gem_green03",
+    "name": "光泽的绿宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_green03.png",
+    "initial_quantity": 999,
+    "sort_order": 135
+  },
+  {
+    "id": "gem_green04",
+    "name": "璀璨的绿宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_green04.png",
+    "initial_quantity": 999,
+    "sort_order": 136
+  },
+  {
+    "id": "gem_green05_01",
+    "name": "罕见的绿宝石 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_green05_01.png",
+    "initial_quantity": 999,
+    "sort_order": 137
+  },
+  {
+    "id": "gem_green05_02",
+    "name": "罕见的绿宝石 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_green05_02.png",
+    "initial_quantity": 999,
+    "sort_order": 138
+  },
+  {
+    "id": "gem_green05_03",
+    "name": "罕见的绿宝石 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_green05_03.png",
+    "initial_quantity": 999,
+    "sort_order": 139
+  },
+  {
+    "id": "gem_red02",
+    "name": "纯净的红宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_red02.png",
+    "initial_quantity": 999,
+    "sort_order": 140
+  },
+  {
+    "id": "gem_red03",
+    "name": "光泽的红宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_red03.png",
+    "initial_quantity": 999,
+    "sort_order": 141
+  },
+  {
+    "id": "gem_red04",
+    "name": "璀璨的红宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_red04.png",
+    "initial_quantity": 999,
+    "sort_order": 142
+  },
+  {
+    "id": "gem_red05_01",
+    "name": "罕见的红宝石 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_red05_01.png",
+    "initial_quantity": 999,
+    "sort_order": 143
+  },
+  {
+    "id": "gem_red05_02",
+    "name": "罕见的红宝石 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_red05_02.png",
+    "initial_quantity": 999,
+    "sort_order": 144
+  },
+  {
+    "id": "gem_red05_03",
+    "name": "罕见的红宝石 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_red05_03.png",
+    "initial_quantity": 999,
+    "sort_order": 145
+  },
+  {
+    "id": "gem_yellow02",
+    "name": "纯净的黄宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_yellow02.png",
+    "initial_quantity": 999,
+    "sort_order": 146
+  },
+  {
+    "id": "gem_yellow03",
+    "name": "光泽的黄宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_yellow03.png",
+    "initial_quantity": 999,
+    "sort_order": 147
+  },
+  {
+    "id": "gem_yellow04",
+    "name": "璀璨的黄宝石",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_yellow04.png",
+    "initial_quantity": 999,
+    "sort_order": 148
+  },
+  {
+    "id": "gem_yellow05_01",
+    "name": "罕见的黄宝石 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_yellow05_01.png",
+    "initial_quantity": 999,
+    "sort_order": 149
+  },
+  {
+    "id": "gem_yellow05_02",
+    "name": "罕见的黄宝石 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_yellow05_02.png",
+    "initial_quantity": 999,
+    "sort_order": 150
+  },
+  {
+    "id": "gem_yellow05_03",
+    "name": "罕见的黄宝石 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gem_yellow05_03.png",
+    "initial_quantity": 999,
+    "sort_order": 151
+  },
+  {
+    "id": "gesture_ancient",
+    "name": "复古舞",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_ancient.png",
+    "initial_quantity": 1,
+    "sort_order": 152
+  },
+  {
+    "id": "gesture_beck",
+    "name": "招手",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_beck.png",
+    "initial_quantity": 1,
+    "sort_order": 153
+  },
+  {
+    "id": "gesture_charge",
+    "name": "冲锋",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_charge.png",
+    "initial_quantity": 1,
+    "sort_order": 154
+  },
+  {
+    "id": "gesture_congratulate",
+    "name": "祝贺",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_congratulate.png",
+    "initial_quantity": 1,
+    "sort_order": 155
+  },
+  {
+    "id": "gesture_defiance",
+    "name": "挑衅",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_defiance.png",
+    "initial_quantity": 1,
+    "sort_order": 156
+  },
+  {
+    "id": "gesture_disdain",
+    "name": "蔑视",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_disdain.png",
+    "initial_quantity": 1,
+    "sort_order": 157
+  },
+  {
+    "id": "gesture_help",
+    "name": "呼救",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_help.png",
+    "initial_quantity": 1,
+    "sort_order": 158
+  },
+  {
+    "id": "gesture_mj",
+    "name": "迈克的经典舞步",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_mj.png",
+    "initial_quantity": 1,
+    "sort_order": 159
+  },
+  {
+    "id": "gesture_nobody",
+    "name": "nobody",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_nobody.png",
+    "initial_quantity": 1,
+    "sort_order": 160
+  },
+  {
+    "id": "gesture_pity",
+    "name": "无奈",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_pity.png",
+    "initial_quantity": 1,
+    "sort_order": 161
+  },
+  {
+    "id": "gesture_ride",
+    "name": "骑马舞",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_ride.png",
+    "initial_quantity": 1,
+    "sort_order": 162
+  },
+  {
+    "id": "gesture_russia",
+    "name": "民族舞1",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_russia.png",
+    "initial_quantity": 1,
+    "sort_order": 163
+  },
+  {
+    "id": "gesture_salute",
+    "name": "敬礼",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_salute.png",
+    "initial_quantity": 1,
+    "sort_order": 164
+  },
+  {
+    "id": "gesture_street1",
+    "name": "街舞1",
+    "kind": "gesture",
+    "category": 2,
+    "icon": "res://assets/lobby/items/gesture_street1.png",
+    "initial_quantity": 1,
+    "sort_order": 165
+  },
+  {
+    "id": "gift_mooncake",
+    "name": "月饼",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gift_mooncake.png",
+    "initial_quantity": 999,
+    "sort_order": 166
+  },
+  {
+    "id": "gift_sweet",
+    "name": "糖果",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gift_sweet.png",
+    "initial_quantity": 999,
+    "sort_order": 167
+  },
+  {
+    "id": "gift_zongzi",
+    "name": "粽子",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/gift_zongzi.png",
+    "initial_quantity": 999,
+    "sort_order": 168
+  },
+  {
+    "id": "handage_02",
+    "name": "优质绷带",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/handage_02.png",
+    "initial_quantity": 999,
+    "sort_order": 169
+  },
+  {
+    "id": "herocard",
+    "name": "英雄卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/herocard.png",
+    "initial_quantity": 999,
+    "sort_order": 170
+  },
+  {
+    "id": "human0104",
+    "name": "人形宠物 · 0104",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/human0104.png",
+    "initial_quantity": 999,
+    "sort_order": 171
+  },
+  {
+    "id": "human0105",
+    "name": "人形宠物 · 0105",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/human0105.png",
+    "initial_quantity": 999,
+    "sort_order": 172
+  },
+  {
+    "id": "humancard",
+    "name": "角色卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/humancard.png",
+    "initial_quantity": 999,
+    "sort_order": 173
+  },
+  {
+    "id": "instrument_life",
+    "name": "生命探测器",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/instrument_life.png",
+    "initial_quantity": 999,
+    "sort_order": 174
+  },
+  {
+    "id": "intensify_lock",
+    "name": "强化保护券",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/intensify_lock.png",
+    "initial_quantity": 999,
+    "sort_order": 175
+  },
+  {
+    "id": "intensify_luck",
+    "name": "强化增幅剂",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/intensify_luck.png",
+    "initial_quantity": 999,
+    "sort_order": 176
+  },
+  {
+    "id": "intensify_notch",
+    "name": "开槽工具",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/intensify_notch.png",
+    "initial_quantity": 999,
+    "sort_order": 177
+  },
+  {
+    "id": "intensify_release",
+    "name": "强化解除工具",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/intensify_release.png",
+    "initial_quantity": 999,
+    "sort_order": 178
+  },
+  {
+    "id": "intensify_translation",
+    "name": "强化转移工具",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/intensify_translation.png",
+    "initial_quantity": 999,
+    "sort_order": 179
+  },
+  {
+    "id": "intensify_unchain",
+    "name": "解锁工具",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/intensify_unchain.png",
+    "initial_quantity": 999,
+    "sort_order": 180
+  },
+  {
+    "id": "leechdom_blood_serum",
+    "name": "抗毒血清",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/leechdom_blood_serum.png",
+    "initial_quantity": 999,
+    "sort_order": 181
+  },
+  {
+    "id": "leechdom_cardiac",
+    "name": "强心剂",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/leechdom_cardiac.png",
+    "initial_quantity": 999,
+    "sort_order": 182
+  },
+  {
+    "id": "leechdom_first_aid_kit",
+    "name": "急救包",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/leechdom_first_aid_kit.png",
+    "initial_quantity": 999,
+    "sort_order": 183
+  },
+  {
+    "id": "leechdom_first_aid_kit_pet",
+    "name": "宠物急救包",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/leechdom_first_aid_kit_pet.png",
+    "initial_quantity": 999,
+    "sort_order": 184
+  },
+  {
+    "id": "libao01",
+    "name": "礼包 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/libao01.png",
+    "initial_quantity": 999,
+    "sort_order": 185
+  },
+  {
+    "id": "libao02",
+    "name": "礼包 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/libao02.png",
+    "initial_quantity": 999,
+    "sort_order": 186
+  },
+  {
+    "id": "libao03",
+    "name": "礼包 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/libao03.png",
+    "initial_quantity": 999,
+    "sort_order": 187
+  },
+  {
+    "id": "libao04",
+    "name": "礼包 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/libao04.png",
+    "initial_quantity": 999,
+    "sort_order": 188
+  },
+  {
+    "id": "loudspeaker",
+    "name": "大喇叭 · ",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/loudspeaker.png",
+    "initial_quantity": 999,
+    "sort_order": 189
+  },
+  {
+    "id": "loudspeaker_blue",
+    "name": "大喇叭 · blue",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/loudspeaker_blue.png",
+    "initial_quantity": 999,
+    "sort_order": 190
+  },
+  {
+    "id": "loudspeaker_gold",
+    "name": "大喇叭 · gold",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/loudspeaker_gold.png",
+    "initial_quantity": 999,
+    "sort_order": 191
+  },
+  {
+    "id": "loudspeaker_green",
+    "name": "大喇叭 · green",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/loudspeaker_green.png",
+    "initial_quantity": 999,
+    "sort_order": 192
+  },
+  {
+    "id": "loudspeaker_purple",
+    "name": "大喇叭 · purple",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/loudspeaker_purple.png",
+    "initial_quantity": 999,
+    "sort_order": 193
+  },
+  {
+    "id": "loudspeaker_red",
+    "name": "大喇叭 · red",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/loudspeaker_red.png",
+    "initial_quantity": 999,
+    "sort_order": 194
+  },
+  {
+    "id": "maskant",
+    "name": "保护剂",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/maskant.png",
+    "initial_quantity": 999,
+    "sort_order": 195
+  },
+  {
+    "id": "medal_glory",
+    "name": "荣誉勋章",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/medal_glory.png",
+    "initial_quantity": 999,
+    "sort_order": 196
+  },
+  {
+    "id": "monster01",
+    "name": "怪兽宠物 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/monster01.png",
+    "initial_quantity": 999,
+    "sort_order": 197
+  },
+  {
+    "id": "monster02",
+    "name": "怪兽宠物 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/monster02.png",
+    "initial_quantity": 999,
+    "sort_order": 198
+  },
+  {
+    "id": "monster03",
+    "name": "怪兽宠物 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/monster03.png",
+    "initial_quantity": 999,
+    "sort_order": 199
+  },
+  {
+    "id": "monster04",
+    "name": "怪兽宠物 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/monster04.png",
+    "initial_quantity": 999,
+    "sort_order": 200
+  },
+  {
+    "id": "monster05",
+    "name": "怪兽宠物 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/monster05.png",
+    "initial_quantity": 999,
+    "sort_order": 201
+  },
+  {
+    "id": "pet_food01",
+    "name": "宠物口粮 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/pet_food01.png",
+    "initial_quantity": 999,
+    "sort_order": 202
+  },
+  {
+    "id": "pet_food02",
+    "name": "宠物口粮 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/pet_food02.png",
+    "initial_quantity": 999,
+    "sort_order": 203
+  },
+  {
+    "id": "pet_food03",
+    "name": "宠物口粮 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/pet_food03.png",
+    "initial_quantity": 999,
+    "sort_order": 204
+  },
+  {
+    "id": "pet_food04",
+    "name": "宠物口粮 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/pet_food04.png",
+    "initial_quantity": 999,
+    "sort_order": 205
+  },
+  {
+    "id": "pet_food05",
+    "name": "宠物口粮 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/pet_food05.png",
+    "initial_quantity": 999,
+    "sort_order": 206
+  },
+  {
+    "id": "pet_skill01",
+    "name": "宠物技能书",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/pet_skill01.png",
+    "initial_quantity": 999,
+    "sort_order": 207
+  },
+  {
+    "id": "piece_29",
+    "name": "碎片 · 29",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_29.png",
+    "initial_quantity": 999,
+    "sort_order": 208
+  },
+  {
+    "id": "piece_30",
+    "name": "碎片 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_30.png",
+    "initial_quantity": 999,
+    "sort_order": 209
+  },
+  {
+    "id": "piece_31",
+    "name": "碎片 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_31.png",
+    "initial_quantity": 999,
+    "sort_order": 210
+  },
+  {
+    "id": "piece_32",
+    "name": "碎片 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_32.png",
+    "initial_quantity": 999,
+    "sort_order": 211
+  },
+  {
+    "id": "piece_33",
+    "name": "碎片 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_33.png",
+    "initial_quantity": 999,
+    "sort_order": 212
+  },
+  {
+    "id": "piece_34",
+    "name": "碎片 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_34.png",
+    "initial_quantity": 999,
+    "sort_order": 213
+  },
+  {
+    "id": "piece_35",
+    "name": "碎片 · 35",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_35.png",
+    "initial_quantity": 999,
+    "sort_order": 214
+  },
+  {
+    "id": "piece_36",
+    "name": "碎片 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_36.png",
+    "initial_quantity": 999,
+    "sort_order": 215
+  },
+  {
+    "id": "piece_37",
+    "name": "碎片 · 37",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_37.png",
+    "initial_quantity": 999,
+    "sort_order": 216
+  },
+  {
+    "id": "piece_38",
+    "name": "碎片 · 38",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_38.png",
+    "initial_quantity": 999,
+    "sort_order": 217
+  },
+  {
+    "id": "piece_39",
+    "name": "碎片 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_39.png",
+    "initial_quantity": 999,
+    "sort_order": 218
+  },
+  {
+    "id": "piece_40",
+    "name": "碎片 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_40.png",
+    "initial_quantity": 999,
+    "sort_order": 219
+  },
+  {
+    "id": "piece_41",
+    "name": "碎片 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_41.png",
+    "initial_quantity": 999,
+    "sort_order": 220
+  },
+  {
+    "id": "piece_42",
+    "name": "碎片 · 42",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_42.png",
+    "initial_quantity": 999,
+    "sort_order": 221
+  },
+  {
+    "id": "piece_43",
+    "name": "碎片 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_43.png",
+    "initial_quantity": 999,
+    "sort_order": 222
+  },
+  {
+    "id": "piece_44",
+    "name": "碎片 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_44.png",
+    "initial_quantity": 999,
+    "sort_order": 223
+  },
+  {
+    "id": "piece_45",
+    "name": "碎片 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_45.png",
+    "initial_quantity": 999,
+    "sort_order": 224
+  },
+  {
+    "id": "piece_46",
+    "name": "碎片 · 46",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_46.png",
+    "initial_quantity": 999,
+    "sort_order": 225
+  },
+  {
+    "id": "piece_47",
+    "name": "碎片 · 47",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_47.png",
+    "initial_quantity": 999,
+    "sort_order": 226
+  },
+  {
+    "id": "piece_48",
+    "name": "碎片 · 48",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_48.png",
+    "initial_quantity": 999,
+    "sort_order": 227
+  },
+  {
+    "id": "piece_49",
+    "name": "碎片 · 49",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_49.png",
+    "initial_quantity": 999,
+    "sort_order": 228
+  },
+  {
+    "id": "piece_50",
+    "name": "碎片 · 50",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_50.png",
+    "initial_quantity": 999,
+    "sort_order": 229
+  },
+  {
+    "id": "piece_51",
+    "name": "碎片 · 51",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_51.png",
+    "initial_quantity": 999,
+    "sort_order": 230
+  },
+  {
+    "id": "piece_52",
+    "name": "碎片 · 52",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_52.png",
+    "initial_quantity": 999,
+    "sort_order": 231
+  },
+  {
+    "id": "piece_53",
+    "name": "碎片 · 53",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_53.png",
+    "initial_quantity": 999,
+    "sort_order": 232
+  },
+  {
+    "id": "piece_54",
+    "name": "碎片 · 54",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_54.png",
+    "initial_quantity": 999,
+    "sort_order": 233
+  },
+  {
+    "id": "piece_55",
+    "name": "碎片 · 55",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_55.png",
+    "initial_quantity": 999,
+    "sort_order": 234
+  },
+  {
+    "id": "piece_56",
+    "name": "碎片 · 56",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_56.png",
+    "initial_quantity": 999,
+    "sort_order": 235
+  },
+  {
+    "id": "piece_57",
+    "name": "碎片 · 57",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_57.png",
+    "initial_quantity": 999,
+    "sort_order": 236
+  },
+  {
+    "id": "piece_58",
+    "name": "碎片 · 58",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_58.png",
+    "initial_quantity": 999,
+    "sort_order": 237
+  },
+  {
+    "id": "piece_59",
+    "name": "碎片 · 59",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_59.png",
+    "initial_quantity": 999,
+    "sort_order": 238
+  },
+  {
+    "id": "piece_60",
+    "name": "碎片 · 60",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_60.png",
+    "initial_quantity": 999,
+    "sort_order": 239
+  },
+  {
+    "id": "piece_61",
+    "name": "碎片 · 61",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_61.png",
+    "initial_quantity": 999,
+    "sort_order": 240
+  },
+  {
+    "id": "piece_62",
+    "name": "碎片 · 62",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_62.png",
+    "initial_quantity": 999,
+    "sort_order": 241
+  },
+  {
+    "id": "piece_63",
+    "name": "碎片 · 63",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_63.png",
+    "initial_quantity": 999,
+    "sort_order": 242
+  },
+  {
+    "id": "piece_64",
+    "name": "碎片 · 64",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_64.png",
+    "initial_quantity": 999,
+    "sort_order": 243
+  },
+  {
+    "id": "piece_65",
+    "name": "碎片 · 65",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_65.png",
+    "initial_quantity": 999,
+    "sort_order": 244
+  },
+  {
+    "id": "piece_66",
+    "name": "碎片 · 66",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_66.png",
+    "initial_quantity": 999,
+    "sort_order": 245
+  },
+  {
+    "id": "piece_67",
+    "name": "碎片 · 67",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_67.png",
+    "initial_quantity": 999,
+    "sort_order": 246
+  },
+  {
+    "id": "piece_68",
+    "name": "碎片 · 68",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_68.png",
+    "initial_quantity": 999,
+    "sort_order": 247
+  },
+  {
+    "id": "piece_69",
+    "name": "碎片 · 69",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_69.png",
+    "initial_quantity": 999,
+    "sort_order": 248
+  },
+  {
+    "id": "piece_70",
+    "name": "碎片 · 70",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_70.png",
+    "initial_quantity": 999,
+    "sort_order": 249
+  },
+  {
+    "id": "piece_72",
+    "name": "碎片 · 72",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_72.png",
+    "initial_quantity": 999,
+    "sort_order": 250
+  },
+  {
+    "id": "piece_73",
+    "name": "碎片 · 73",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_73.png",
+    "initial_quantity": 999,
+    "sort_order": 251
+  },
+  {
+    "id": "piece_74",
+    "name": "碎片 · 74",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_74.png",
+    "initial_quantity": 999,
+    "sort_order": 252
+  },
+  {
+    "id": "piece_75",
+    "name": "碎片 · 75",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_75.png",
+    "initial_quantity": 999,
+    "sort_order": 253
+  },
+  {
+    "id": "piece_76",
+    "name": "碎片 · 76",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_76.png",
+    "initial_quantity": 999,
+    "sort_order": 254
+  },
+  {
+    "id": "piece_77",
+    "name": "碎片 · 77",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_77.png",
+    "initial_quantity": 999,
+    "sort_order": 255
+  },
+  {
+    "id": "piece_78",
+    "name": "碎片 · 78",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_78.png",
+    "initial_quantity": 999,
+    "sort_order": 256
+  },
+  {
+    "id": "piece_79",
+    "name": "碎片 · 79",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_79.png",
+    "initial_quantity": 999,
+    "sort_order": 257
+  },
+  {
+    "id": "piece_80",
+    "name": "碎片 · 80",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_80.png",
+    "initial_quantity": 999,
+    "sort_order": 258
+  },
+  {
+    "id": "piece_81",
+    "name": "碎片 · 81",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_81.png",
+    "initial_quantity": 999,
+    "sort_order": 259
+  },
+  {
+    "id": "piece_82",
+    "name": "碎片 · 82",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_82.png",
+    "initial_quantity": 999,
+    "sort_order": 260
+  },
+  {
+    "id": "piece_83",
+    "name": "碎片 · 83",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_83.png",
+    "initial_quantity": 999,
+    "sort_order": 261
+  },
+  {
+    "id": "piece_84",
+    "name": "碎片 · 84",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_84.png",
+    "initial_quantity": 999,
+    "sort_order": 262
+  },
+  {
+    "id": "piece_85",
+    "name": "碎片 · 85",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_85.png",
+    "initial_quantity": 999,
+    "sort_order": 263
+  },
+  {
+    "id": "piece_86",
+    "name": "碎片 · 86",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_86.png",
+    "initial_quantity": 999,
+    "sort_order": 264
+  },
+  {
+    "id": "piece_87",
+    "name": "碎片 · 87",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_87.png",
+    "initial_quantity": 999,
+    "sort_order": 265
+  },
+  {
+    "id": "piece_88",
+    "name": "碎片 · 88",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_88.png",
+    "initial_quantity": 999,
+    "sort_order": 266
+  },
+  {
+    "id": "piece_89",
+    "name": "碎片 · 89",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_89.png",
+    "initial_quantity": 999,
+    "sort_order": 267
+  },
+  {
+    "id": "piece_90",
+    "name": "碎片 · 90",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_90.png",
+    "initial_quantity": 999,
+    "sort_order": 268
+  },
+  {
+    "id": "piece_91",
+    "name": "碎片 · 91",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_91.png",
+    "initial_quantity": 999,
+    "sort_order": 269
+  },
+  {
+    "id": "piece_92",
+    "name": "碎片 · 92",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_92.png",
+    "initial_quantity": 999,
+    "sort_order": 270
+  },
+  {
+    "id": "piece_93",
+    "name": "碎片 · 93",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_93.png",
+    "initial_quantity": 999,
+    "sort_order": 271
+  },
+  {
+    "id": "piece_94",
+    "name": "碎片 · 94",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_94.png",
+    "initial_quantity": 999,
+    "sort_order": 272
+  },
+  {
+    "id": "piece_95",
+    "name": "碎片 · 95",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_95.png",
+    "initial_quantity": 999,
+    "sort_order": 273
+  },
+  {
+    "id": "piece_96",
+    "name": "碎片 · 96",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_96.png",
+    "initial_quantity": 999,
+    "sort_order": 274
+  },
+  {
+    "id": "piece_97",
+    "name": "碎片 · 97",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_97.png",
+    "initial_quantity": 999,
+    "sort_order": 275
+  },
+  {
+    "id": "piece_bow_15",
+    "name": "碎片：复合弓 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_15.png",
+    "initial_quantity": 999,
+    "sort_order": 276
+  },
+  {
+    "id": "piece_bow_17",
+    "name": "碎片：复合弓 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_17.png",
+    "initial_quantity": 999,
+    "sort_order": 277
+  },
+  {
+    "id": "piece_bow_26",
+    "name": "碎片：复合弓 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_26.png",
+    "initial_quantity": 999,
+    "sort_order": 278
+  },
+  {
+    "id": "piece_bow_27",
+    "name": "碎片：复合弓 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_27.png",
+    "initial_quantity": 999,
+    "sort_order": 279
+  },
+  {
+    "id": "piece_bow_28",
+    "name": "碎片：复合弓 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_28.png",
+    "initial_quantity": 999,
+    "sort_order": 280
+  },
+  {
+    "id": "piece_bow_30",
+    "name": "碎片：复合弓 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_30.png",
+    "initial_quantity": 999,
+    "sort_order": 281
+  },
+  {
+    "id": "piece_bow_31",
+    "name": "碎片：复合弓 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_31.png",
+    "initial_quantity": 999,
+    "sort_order": 282
+  },
+  {
+    "id": "piece_bow_32",
+    "name": "碎片：复合弓 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_32.png",
+    "initial_quantity": 999,
+    "sort_order": 283
+  },
+  {
+    "id": "piece_bow_33",
+    "name": "碎片：复合弓 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_33.png",
+    "initial_quantity": 999,
+    "sort_order": 284
+  },
+  {
+    "id": "piece_bow_34",
+    "name": "碎片：复合弓 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_34.png",
+    "initial_quantity": 999,
+    "sort_order": 285
+  },
+  {
+    "id": "piece_bow_36",
+    "name": "碎片：复合弓 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_36.png",
+    "initial_quantity": 999,
+    "sort_order": 286
+  },
+  {
+    "id": "piece_bow_39",
+    "name": "碎片：复合弓 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_39.png",
+    "initial_quantity": 999,
+    "sort_order": 287
+  },
+  {
+    "id": "piece_bow_40",
+    "name": "碎片：复合弓 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_40.png",
+    "initial_quantity": 999,
+    "sort_order": 288
+  },
+  {
+    "id": "piece_bow_41",
+    "name": "碎片：复合弓 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_41.png",
+    "initial_quantity": 999,
+    "sort_order": 289
+  },
+  {
+    "id": "piece_bow_43",
+    "name": "碎片：复合弓 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_43.png",
+    "initial_quantity": 999,
+    "sort_order": 290
+  },
+  {
+    "id": "piece_bow_44",
+    "name": "碎片：复合弓 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_44.png",
+    "initial_quantity": 999,
+    "sort_order": 291
+  },
+  {
+    "id": "piece_bow_45",
+    "name": "碎片：复合弓 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_bow_45.png",
+    "initial_quantity": 999,
+    "sort_order": 292
+  },
+  {
+    "id": "piece_crossbow_15",
+    "name": "碎片：生化弩 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_15.png",
+    "initial_quantity": 999,
+    "sort_order": 293
+  },
+  {
+    "id": "piece_crossbow_21",
+    "name": "碎片：生化弩 · 21",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_21.png",
+    "initial_quantity": 999,
+    "sort_order": 294
+  },
+  {
+    "id": "piece_crossbow_26",
+    "name": "碎片：生化弩 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_26.png",
+    "initial_quantity": 999,
+    "sort_order": 295
+  },
+  {
+    "id": "piece_crossbow_27",
+    "name": "碎片：生化弩 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_27.png",
+    "initial_quantity": 999,
+    "sort_order": 296
+  },
+  {
+    "id": "piece_crossbow_28",
+    "name": "碎片：生化弩 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_28.png",
+    "initial_quantity": 999,
+    "sort_order": 297
+  },
+  {
+    "id": "piece_crossbow_31",
+    "name": "碎片：生化弩 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_31.png",
+    "initial_quantity": 999,
+    "sort_order": 298
+  },
+  {
+    "id": "piece_crossbow_32",
+    "name": "碎片：生化弩 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_32.png",
+    "initial_quantity": 999,
+    "sort_order": 299
+  },
+  {
+    "id": "piece_crossbow_33",
+    "name": "碎片：生化弩 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_33.png",
+    "initial_quantity": 999,
+    "sort_order": 300
+  },
+  {
+    "id": "piece_crossbow_34",
+    "name": "碎片：生化弩 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_34.png",
+    "initial_quantity": 999,
+    "sort_order": 301
+  },
+  {
+    "id": "piece_crossbow_36",
+    "name": "碎片：生化弩 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_36.png",
+    "initial_quantity": 999,
+    "sort_order": 302
+  },
+  {
+    "id": "piece_crossbow_39",
+    "name": "碎片：生化弩 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_39.png",
+    "initial_quantity": 999,
+    "sort_order": 303
+  },
+  {
+    "id": "piece_crossbow_40",
+    "name": "碎片：生化弩 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_40.png",
+    "initial_quantity": 999,
+    "sort_order": 304
+  },
+  {
+    "id": "piece_crossbow_41",
+    "name": "碎片：生化弩 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_41.png",
+    "initial_quantity": 999,
+    "sort_order": 305
+  },
+  {
+    "id": "piece_crossbow_43",
+    "name": "碎片：生化弩 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_43.png",
+    "initial_quantity": 999,
+    "sort_order": 306
+  },
+  {
+    "id": "piece_crossbow_44",
+    "name": "碎片：生化弩 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_44.png",
+    "initial_quantity": 999,
+    "sort_order": 307
+  },
+  {
+    "id": "piece_crossbow_45",
+    "name": "碎片：生化弩 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_crossbow_45.png",
+    "initial_quantity": 999,
+    "sort_order": 308
+  },
+  {
+    "id": "piece_grenade_15",
+    "name": "碎片：手雷 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_15.png",
+    "initial_quantity": 999,
+    "sort_order": 309
+  },
+  {
+    "id": "piece_grenade_26",
+    "name": "碎片：手雷 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_26.png",
+    "initial_quantity": 999,
+    "sort_order": 310
+  },
+  {
+    "id": "piece_grenade_27",
+    "name": "碎片：手雷 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_27.png",
+    "initial_quantity": 999,
+    "sort_order": 311
+  },
+  {
+    "id": "piece_grenade_28",
+    "name": "碎片：手雷 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_28.png",
+    "initial_quantity": 999,
+    "sort_order": 312
+  },
+  {
+    "id": "piece_grenade_30",
+    "name": "碎片：手雷 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_30.png",
+    "initial_quantity": 999,
+    "sort_order": 313
+  },
+  {
+    "id": "piece_grenade_31",
+    "name": "碎片：手雷 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_31.png",
+    "initial_quantity": 999,
+    "sort_order": 314
+  },
+  {
+    "id": "piece_grenade_33",
+    "name": "碎片：手雷 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_33.png",
+    "initial_quantity": 999,
+    "sort_order": 315
+  },
+  {
+    "id": "piece_grenade_34",
+    "name": "碎片：手雷 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_34.png",
+    "initial_quantity": 999,
+    "sort_order": 316
+  },
+  {
+    "id": "piece_grenade_36",
+    "name": "碎片：手雷 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_36.png",
+    "initial_quantity": 999,
+    "sort_order": 317
+  },
+  {
+    "id": "piece_grenade_39",
+    "name": "碎片：手雷 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_39.png",
+    "initial_quantity": 999,
+    "sort_order": 318
+  },
+  {
+    "id": "piece_grenade_40",
+    "name": "碎片：手雷 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_40.png",
+    "initial_quantity": 999,
+    "sort_order": 319
+  },
+  {
+    "id": "piece_grenade_41",
+    "name": "碎片：手雷 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_41.png",
+    "initial_quantity": 999,
+    "sort_order": 320
+  },
+  {
+    "id": "piece_grenade_43",
+    "name": "碎片：手雷 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_43.png",
+    "initial_quantity": 999,
+    "sort_order": 321
+  },
+  {
+    "id": "piece_grenade_44",
+    "name": "碎片：手雷 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_44.png",
+    "initial_quantity": 999,
+    "sort_order": 322
+  },
+  {
+    "id": "piece_grenade_45",
+    "name": "碎片：手雷 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenade_45.png",
+    "initial_quantity": 999,
+    "sort_order": 323
+  },
+  {
+    "id": "piece_grenadelauncher_15",
+    "name": "碎片：榴弹发射器 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_15.png",
+    "initial_quantity": 999,
+    "sort_order": 324
+  },
+  {
+    "id": "piece_grenadelauncher_21",
+    "name": "碎片：榴弹发射器 · 21",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_21.png",
+    "initial_quantity": 999,
+    "sort_order": 325
+  },
+  {
+    "id": "piece_grenadelauncher_26",
+    "name": "碎片：榴弹发射器 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_26.png",
+    "initial_quantity": 999,
+    "sort_order": 326
+  },
+  {
+    "id": "piece_grenadelauncher_27",
+    "name": "碎片：榴弹发射器 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_27.png",
+    "initial_quantity": 999,
+    "sort_order": 327
+  },
+  {
+    "id": "piece_grenadelauncher_28",
+    "name": "碎片：榴弹发射器 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_28.png",
+    "initial_quantity": 999,
+    "sort_order": 328
+  },
+  {
+    "id": "piece_grenadelauncher_31",
+    "name": "碎片：榴弹发射器 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_31.png",
+    "initial_quantity": 999,
+    "sort_order": 329
+  },
+  {
+    "id": "piece_grenadelauncher_32",
+    "name": "碎片：榴弹发射器 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_32.png",
+    "initial_quantity": 999,
+    "sort_order": 330
+  },
+  {
+    "id": "piece_grenadelauncher_33",
+    "name": "碎片：榴弹发射器 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_33.png",
+    "initial_quantity": 999,
+    "sort_order": 331
+  },
+  {
+    "id": "piece_grenadelauncher_34",
+    "name": "碎片：榴弹发射器 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_34.png",
+    "initial_quantity": 999,
+    "sort_order": 332
+  },
+  {
+    "id": "piece_grenadelauncher_36",
+    "name": "碎片：榴弹发射器 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_36.png",
+    "initial_quantity": 999,
+    "sort_order": 333
+  },
+  {
+    "id": "piece_grenadelauncher_39",
+    "name": "碎片：榴弹发射器 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_39.png",
+    "initial_quantity": 999,
+    "sort_order": 334
+  },
+  {
+    "id": "piece_grenadelauncher_40",
+    "name": "碎片：榴弹发射器 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_40.png",
+    "initial_quantity": 999,
+    "sort_order": 335
+  },
+  {
+    "id": "piece_grenadelauncher_41",
+    "name": "碎片：榴弹发射器 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_41.png",
+    "initial_quantity": 999,
+    "sort_order": 336
+  },
+  {
+    "id": "piece_grenadelauncher_44",
+    "name": "碎片：榴弹发射器 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_44.png",
+    "initial_quantity": 999,
+    "sort_order": 337
+  },
+  {
+    "id": "piece_grenadelauncher_45",
+    "name": "碎片：榴弹发射器 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_grenadelauncher_45.png",
+    "initial_quantity": 999,
+    "sort_order": 338
+  },
+  {
+    "id": "piece_knives_15",
+    "name": "碎片：短刀 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_15.png",
+    "initial_quantity": 999,
+    "sort_order": 339
+  },
+  {
+    "id": "piece_knives_17",
+    "name": "碎片：短刀 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_17.png",
+    "initial_quantity": 999,
+    "sort_order": 340
+  },
+  {
+    "id": "piece_knives_26",
+    "name": "碎片：短刀 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_26.png",
+    "initial_quantity": 999,
+    "sort_order": 341
+  },
+  {
+    "id": "piece_knives_27",
+    "name": "碎片：短刀 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_27.png",
+    "initial_quantity": 999,
+    "sort_order": 342
+  },
+  {
+    "id": "piece_knives_28",
+    "name": "碎片：短刀 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_28.png",
+    "initial_quantity": 999,
+    "sort_order": 343
+  },
+  {
+    "id": "piece_knives_30",
+    "name": "碎片：短刀 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_30.png",
+    "initial_quantity": 999,
+    "sort_order": 344
+  },
+  {
+    "id": "piece_knives_31",
+    "name": "碎片：短刀 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_31.png",
+    "initial_quantity": 999,
+    "sort_order": 345
+  },
+  {
+    "id": "piece_knives_32",
+    "name": "碎片：短刀 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_32.png",
+    "initial_quantity": 999,
+    "sort_order": 346
+  },
+  {
+    "id": "piece_knives_33",
+    "name": "碎片：短刀 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_33.png",
+    "initial_quantity": 999,
+    "sort_order": 347
+  },
+  {
+    "id": "piece_knives_34",
+    "name": "碎片：短刀 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_34.png",
+    "initial_quantity": 999,
+    "sort_order": 348
+  },
+  {
+    "id": "piece_knives_36",
+    "name": "碎片：短刀 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_36.png",
+    "initial_quantity": 999,
+    "sort_order": 349
+  },
+  {
+    "id": "piece_knives_39",
+    "name": "碎片：短刀 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_39.png",
+    "initial_quantity": 999,
+    "sort_order": 350
+  },
+  {
+    "id": "piece_knives_40",
+    "name": "碎片：短刀 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_40.png",
+    "initial_quantity": 999,
+    "sort_order": 351
+  },
+  {
+    "id": "piece_knives_41",
+    "name": "碎片：短刀 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_41.png",
+    "initial_quantity": 999,
+    "sort_order": 352
+  },
+  {
+    "id": "piece_knives_43",
+    "name": "碎片：短刀 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_43.png",
+    "initial_quantity": 999,
+    "sort_order": 353
+  },
+  {
+    "id": "piece_knives_44",
+    "name": "碎片：短刀 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_44.png",
+    "initial_quantity": 999,
+    "sort_order": 354
+  },
+  {
+    "id": "piece_knives_45",
+    "name": "碎片：短刀 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_knives_45.png",
+    "initial_quantity": 999,
+    "sort_order": 355
+  },
+  {
+    "id": "piece_langwang",
+    "name": "碎片 · langwang",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_langwang.png",
+    "initial_quantity": 999,
+    "sort_order": 356
+  },
+  {
+    "id": "piece_machinegun_15",
+    "name": "碎片：机枪 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_15.png",
+    "initial_quantity": 999,
+    "sort_order": 357
+  },
+  {
+    "id": "piece_machinegun_17",
+    "name": "碎片：机枪 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_17.png",
+    "initial_quantity": 999,
+    "sort_order": 358
+  },
+  {
+    "id": "piece_machinegun_26",
+    "name": "碎片：机枪 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_26.png",
+    "initial_quantity": 999,
+    "sort_order": 359
+  },
+  {
+    "id": "piece_machinegun_27",
+    "name": "碎片：机枪 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_27.png",
+    "initial_quantity": 999,
+    "sort_order": 360
+  },
+  {
+    "id": "piece_machinegun_28",
+    "name": "碎片：机枪 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_28.png",
+    "initial_quantity": 999,
+    "sort_order": 361
+  },
+  {
+    "id": "piece_machinegun_30",
+    "name": "碎片：机枪 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_30.png",
+    "initial_quantity": 999,
+    "sort_order": 362
+  },
+  {
+    "id": "piece_machinegun_31",
+    "name": "碎片：机枪 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_31.png",
+    "initial_quantity": 999,
+    "sort_order": 363
+  },
+  {
+    "id": "piece_machinegun_32",
+    "name": "碎片：机枪 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_32.png",
+    "initial_quantity": 999,
+    "sort_order": 364
+  },
+  {
+    "id": "piece_machinegun_33",
+    "name": "碎片：机枪 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_33.png",
+    "initial_quantity": 999,
+    "sort_order": 365
+  },
+  {
+    "id": "piece_machinegun_34",
+    "name": "碎片：机枪 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_34.png",
+    "initial_quantity": 999,
+    "sort_order": 366
+  },
+  {
+    "id": "piece_machinegun_36",
+    "name": "碎片：机枪 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_36.png",
+    "initial_quantity": 999,
+    "sort_order": 367
+  },
+  {
+    "id": "piece_machinegun_39",
+    "name": "碎片：机枪 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_39.png",
+    "initial_quantity": 999,
+    "sort_order": 368
+  },
+  {
+    "id": "piece_machinegun_40",
+    "name": "碎片：机枪 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_40.png",
+    "initial_quantity": 999,
+    "sort_order": 369
+  },
+  {
+    "id": "piece_machinegun_41",
+    "name": "碎片：机枪 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_41.png",
+    "initial_quantity": 999,
+    "sort_order": 370
+  },
+  {
+    "id": "piece_machinegun_44",
+    "name": "碎片：机枪 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_44.png",
+    "initial_quantity": 999,
+    "sort_order": 371
+  },
+  {
+    "id": "piece_machinegun_45",
+    "name": "碎片：机枪 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_machinegun_45.png",
+    "initial_quantity": 999,
+    "sort_order": 372
+  },
+  {
+    "id": "piece_pistol_15",
+    "name": "碎片：手枪 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_15.png",
+    "initial_quantity": 999,
+    "sort_order": 373
+  },
+  {
+    "id": "piece_pistol_17",
+    "name": "碎片：手枪 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_17.png",
+    "initial_quantity": 999,
+    "sort_order": 374
+  },
+  {
+    "id": "piece_pistol_26",
+    "name": "碎片：手枪 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_26.png",
+    "initial_quantity": 999,
+    "sort_order": 375
+  },
+  {
+    "id": "piece_pistol_27",
+    "name": "碎片：手枪 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_27.png",
+    "initial_quantity": 999,
+    "sort_order": 376
+  },
+  {
+    "id": "piece_pistol_28",
+    "name": "碎片：手枪 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_28.png",
+    "initial_quantity": 999,
+    "sort_order": 377
+  },
+  {
+    "id": "piece_pistol_30",
+    "name": "碎片：手枪 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_30.png",
+    "initial_quantity": 999,
+    "sort_order": 378
+  },
+  {
+    "id": "piece_pistol_31",
+    "name": "碎片：手枪 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_31.png",
+    "initial_quantity": 999,
+    "sort_order": 379
+  },
+  {
+    "id": "piece_pistol_33",
+    "name": "碎片：手枪 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_33.png",
+    "initial_quantity": 999,
+    "sort_order": 380
+  },
+  {
+    "id": "piece_pistol_34",
+    "name": "碎片：手枪 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_34.png",
+    "initial_quantity": 999,
+    "sort_order": 381
+  },
+  {
+    "id": "piece_pistol_36",
+    "name": "碎片：手枪 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_36.png",
+    "initial_quantity": 999,
+    "sort_order": 382
+  },
+  {
+    "id": "piece_pistol_39",
+    "name": "碎片：手枪 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_39.png",
+    "initial_quantity": 999,
+    "sort_order": 383
+  },
+  {
+    "id": "piece_pistol_40",
+    "name": "碎片：手枪 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_40.png",
+    "initial_quantity": 999,
+    "sort_order": 384
+  },
+  {
+    "id": "piece_pistol_41",
+    "name": "碎片：手枪 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_41.png",
+    "initial_quantity": 999,
+    "sort_order": 385
+  },
+  {
+    "id": "piece_pistol_44",
+    "name": "碎片：手枪 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_44.png",
+    "initial_quantity": 999,
+    "sort_order": 386
+  },
+  {
+    "id": "piece_pistol_45",
+    "name": "碎片：手枪 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_pistol_45.png",
+    "initial_quantity": 999,
+    "sort_order": 387
+  },
+  {
+    "id": "piece_ring27",
+    "name": "碎片 · ring27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring27.png",
+    "initial_quantity": 999,
+    "sort_order": 388
+  },
+  {
+    "id": "piece_ring28",
+    "name": "碎片 · ring28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring28.png",
+    "initial_quantity": 999,
+    "sort_order": 389
+  },
+  {
+    "id": "piece_ring29",
+    "name": "碎片 · ring29",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring29.png",
+    "initial_quantity": 999,
+    "sort_order": 390
+  },
+  {
+    "id": "piece_ring30",
+    "name": "碎片 · ring30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring30.png",
+    "initial_quantity": 999,
+    "sort_order": 391
+  },
+  {
+    "id": "piece_ring39",
+    "name": "碎片 · ring39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring39.png",
+    "initial_quantity": 999,
+    "sort_order": 392
+  },
+  {
+    "id": "piece_ring40",
+    "name": "碎片 · ring40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring40.png",
+    "initial_quantity": 999,
+    "sort_order": 393
+  },
+  {
+    "id": "piece_ring41",
+    "name": "碎片 · ring41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring41.png",
+    "initial_quantity": 999,
+    "sort_order": 394
+  },
+  {
+    "id": "piece_ring42",
+    "name": "碎片 · ring42",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring42.png",
+    "initial_quantity": 999,
+    "sort_order": 395
+  },
+  {
+    "id": "piece_ring43",
+    "name": "碎片 · ring43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring43.png",
+    "initial_quantity": 999,
+    "sort_order": 396
+  },
+  {
+    "id": "piece_ring44",
+    "name": "碎片 · ring44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring44.png",
+    "initial_quantity": 999,
+    "sort_order": 397
+  },
+  {
+    "id": "piece_ring45",
+    "name": "碎片 · ring45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring45.png",
+    "initial_quantity": 999,
+    "sort_order": 398
+  },
+  {
+    "id": "piece_ring46",
+    "name": "碎片 · ring46",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring46.png",
+    "initial_quantity": 999,
+    "sort_order": 399
+  },
+  {
+    "id": "piece_ring47",
+    "name": "碎片 · ring47",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring47.png",
+    "initial_quantity": 999,
+    "sort_order": 400
+  },
+  {
+    "id": "piece_ring48",
+    "name": "碎片 · ring48",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring48.png",
+    "initial_quantity": 999,
+    "sort_order": 401
+  },
+  {
+    "id": "piece_ring49",
+    "name": "碎片 · ring49",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring49.png",
+    "initial_quantity": 999,
+    "sort_order": 402
+  },
+  {
+    "id": "piece_ring50",
+    "name": "碎片 · ring50",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring50.png",
+    "initial_quantity": 999,
+    "sort_order": 403
+  },
+  {
+    "id": "piece_ring51",
+    "name": "碎片 · ring51",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring51.png",
+    "initial_quantity": 999,
+    "sort_order": 404
+  },
+  {
+    "id": "piece_ring52",
+    "name": "碎片 · ring52",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring52.png",
+    "initial_quantity": 999,
+    "sort_order": 405
+  },
+  {
+    "id": "piece_ring57",
+    "name": "碎片 · ring57",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring57.png",
+    "initial_quantity": 999,
+    "sort_order": 406
+  },
+  {
+    "id": "piece_ring58",
+    "name": "碎片 · ring58",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring58.png",
+    "initial_quantity": 999,
+    "sort_order": 407
+  },
+  {
+    "id": "piece_ring59",
+    "name": "碎片 · ring59",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring59.png",
+    "initial_quantity": 999,
+    "sort_order": 408
+  },
+  {
+    "id": "piece_ring60",
+    "name": "碎片 · ring60",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring60.png",
+    "initial_quantity": 999,
+    "sort_order": 409
+  },
+  {
+    "id": "piece_ring61",
+    "name": "碎片 · ring61",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring61.png",
+    "initial_quantity": 999,
+    "sort_order": 410
+  },
+  {
+    "id": "piece_ring62",
+    "name": "碎片 · ring62",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring62.png",
+    "initial_quantity": 999,
+    "sort_order": 411
+  },
+  {
+    "id": "piece_ring63",
+    "name": "碎片 · ring63",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_ring63.png",
+    "initial_quantity": 999,
+    "sort_order": 412
+  },
+  {
+    "id": "piece_rpg_15",
+    "name": "碎片：火箭筒 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_15.png",
+    "initial_quantity": 999,
+    "sort_order": 413
+  },
+  {
+    "id": "piece_rpg_17",
+    "name": "碎片：火箭筒 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_17.png",
+    "initial_quantity": 999,
+    "sort_order": 414
+  },
+  {
+    "id": "piece_rpg_26",
+    "name": "碎片：火箭筒 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_26.png",
+    "initial_quantity": 999,
+    "sort_order": 415
+  },
+  {
+    "id": "piece_rpg_27",
+    "name": "碎片：火箭筒 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_27.png",
+    "initial_quantity": 999,
+    "sort_order": 416
+  },
+  {
+    "id": "piece_rpg_28",
+    "name": "碎片：火箭筒 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_28.png",
+    "initial_quantity": 999,
+    "sort_order": 417
+  },
+  {
+    "id": "piece_rpg_30",
+    "name": "碎片：火箭筒 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_30.png",
+    "initial_quantity": 999,
+    "sort_order": 418
+  },
+  {
+    "id": "piece_rpg_31",
+    "name": "碎片：火箭筒 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_31.png",
+    "initial_quantity": 999,
+    "sort_order": 419
+  },
+  {
+    "id": "piece_rpg_33",
+    "name": "碎片：火箭筒 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_33.png",
+    "initial_quantity": 999,
+    "sort_order": 420
+  },
+  {
+    "id": "piece_rpg_34",
+    "name": "碎片：火箭筒 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_34.png",
+    "initial_quantity": 999,
+    "sort_order": 421
+  },
+  {
+    "id": "piece_rpg_36",
+    "name": "碎片：火箭筒 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_36.png",
+    "initial_quantity": 999,
+    "sort_order": 422
+  },
+  {
+    "id": "piece_rpg_39",
+    "name": "碎片：火箭筒 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_39.png",
+    "initial_quantity": 999,
+    "sort_order": 423
+  },
+  {
+    "id": "piece_rpg_40",
+    "name": "碎片：火箭筒 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_40.png",
+    "initial_quantity": 999,
+    "sort_order": 424
+  },
+  {
+    "id": "piece_rpg_41",
+    "name": "碎片：火箭筒 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_41.png",
+    "initial_quantity": 999,
+    "sort_order": 425
+  },
+  {
+    "id": "piece_rpg_43",
+    "name": "碎片：火箭筒 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_43.png",
+    "initial_quantity": 999,
+    "sort_order": 426
+  },
+  {
+    "id": "piece_rpg_44",
+    "name": "碎片：火箭筒 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_44.png",
+    "initial_quantity": 999,
+    "sort_order": 427
+  },
+  {
+    "id": "piece_rpg_45",
+    "name": "碎片：火箭筒 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_rpg_45.png",
+    "initial_quantity": 999,
+    "sort_order": 428
+  },
+  {
+    "id": "piece_shenghuaguaijie",
+    "name": "碎片 · shenghuaguaijie",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shenghuaguaijie.png",
+    "initial_quantity": 999,
+    "sort_order": 429
+  },
+  {
+    "id": "piece_shenghuazongshi",
+    "name": "碎片 · shenghuazongshi",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shenghuazongshi.png",
+    "initial_quantity": 999,
+    "sort_order": 430
+  },
+  {
+    "id": "piece_shield_15",
+    "name": "碎片：盾牌 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_15.png",
+    "initial_quantity": 999,
+    "sort_order": 431
+  },
+  {
+    "id": "piece_shield_17",
+    "name": "碎片：盾牌 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_17.png",
+    "initial_quantity": 999,
+    "sort_order": 432
+  },
+  {
+    "id": "piece_shield_26",
+    "name": "碎片：盾牌 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_26.png",
+    "initial_quantity": 999,
+    "sort_order": 433
+  },
+  {
+    "id": "piece_shield_27",
+    "name": "碎片：盾牌 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_27.png",
+    "initial_quantity": 999,
+    "sort_order": 434
+  },
+  {
+    "id": "piece_shield_28",
+    "name": "碎片：盾牌 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_28.png",
+    "initial_quantity": 999,
+    "sort_order": 435
+  },
+  {
+    "id": "piece_shield_30",
+    "name": "碎片：盾牌 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_30.png",
+    "initial_quantity": 999,
+    "sort_order": 436
+  },
+  {
+    "id": "piece_shield_31",
+    "name": "碎片：盾牌 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_31.png",
+    "initial_quantity": 999,
+    "sort_order": 437
+  },
+  {
+    "id": "piece_shield_32",
+    "name": "碎片：盾牌 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_32.png",
+    "initial_quantity": 999,
+    "sort_order": 438
+  },
+  {
+    "id": "piece_shield_33",
+    "name": "碎片：盾牌 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_33.png",
+    "initial_quantity": 999,
+    "sort_order": 439
+  },
+  {
+    "id": "piece_shield_34",
+    "name": "碎片：盾牌 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_34.png",
+    "initial_quantity": 999,
+    "sort_order": 440
+  },
+  {
+    "id": "piece_shield_36",
+    "name": "碎片：盾牌 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_36.png",
+    "initial_quantity": 999,
+    "sort_order": 441
+  },
+  {
+    "id": "piece_shield_39",
+    "name": "碎片：盾牌 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_39.png",
+    "initial_quantity": 999,
+    "sort_order": 442
+  },
+  {
+    "id": "piece_shield_40",
+    "name": "碎片：盾牌 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_40.png",
+    "initial_quantity": 999,
+    "sort_order": 443
+  },
+  {
+    "id": "piece_shield_41",
+    "name": "碎片：盾牌 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_41.png",
+    "initial_quantity": 999,
+    "sort_order": 444
+  },
+  {
+    "id": "piece_shield_44",
+    "name": "碎片：盾牌 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_44.png",
+    "initial_quantity": 999,
+    "sort_order": 445
+  },
+  {
+    "id": "piece_shield_45",
+    "name": "碎片：盾牌 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shield_45.png",
+    "initial_quantity": 999,
+    "sort_order": 446
+  },
+  {
+    "id": "piece_shotgun_15",
+    "name": "碎片：霰弹枪 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_15.png",
+    "initial_quantity": 999,
+    "sort_order": 447
+  },
+  {
+    "id": "piece_shotgun_17",
+    "name": "碎片：霰弹枪 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_17.png",
+    "initial_quantity": 999,
+    "sort_order": 448
+  },
+  {
+    "id": "piece_shotgun_26",
+    "name": "碎片：霰弹枪 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_26.png",
+    "initial_quantity": 999,
+    "sort_order": 449
+  },
+  {
+    "id": "piece_shotgun_27",
+    "name": "碎片：霰弹枪 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_27.png",
+    "initial_quantity": 999,
+    "sort_order": 450
+  },
+  {
+    "id": "piece_shotgun_28",
+    "name": "碎片：霰弹枪 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_28.png",
+    "initial_quantity": 999,
+    "sort_order": 451
+  },
+  {
+    "id": "piece_shotgun_30",
+    "name": "碎片：霰弹枪 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_30.png",
+    "initial_quantity": 999,
+    "sort_order": 452
+  },
+  {
+    "id": "piece_shotgun_31",
+    "name": "碎片：霰弹枪 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_31.png",
+    "initial_quantity": 999,
+    "sort_order": 453
+  },
+  {
+    "id": "piece_shotgun_33",
+    "name": "碎片：霰弹枪 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_33.png",
+    "initial_quantity": 999,
+    "sort_order": 454
+  },
+  {
+    "id": "piece_shotgun_34",
+    "name": "碎片：霰弹枪 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_34.png",
+    "initial_quantity": 999,
+    "sort_order": 455
+  },
+  {
+    "id": "piece_shotgun_36",
+    "name": "碎片：霰弹枪 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_36.png",
+    "initial_quantity": 999,
+    "sort_order": 456
+  },
+  {
+    "id": "piece_shotgun_39",
+    "name": "碎片：霰弹枪 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_39.png",
+    "initial_quantity": 999,
+    "sort_order": 457
+  },
+  {
+    "id": "piece_shotgun_40",
+    "name": "碎片：霰弹枪 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_40.png",
+    "initial_quantity": 999,
+    "sort_order": 458
+  },
+  {
+    "id": "piece_shotgun_41",
+    "name": "碎片：霰弹枪 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_41.png",
+    "initial_quantity": 999,
+    "sort_order": 459
+  },
+  {
+    "id": "piece_shotgun_44",
+    "name": "碎片：霰弹枪 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_44.png",
+    "initial_quantity": 999,
+    "sort_order": 460
+  },
+  {
+    "id": "piece_shotgun_45",
+    "name": "碎片：霰弹枪 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_shotgun_45.png",
+    "initial_quantity": 999,
+    "sort_order": 461
+  },
+  {
+    "id": "piece_smg_15",
+    "name": "碎片：冲锋枪 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_15.png",
+    "initial_quantity": 999,
+    "sort_order": 462
+  },
+  {
+    "id": "piece_smg_17",
+    "name": "碎片：冲锋枪 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_17.png",
+    "initial_quantity": 999,
+    "sort_order": 463
+  },
+  {
+    "id": "piece_smg_26",
+    "name": "碎片：冲锋枪 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_26.png",
+    "initial_quantity": 999,
+    "sort_order": 464
+  },
+  {
+    "id": "piece_smg_27",
+    "name": "碎片：冲锋枪 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_27.png",
+    "initial_quantity": 999,
+    "sort_order": 465
+  },
+  {
+    "id": "piece_smg_28",
+    "name": "碎片：冲锋枪 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_28.png",
+    "initial_quantity": 999,
+    "sort_order": 466
+  },
+  {
+    "id": "piece_smg_30",
+    "name": "碎片：冲锋枪 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_30.png",
+    "initial_quantity": 999,
+    "sort_order": 467
+  },
+  {
+    "id": "piece_smg_31",
+    "name": "碎片：冲锋枪 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_31.png",
+    "initial_quantity": 999,
+    "sort_order": 468
+  },
+  {
+    "id": "piece_smg_32",
+    "name": "碎片：冲锋枪 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_32.png",
+    "initial_quantity": 999,
+    "sort_order": 469
+  },
+  {
+    "id": "piece_smg_33",
+    "name": "碎片：冲锋枪 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_33.png",
+    "initial_quantity": 999,
+    "sort_order": 470
+  },
+  {
+    "id": "piece_smg_34",
+    "name": "碎片：冲锋枪 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_34.png",
+    "initial_quantity": 999,
+    "sort_order": 471
+  },
+  {
+    "id": "piece_smg_36",
+    "name": "碎片：冲锋枪 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_36.png",
+    "initial_quantity": 999,
+    "sort_order": 472
+  },
+  {
+    "id": "piece_smg_39",
+    "name": "碎片：冲锋枪 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_39.png",
+    "initial_quantity": 999,
+    "sort_order": 473
+  },
+  {
+    "id": "piece_smg_40",
+    "name": "碎片：冲锋枪 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_40.png",
+    "initial_quantity": 999,
+    "sort_order": 474
+  },
+  {
+    "id": "piece_smg_41",
+    "name": "碎片：冲锋枪 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_41.png",
+    "initial_quantity": 999,
+    "sort_order": 475
+  },
+  {
+    "id": "piece_smg_44",
+    "name": "碎片：冲锋枪 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_44.png",
+    "initial_quantity": 999,
+    "sort_order": 476
+  },
+  {
+    "id": "piece_smg_45",
+    "name": "碎片：冲锋枪 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_smg_45.png",
+    "initial_quantity": 999,
+    "sort_order": 477
+  },
+  {
+    "id": "piece_sniperrifle_15",
+    "name": "碎片：狙击枪 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_15.png",
+    "initial_quantity": 999,
+    "sort_order": 478
+  },
+  {
+    "id": "piece_sniperrifle_17",
+    "name": "碎片：狙击枪 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_17.png",
+    "initial_quantity": 999,
+    "sort_order": 479
+  },
+  {
+    "id": "piece_sniperrifle_26",
+    "name": "碎片：狙击枪 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_26.png",
+    "initial_quantity": 999,
+    "sort_order": 480
+  },
+  {
+    "id": "piece_sniperrifle_27",
+    "name": "碎片：狙击枪 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_27.png",
+    "initial_quantity": 999,
+    "sort_order": 481
+  },
+  {
+    "id": "piece_sniperrifle_28",
+    "name": "碎片：狙击枪 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_28.png",
+    "initial_quantity": 999,
+    "sort_order": 482
+  },
+  {
+    "id": "piece_sniperrifle_30",
+    "name": "碎片：狙击枪 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_30.png",
+    "initial_quantity": 999,
+    "sort_order": 483
+  },
+  {
+    "id": "piece_sniperrifle_31",
+    "name": "碎片：狙击枪 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_31.png",
+    "initial_quantity": 999,
+    "sort_order": 484
+  },
+  {
+    "id": "piece_sniperrifle_32",
+    "name": "碎片：狙击枪 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_32.png",
+    "initial_quantity": 999,
+    "sort_order": 485
+  },
+  {
+    "id": "piece_sniperrifle_33",
+    "name": "碎片：狙击枪 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_33.png",
+    "initial_quantity": 999,
+    "sort_order": 486
+  },
+  {
+    "id": "piece_sniperrifle_34",
+    "name": "碎片：狙击枪 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_34.png",
+    "initial_quantity": 999,
+    "sort_order": 487
+  },
+  {
+    "id": "piece_sniperrifle_36",
+    "name": "碎片：狙击枪 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_36.png",
+    "initial_quantity": 999,
+    "sort_order": 488
+  },
+  {
+    "id": "piece_sniperrifle_39",
+    "name": "碎片：狙击枪 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_39.png",
+    "initial_quantity": 999,
+    "sort_order": 489
+  },
+  {
+    "id": "piece_sniperrifle_40",
+    "name": "碎片：狙击枪 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_40.png",
+    "initial_quantity": 999,
+    "sort_order": 490
+  },
+  {
+    "id": "piece_sniperrifle_41",
+    "name": "碎片：狙击枪 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_41.png",
+    "initial_quantity": 999,
+    "sort_order": 491
+  },
+  {
+    "id": "piece_sniperrifle_44",
+    "name": "碎片：狙击枪 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_44.png",
+    "initial_quantity": 999,
+    "sort_order": 492
+  },
+  {
+    "id": "piece_sniperrifle_45",
+    "name": "碎片：狙击枪 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sniperrifle_45.png",
+    "initial_quantity": 999,
+    "sort_order": 493
+  },
+  {
+    "id": "piece_sprayer_15",
+    "name": "碎片：喷雾器 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_15.png",
+    "initial_quantity": 999,
+    "sort_order": 494
+  },
+  {
+    "id": "piece_sprayer_21",
+    "name": "碎片：喷雾器 · 21",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_21.png",
+    "initial_quantity": 999,
+    "sort_order": 495
+  },
+  {
+    "id": "piece_sprayer_26",
+    "name": "碎片：喷雾器 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_26.png",
+    "initial_quantity": 999,
+    "sort_order": 496
+  },
+  {
+    "id": "piece_sprayer_27",
+    "name": "碎片：喷雾器 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_27.png",
+    "initial_quantity": 999,
+    "sort_order": 497
+  },
+  {
+    "id": "piece_sprayer_28",
+    "name": "碎片：喷雾器 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_28.png",
+    "initial_quantity": 999,
+    "sort_order": 498
+  },
+  {
+    "id": "piece_sprayer_31",
+    "name": "碎片：喷雾器 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_31.png",
+    "initial_quantity": 999,
+    "sort_order": 499
+  },
+  {
+    "id": "piece_sprayer_33",
+    "name": "碎片：喷雾器 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_33.png",
+    "initial_quantity": 999,
+    "sort_order": 500
+  },
+  {
+    "id": "piece_sprayer_34",
+    "name": "碎片：喷雾器 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_34.png",
+    "initial_quantity": 999,
+    "sort_order": 501
+  },
+  {
+    "id": "piece_sprayer_36",
+    "name": "碎片：喷雾器 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_36.png",
+    "initial_quantity": 999,
+    "sort_order": 502
+  },
+  {
+    "id": "piece_sprayer_39",
+    "name": "碎片：喷雾器 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_39.png",
+    "initial_quantity": 999,
+    "sort_order": 503
+  },
+  {
+    "id": "piece_sprayer_40",
+    "name": "碎片：喷雾器 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_40.png",
+    "initial_quantity": 999,
+    "sort_order": 504
+  },
+  {
+    "id": "piece_sprayer_41",
+    "name": "碎片：喷雾器 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_41.png",
+    "initial_quantity": 999,
+    "sort_order": 505
+  },
+  {
+    "id": "piece_sprayer_44",
+    "name": "碎片：喷雾器 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_44.png",
+    "initial_quantity": 999,
+    "sort_order": 506
+  },
+  {
+    "id": "piece_sprayer_45",
+    "name": "碎片：喷雾器 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_sprayer_45.png",
+    "initial_quantity": 999,
+    "sort_order": 507
+  },
+  {
+    "id": "piece_wing18",
+    "name": "碎片 · wing18",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing18.png",
+    "initial_quantity": 999,
+    "sort_order": 508
+  },
+  {
+    "id": "piece_wing21",
+    "name": "碎片 · wing21",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing21.png",
+    "initial_quantity": 999,
+    "sort_order": 509
+  },
+  {
+    "id": "piece_wing22",
+    "name": "碎片 · wing22",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing22.png",
+    "initial_quantity": 999,
+    "sort_order": 510
+  },
+  {
+    "id": "piece_wing23",
+    "name": "碎片 · wing23",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing23.png",
+    "initial_quantity": 999,
+    "sort_order": 511
+  },
+  {
+    "id": "piece_wing29",
+    "name": "碎片 · wing29",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing29.png",
+    "initial_quantity": 999,
+    "sort_order": 512
+  },
+  {
+    "id": "piece_wing30",
+    "name": "碎片 · wing30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing30.png",
+    "initial_quantity": 999,
+    "sort_order": 513
+  },
+  {
+    "id": "piece_wing31",
+    "name": "碎片 · wing31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing31.png",
+    "initial_quantity": 999,
+    "sort_order": 514
+  },
+  {
+    "id": "piece_wing32",
+    "name": "碎片 · wing32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing32.png",
+    "initial_quantity": 999,
+    "sort_order": 515
+  },
+  {
+    "id": "piece_wing34",
+    "name": "碎片 · wing34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing34.png",
+    "initial_quantity": 999,
+    "sort_order": 516
+  },
+  {
+    "id": "piece_wing36",
+    "name": "碎片 · wing36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing36.png",
+    "initial_quantity": 999,
+    "sort_order": 517
+  },
+  {
+    "id": "piece_wing37",
+    "name": "碎片 · wing37",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing37.png",
+    "initial_quantity": 999,
+    "sort_order": 518
+  },
+  {
+    "id": "piece_wing38",
+    "name": "碎片 · wing38",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing38.png",
+    "initial_quantity": 999,
+    "sort_order": 519
+  },
+  {
+    "id": "piece_wing40",
+    "name": "碎片 · wing40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing40.png",
+    "initial_quantity": 999,
+    "sort_order": 520
+  },
+  {
+    "id": "piece_wing41",
+    "name": "碎片 · wing41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing41.png",
+    "initial_quantity": 999,
+    "sort_order": 521
+  },
+  {
+    "id": "piece_wing42",
+    "name": "碎片 · wing42",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing42.png",
+    "initial_quantity": 999,
+    "sort_order": 522
+  },
+  {
+    "id": "piece_wing43",
+    "name": "碎片 · wing43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/piece_wing43.png",
+    "initial_quantity": 999,
+    "sort_order": 523
+  },
+  {
+    "id": "ring01_indie",
+    "name": "指环 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring01_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 524
+  },
+  {
+    "id": "ring02_indie",
+    "name": "指环 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring02_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 525
+  },
+  {
+    "id": "ring03_indie",
+    "name": "指环 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring03_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 526
+  },
+  {
+    "id": "ring04_indie",
+    "name": "指环 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring04_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 527
+  },
+  {
+    "id": "ring05_indie",
+    "name": "指环 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring05_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 528
+  },
+  {
+    "id": "ring06_indie",
+    "name": "指环 · 06",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring06_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 529
+  },
+  {
+    "id": "ring07_indie",
+    "name": "指环 · 07",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring07_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 530
+  },
+  {
+    "id": "ring08_indie",
+    "name": "指环 · 08",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring08_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 531
+  },
+  {
+    "id": "ring09_indie",
+    "name": "指环 · 09",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring09_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 532
+  },
+  {
+    "id": "ring10_indie",
+    "name": "指环 · 10",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring10_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 533
+  },
+  {
+    "id": "ring11_indie",
+    "name": "指环 · 11",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring11_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 534
+  },
+  {
+    "id": "ring12_indie",
+    "name": "指环 · 12",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring12_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 535
+  },
+  {
+    "id": "ring13_indie",
+    "name": "指环 · 13",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring13_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 536
+  },
+  {
+    "id": "ring14_indie",
+    "name": "指环 · 14",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring14_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 537
+  },
+  {
+    "id": "ring15_indie",
+    "name": "指环 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring15_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 538
+  },
+  {
+    "id": "ring16_indie",
+    "name": "指环 · 16",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring16_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 539
+  },
+  {
+    "id": "ring17_indie",
+    "name": "指环 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring17_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 540
+  },
+  {
+    "id": "ring18_indie",
+    "name": "指环 · 18",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring18_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 541
+  },
+  {
+    "id": "ring19_indie",
+    "name": "指环 · 19",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring19_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 542
+  },
+  {
+    "id": "ring20_indie",
+    "name": "指环 · 20",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring20_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 543
+  },
+  {
+    "id": "ring21_indie",
+    "name": "指环 · 21",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring21_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 544
+  },
+  {
+    "id": "ring22_indie",
+    "name": "指环 · 22",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring22_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 545
+  },
+  {
+    "id": "ring23_indie",
+    "name": "指环 · 23",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring23_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 546
+  },
+  {
+    "id": "ring24_indie",
+    "name": "指环 · 24",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring24_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 547
+  },
+  {
+    "id": "ring25_indie",
+    "name": "指环 · 25",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring25_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 548
+  },
+  {
+    "id": "ring26_indie",
+    "name": "指环 · 26",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring26_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 549
+  },
+  {
+    "id": "ring27_indie",
+    "name": "指环 · 27",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring27_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 550
+  },
+  {
+    "id": "ring28_indie",
+    "name": "指环 · 28",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring28_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 551
+  },
+  {
+    "id": "ring29_indie",
+    "name": "指环 · 29",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring29_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 552
+  },
+  {
+    "id": "ring30_indie",
+    "name": "指环 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring30_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 553
+  },
+  {
+    "id": "ring31_indie",
+    "name": "指环 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring31_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 554
+  },
+  {
+    "id": "ring32_indie",
+    "name": "指环 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring32_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 555
+  },
+  {
+    "id": "ring33_indie",
+    "name": "指环 · 33",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring33_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 556
+  },
+  {
+    "id": "ring34_indie",
+    "name": "指环 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring34_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 557
+  },
+  {
+    "id": "ring35_indie",
+    "name": "指环 · 35",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring35_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 558
+  },
+  {
+    "id": "ring36_indie",
+    "name": "指环 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring36_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 559
+  },
+  {
+    "id": "ring37_indie",
+    "name": "指环 · 37",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring37_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 560
+  },
+  {
+    "id": "ring38_indie",
+    "name": "指环 · 38",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring38_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 561
+  },
+  {
+    "id": "ring39_indie",
+    "name": "指环 · 39",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring39_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 562
+  },
+  {
+    "id": "ring40_indie",
+    "name": "指环 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring40_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 563
+  },
+  {
+    "id": "ring41_indie",
+    "name": "指环 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring41_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 564
+  },
+  {
+    "id": "ring42_indie",
+    "name": "指环 · 42",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring42_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 565
+  },
+  {
+    "id": "ring43_indie",
+    "name": "指环 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring43_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 566
+  },
+  {
+    "id": "ring44_indie",
+    "name": "指环 · 44",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring44_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 567
+  },
+  {
+    "id": "ring45_indie",
+    "name": "指环 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring45_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 568
+  },
+  {
+    "id": "ring46_indie",
+    "name": "指环 · 46",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring46_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 569
+  },
+  {
+    "id": "ring47_indie",
+    "name": "指环 · 47",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring47_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 570
+  },
+  {
+    "id": "ring48_indie",
+    "name": "指环 · 48",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring48_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 571
+  },
+  {
+    "id": "ring49_indie",
+    "name": "指环 · 49",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring49_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 572
+  },
+  {
+    "id": "ring50_indie",
+    "name": "指环 · 50",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring50_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 573
+  },
+  {
+    "id": "ring51_indie",
+    "name": "指环 · 51",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring51_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 574
+  },
+  {
+    "id": "ring52_indie",
+    "name": "指环 · 52",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring52_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 575
+  },
+  {
+    "id": "ring53_indie",
+    "name": "指环 · 53",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring53_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 576
+  },
+  {
+    "id": "ring54_indie",
+    "name": "指环 · 54",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring54_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 577
+  },
+  {
+    "id": "ring55_indie",
+    "name": "指环 · 55",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring55_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 578
+  },
+  {
+    "id": "ring56_indie",
+    "name": "指环 · 56",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring56_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 579
+  },
+  {
+    "id": "ring57_indie",
+    "name": "指环 · 57",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring57_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 580
+  },
+  {
+    "id": "ring58_indie",
+    "name": "指环 · 58",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring58_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 581
+  },
+  {
+    "id": "ring59_indie",
+    "name": "指环 · 59",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring59_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 582
+  },
+  {
+    "id": "ring60_indie",
+    "name": "指环 · 60",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring60_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 583
+  },
+  {
+    "id": "ring61_indie",
+    "name": "指环 · 61",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring61_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 584
+  },
+  {
+    "id": "ring62_indie",
+    "name": "指环 · 62",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring62_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 585
+  },
+  {
+    "id": "ring63_indie",
+    "name": "指环 · 63",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ring63_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 586
+  },
+  {
+    "id": "sociality_rename",
+    "name": "改名卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/sociality_rename.png",
+    "initial_quantity": 999,
+    "sort_order": 587
+  },
+  {
+    "id": "ticket_anabiosis",
+    "name": "复活券",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ticket_anabiosis.png",
+    "initial_quantity": 999,
+    "sort_order": 588
+  },
+  {
+    "id": "ticket_anabiosis_all",
+    "name": "全队复活券",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ticket_anabiosis_all.png",
+    "initial_quantity": 999,
+    "sort_order": 589
+  },
+  {
+    "id": "ticket_complementarity",
+    "name": "补给券",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/ticket_complementarity.png",
+    "initial_quantity": 999,
+    "sort_order": 590
+  },
+  {
+    "id": "vip01",
+    "name": "VIP贵宾卡",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/vip01.png",
+    "initial_quantity": 999,
+    "sort_order": 591
+  },
+  {
+    "id": "wim_alloy",
+    "name": "合金",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wim_alloy.png",
+    "initial_quantity": 999,
+    "sort_order": 592
+  },
+  {
+    "id": "wim_composite",
+    "name": "复合材料",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wim_composite.png",
+    "initial_quantity": 999,
+    "sort_order": 593
+  },
+  {
+    "id": "wim_detonator",
+    "name": "高能炸药",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wim_detonator.png",
+    "initial_quantity": 999,
+    "sort_order": 594
+  },
+  {
+    "id": "wing01_indie",
+    "name": "翅膀 · 01",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing01_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 595
+  },
+  {
+    "id": "wing02_indie",
+    "name": "翅膀 · 02",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing02_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 596
+  },
+  {
+    "id": "wing03_indie",
+    "name": "翅膀 · 03",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing03_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 597
+  },
+  {
+    "id": "wing04_indie",
+    "name": "翅膀 · 04",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing04_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 598
+  },
+  {
+    "id": "wing05_indie",
+    "name": "翅膀 · 05",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing05_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 599
+  },
+  {
+    "id": "wing07_indie",
+    "name": "翅膀 · 07",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing07_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 600
+  },
+  {
+    "id": "wing08_indie",
+    "name": "翅膀 · 08",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing08_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 601
+  },
+  {
+    "id": "wing09_indie",
+    "name": "翅膀 · 09",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing09_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 602
+  },
+  {
+    "id": "wing10_indie",
+    "name": "翅膀 · 10",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing10_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 603
+  },
+  {
+    "id": "wing12_indie",
+    "name": "翅膀 · 12",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing12_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 604
+  },
+  {
+    "id": "wing13_indie",
+    "name": "翅膀 · 13",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing13_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 605
+  },
+  {
+    "id": "wing14_indie",
+    "name": "翅膀 · 14",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing14_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 606
+  },
+  {
+    "id": "wing15_indie",
+    "name": "翅膀 · 15",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing15_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 607
+  },
+  {
+    "id": "wing16_indie",
+    "name": "翅膀 · 16",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing16_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 608
+  },
+  {
+    "id": "wing17_indie",
+    "name": "翅膀 · 17",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing17_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 609
+  },
+  {
+    "id": "wing18_indie",
+    "name": "翅膀 · 18",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing18_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 610
+  },
+  {
+    "id": "wing21_indie",
+    "name": "翅膀 · 21",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing21_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 611
+  },
+  {
+    "id": "wing22_indie",
+    "name": "翅膀 · 22",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing22_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 612
+  },
+  {
+    "id": "wing23",
+    "name": "翅膀 · 23",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing23.png",
+    "initial_quantity": 999,
+    "sort_order": 613
+  },
+  {
+    "id": "wing23_indie",
+    "name": "翅膀 · 23",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing23_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 614
+  },
+  {
+    "id": "wing29_indie",
+    "name": "翅膀 · 29",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing29_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 615
+  },
+  {
+    "id": "wing30_indie",
+    "name": "翅膀 · 30",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing30_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 616
+  },
+  {
+    "id": "wing31_indie",
+    "name": "翅膀 · 31",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing31_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 617
+  },
+  {
+    "id": "wing32_indie",
+    "name": "翅膀 · 32",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing32_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 618
+  },
+  {
+    "id": "wing34_indie",
+    "name": "翅膀 · 34",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing34_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 619
+  },
+  {
+    "id": "wing35_indie",
+    "name": "翅膀 · 35",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing35_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 620
+  },
+  {
+    "id": "wing36_indie",
+    "name": "翅膀 · 36",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing36_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 621
+  },
+  {
+    "id": "wing37_indie",
+    "name": "翅膀 · 37",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing37_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 622
+  },
+  {
+    "id": "wing38_indie",
+    "name": "翅膀 · 38",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing38_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 623
+  },
+  {
+    "id": "wing40_indie",
+    "name": "翅膀 · 40",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing40_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 624
+  },
+  {
+    "id": "wing41_indie",
+    "name": "翅膀 · 41",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing41_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 625
+  },
+  {
+    "id": "wing42_indie",
+    "name": "翅膀 · 42",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing42_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 626
+  },
+  {
+    "id": "wing43_indie",
+    "name": "翅膀 · 43",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing43_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 627
+  },
+  {
+    "id": "wing45_indie",
+    "name": "翅膀 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing45_indie.png",
+    "initial_quantity": 999,
+    "sort_order": 628
+  },
+  {
+    "id": "wing_45",
+    "name": "翅膀 · 45",
+    "kind": "item",
+    "category": 1,
+    "icon": "res://assets/lobby/items/wing_45.png",
+    "initial_quantity": 999,
+    "sort_order": 629
+  },
+  {
+    "id": "yaoshi_jun",
+    "name": "军用钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_jun.png",
+    "initial_quantity": 999,
+    "sort_order": 630
+  },
+  {
+    "id": "yaoshi_jun_huwei",
+    "name": "护卫兵钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_jun_huwei.png",
+    "initial_quantity": 999,
+    "sort_order": 631
+  },
+  {
+    "id": "yaoshi_jun_shenghuazhuanjia",
+    "name": "生化专家钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_jun_shenghuazhuanjia.png",
+    "initial_quantity": 999,
+    "sort_order": 632
+  },
+  {
+    "id": "yaoshi_jun_tuji",
+    "name": "突击兵钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_jun_tuji.png",
+    "initial_quantity": 999,
+    "sort_order": 633
+  },
+  {
+    "id": "yaoshi_jun_zhongzhuang",
+    "name": "重装兵钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_jun_zhongzhuang.png",
+    "initial_quantity": 999,
+    "sort_order": 634
+  },
+  {
+    "id": "yaoshi_mu",
+    "name": "木钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_mu.png",
+    "initial_quantity": 999,
+    "sort_order": 635
+  },
+  {
+    "id": "yaoshi_tie",
+    "name": "铁钥匙",
+    "kind": "key",
+    "category": 1,
+    "icon": "res://assets/lobby/items/yaoshi_tie.png",
+    "initial_quantity": 999,
+    "sort_order": 636
+  }
+]

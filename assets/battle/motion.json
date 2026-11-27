@@ -1,0 +1,718 @@
+{
+  "smg_01": {
+    "avatar": "res://assets/battle/motion/smg_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/smg_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/smg_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/smg_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/smg_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/smg_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/smg_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/smg_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/smg_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/smg_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/smg_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/smg_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/smg_01/stdchange.anim"
+    }
+  },
+  "shotgun_01": {
+    "avatar": "res://assets/battle/motion/shotgun_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/shotgun_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/shotgun_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/shotgun_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/shotgun_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/shotgun_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/shotgun_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/shotgun_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/shotgun_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/shotgun_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/shotgun_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/shotgun_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/shotgun_01/stdchange.anim"
+    }
+  },
+  "bow_01": {
+    "avatar": "res://assets/battle/motion/bow_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/bow_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/bow_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/bow_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/bow_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/bow_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/bow_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/bow_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/bow_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/bow_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/bow_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/bow_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/bow_01/stdchange.anim"
+    }
+  },
+  "pistol_01": {
+    "avatar": "res://assets/battle/motion/pistol_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/pistol_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/pistol_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/pistol_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/pistol_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/pistol_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/pistol_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/pistol_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/pistol_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/pistol_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/pistol_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/pistol_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/pistol_01/stdchange.anim"
+    }
+  },
+  "sniperrifle_01": {
+    "avatar": "res://assets/battle/motion/sniperrifle_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/sniperrifle_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/sniperrifle_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/sniperrifle_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/sniperrifle_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/sniperrifle_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/sniperrifle_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/sniperrifle_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/sniperrifle_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/sniperrifle_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/sniperrifle_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/sniperrifle_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/sniperrifle_01/stdchange.anim"
+    }
+  },
+  "knives_01": {
+    "avatar": "res://assets/battle/motion/knives_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/knives_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_01/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/knives_01/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_01/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_01/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_01/stdshoot3.anim"
+    }
+  },
+  "grenade_01": {
+    "avatar": "res://assets/battle/motion/grenade_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/grenade_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/grenade_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/grenade_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/grenade_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/grenade_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/grenade_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/grenade_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/grenade_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/grenade_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/grenade_01/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/grenade_01/stdchange.anim"
+    }
+  },
+  "rpg_01": {
+    "avatar": "res://assets/battle/motion/rpg_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/rpg_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/rpg_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/rpg_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/rpg_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/rpg_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/rpg_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/rpg_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/rpg_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/rpg_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/rpg_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/rpg_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/rpg_01/stdchange.anim"
+    }
+  },
+  "machinegun_01": {
+    "avatar": "res://assets/battle/motion/machinegun_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/machinegun_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/machinegun_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/machinegun_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/machinegun_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/machinegun_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/machinegun_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/machinegun_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/machinegun_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/machinegun_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/machinegun_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/machinegun_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/machinegun_01/stdchange.anim"
+    }
+  },
+  "grenadelauncher_01": {
+    "avatar": "res://assets/battle/motion/grenadelauncher_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/grenadelauncher_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/grenadelauncher_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/grenadelauncher_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/grenadelauncher_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/grenadelauncher_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/grenadelauncher_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/grenadelauncher_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/grenadelauncher_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/grenadelauncher_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/grenadelauncher_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/grenadelauncher_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/grenadelauncher_01/stdchange.anim"
+    }
+  },
+  "sprayer_01": {
+    "avatar": "res://assets/battle/motion/sprayer_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/sprayer_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/sprayer_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/sprayer_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/sprayer_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/sprayer_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/sprayer_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/sprayer_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/sprayer_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/sprayer_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/sprayer_01/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/sprayer_01/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/sprayer_01/stdchange.anim"
+    }
+  },
+  "crossbow_03": {
+    "avatar": "res://assets/battle/motion/crossbow_03/avatar.gltf",
+    "prop": "res://assets/battle/motion/crossbow_03/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/crossbow_03/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/crossbow_03/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/crossbow_03/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/crossbow_03/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/crossbow_03/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/crossbow_03/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/crossbow_03/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/crossbow_03/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/crossbow_03/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/crossbow_03/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/crossbow_03/stdchange.anim"
+    }
+  },
+  "smg_08": {
+    "avatar": "res://assets/battle/motion/smg_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/smg_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/smg_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/smg_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/smg_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/smg_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/smg_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/smg_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/smg_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/smg_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/smg_08/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/smg_08/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/smg_08/stdchange.anim"
+    }
+  },
+  "smg_09": {
+    "avatar": "res://assets/battle/motion/smg_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/smg_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/smg_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/smg_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/smg_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/smg_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/smg_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/smg_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/smg_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/smg_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/smg_09/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/smg_09/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/smg_09/stdchange.anim"
+    }
+  },
+  "shotgun_08": {
+    "avatar": "res://assets/battle/motion/shotgun_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/shotgun_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/shotgun_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/shotgun_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/shotgun_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/shotgun_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/shotgun_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/shotgun_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/shotgun_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/shotgun_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/shotgun_08/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/shotgun_08/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/shotgun_08/stdchange.anim"
+    }
+  },
+  "shotgun_09": {
+    "avatar": "res://assets/battle/motion/shotgun_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/shotgun_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/shotgun_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/shotgun_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/shotgun_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/shotgun_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/shotgun_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/shotgun_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/shotgun_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/shotgun_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/shotgun_09/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/shotgun_09/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/shotgun_09/stdchange.anim"
+    }
+  },
+  "bow_08": {
+    "avatar": "res://assets/battle/motion/bow_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/bow_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/bow_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/bow_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/bow_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/bow_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/bow_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/bow_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/bow_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/bow_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/bow_08/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/bow_08/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/bow_08/stdchange.anim"
+    }
+  },
+  "bow_09": {
+    "avatar": "res://assets/battle/motion/bow_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/bow_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/bow_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/bow_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/bow_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/bow_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/bow_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/bow_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/bow_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/bow_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/bow_09/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/bow_09/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/bow_09/stdchange.anim"
+    }
+  },
+  "pistol_08": {
+    "avatar": "res://assets/battle/motion/pistol_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/pistol_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/pistol_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/pistol_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/pistol_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/pistol_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/pistol_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/pistol_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/pistol_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/pistol_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/pistol_08/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/pistol_08/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/pistol_08/stdchange.anim"
+    }
+  },
+  "pistol_09": {
+    "avatar": "res://assets/battle/motion/pistol_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/pistol_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/pistol_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/pistol_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/pistol_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/pistol_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/pistol_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/pistol_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/pistol_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/pistol_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/pistol_09/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/pistol_09/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/pistol_09/stdchange.anim"
+    }
+  },
+  "sniperrifle_08": {
+    "avatar": "res://assets/battle/motion/sniperrifle_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/sniperrifle_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/sniperrifle_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/sniperrifle_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/sniperrifle_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/sniperrifle_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/sniperrifle_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/sniperrifle_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/sniperrifle_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/sniperrifle_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/sniperrifle_08/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/sniperrifle_08/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/sniperrifle_08/stdchange.anim"
+    }
+  },
+  "sniperrifle_09": {
+    "avatar": "res://assets/battle/motion/sniperrifle_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/sniperrifle_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/sniperrifle_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/sniperrifle_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/sniperrifle_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/sniperrifle_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/sniperrifle_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/sniperrifle_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/sniperrifle_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/sniperrifle_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/sniperrifle_09/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/sniperrifle_09/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/sniperrifle_09/stdchange.anim"
+    }
+  },
+  "knives_08": {
+    "avatar": "res://assets/battle/motion/knives_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/knives_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_08/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/knives_08/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_08/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_08/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_08/stdshoot3.anim"
+    }
+  },
+  "knives_09": {
+    "avatar": "res://assets/battle/motion/knives_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/knives_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_09/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/knives_09/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_09/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_09/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_09/stdshoot3.anim"
+    }
+  },
+  "knives_47": {
+    "avatar": "res://assets/battle/motion/knives_47/avatar.gltf",
+    "prop": "",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_47/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_47/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_47/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_47/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_47/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_47/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_47/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_47/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_47/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/knives_47/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_47/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_47/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_47/stdshoot3.anim"
+    }
+  },
+  "knives_sh01": {
+    "avatar": "res://assets/battle/motion/knives_sh01/avatar.gltf",
+    "prop": "res://assets/battle/motion/knives_sh01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_sh01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_sh01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_sh01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_sh01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_sh01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_sh01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_sh01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_sh01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_sh01/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/knives_sh01/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_sh01/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_sh01/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_sh01/stdshoot3.anim"
+    }
+  },
+  "knives_sh03": {
+    "avatar": "res://assets/battle/motion/knives_sh03/avatar.gltf",
+    "prop": "res://assets/battle/motion/knives_sh03/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_sh03/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_sh03/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_sh03/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_sh03/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_sh03/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_sh03/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_sh03/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_sh03/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_sh03/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/knives_sh03/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_sh03/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_sh03/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_sh03/stdshoot3.anim"
+    }
+  },
+  "knives_sh04": {
+    "avatar": "res://assets/battle/motion/knives_sh04/avatar.gltf",
+    "prop": "res://assets/battle/motion/knives_sh04/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_sh04/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_sh04/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_sh04/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_sh04/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_sh04/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_sh04/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_sh04/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_sh04/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_sh04/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/knives_sh04/stdchange_an.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_sh04/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_sh04/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_sh04/stdshoot3.anim"
+    }
+  },
+  "knives_sh05": {
+    "avatar": "res://assets/battle/motion/knives_sh05/avatar.gltf",
+    "prop": "res://assets/battle/motion/knives_sh05/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/knives_sh05/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/knives_sh05/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/knives_sh05/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/knives_sh05/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/knives_sh05/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/knives_sh05/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/knives_sh05/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/knives_sh05/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/knives_sh05/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/knives_01/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/knives_sh05/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/knives_sh05/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/knives_sh05/stdshoot3.anim"
+    }
+  },
+  "grenade_08": {
+    "avatar": "res://assets/battle/motion/grenade_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/grenade_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/grenade_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/grenade_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/grenade_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/grenade_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/grenade_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/grenade_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/grenade_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/grenade_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/grenade_08/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/grenade_08/stdchange.anim"
+    }
+  },
+  "grenade_09": {
+    "avatar": "res://assets/battle/motion/grenade_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/grenade_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/grenade_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/grenade_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/grenade_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/grenade_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/grenade_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/grenade_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/grenade_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/grenade_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/grenade_09/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/grenade_09/stdchange.anim"
+    }
+  },
+  "grenade_49": {
+    "avatar": "res://assets/battle/motion/grenade_49/avatar.gltf",
+    "prop": "res://assets/battle/motion/grenade_49/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/grenade_49/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/grenade_49/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/grenade_49/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/grenade_49/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/grenade_49/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/grenade_49/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/grenade_49/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/grenade_49/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/grenade_49/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/grenade_49/stdchange.anim"
+    }
+  },
+  "grenade_50": {
+    "avatar": "res://assets/battle/motion/grenade_50/avatar.gltf",
+    "prop": "res://assets/battle/motion/grenade_50/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/grenade_50/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/grenade_50/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/grenade_50/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/grenade_50/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/grenade_50/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/grenade_50/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/grenade_50/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/grenade_50/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/grenade_50/stdshoot.anim",
+      "switch": "animation/character/thirdperson/male/grenade_50/stdchange.anim"
+    }
+  },
+  "rpg_08": {
+    "avatar": "res://assets/battle/motion/rpg_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/rpg_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/rpg_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/rpg_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/rpg_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/rpg_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/rpg_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/rpg_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/rpg_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/rpg_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/rpg_08/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/rpg_08/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/rpg_08/stdchange.anim"
+    }
+  },
+  "rpg_09": {
+    "avatar": "res://assets/battle/motion/rpg_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/rpg_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/rpg_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/rpg_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/rpg_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/rpg_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/rpg_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/rpg_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/rpg_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/rpg_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/rpg_09/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/rpg_09/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/rpg_09/stdchange.anim"
+    }
+  },
+  "machinegun_08": {
+    "avatar": "res://assets/battle/motion/machinegun_08/avatar.gltf",
+    "prop": "res://assets/battle/motion/machinegun_08/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/machinegun_08/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/machinegun_08/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/machinegun_08/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/machinegun_08/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/machinegun_08/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/machinegun_08/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/machinegun_08/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/machinegun_08/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/machinegun_08/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/machinegun_08/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/machinegun_08/stdchange.anim"
+    }
+  },
+  "machinegun_09": {
+    "avatar": "res://assets/battle/motion/machinegun_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/machinegun_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/machinegun_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/machinegun_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/machinegun_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/machinegun_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/machinegun_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/machinegun_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/machinegun_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/machinegun_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/machinegun_09/stdshoot.anim",
+      "reload": "animation/character/thirdperson/male/machinegun_09/stdreload.anim",
+      "switch": "animation/character/thirdperson/male/machinegun_09/stdchange.anim"
+    }
+  },
+  "shield_01": {
+    "avatar": "res://assets/battle/motion/shield_01/avatar.gltf",
+    "prop": "res://assets/battle/motion/shield_01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/shield_01/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/shield_01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/shield_01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/shield_01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/shield_01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/shield_01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/shield_01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/shield_01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/shield_01/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/shield_01/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/shield_01/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/shield_01/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/shield_01/stdshoot3.anim"
+    }
+  },
+  "shield_09": {
+    "avatar": "res://assets/battle/motion/shield_09/avatar.gltf",
+    "prop": "res://assets/battle/motion/shield_09/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/shield_09/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/shield_09/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/shield_09/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/shield_09/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/shield_09/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/shield_09/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/shield_09/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/shield_09/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/shield_09/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/shield_09/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/shield_09/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/shield_09/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/shield_09/stdshoot3.anim"
+    }
+  },
+  "shield_47": {
+    "avatar": "res://assets/battle/motion/shield_47/avatar.gltf",
+    "prop": "res://assets/battle/motion/shield_47/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/shield_47/stdweaponidle.anim",
+      "aim_idle": "animation/character/thirdperson/male/shield_47/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/shield_47/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/shield_47/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/shield_47/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/shield_47/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/shield_47/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/shield_47/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/shield_47/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/shield_47/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/shield_47/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/shield_47/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/shield_47/stdshoot3.anim"
+    }
+  },
+  "stick_sh01": {
+    "avatar": "res://assets/battle/motion/stick_sh01/avatar.gltf",
+    "prop": "res://assets/battle/motion/stick_sh01/prop.gltf",
+    "sources": {
+      "idle": "animation/character/thirdperson/male/stick_sh01/stdidlemenu.anim",
+      "aim_idle": "animation/character/thirdperson/male/stick_sh01/stdidle.anim",
+      "forward": "animation/character/thirdperson/male/stick_sh01/stdrunforward.anim",
+      "back": "animation/character/thirdperson/male/stick_sh01/stdrunback.anim",
+      "left": "animation/character/thirdperson/male/stick_sh01/stdrunleft.anim",
+      "right": "animation/character/thirdperson/male/stick_sh01/stdrunright.anim",
+      "jump": "animation/character/thirdperson/male/stick_sh01/stdjumpup.anim",
+      "fall": "animation/character/thirdperson/male/stick_sh01/stdjumpdown.anim",
+      "shoot": "animation/character/thirdperson/male/stick_sh01/stdshoot1.anim",
+      "switch": "animation/character/thirdperson/male/knives_01/stdchange.anim",
+      "melee_1": "animation/character/thirdperson/male/stick_sh01/stdshoot1.anim",
+      "melee_2": "animation/character/thirdperson/male/stick_sh01/stdshoot2.anim",
+      "melee_3": "animation/character/thirdperson/male/stick_sh01/stdshoot3.anim"
+    }
+  }
+}

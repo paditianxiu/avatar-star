@@ -1,0 +1,232 @@
+{
+  "initial_points": 15,
+  "max_level": 5,
+  "classes": {
+    "guardian": [
+      {
+        "id": "cure",
+        "class": "guardian",
+        "name": "战地医疗",
+        "active": true,
+        "sort_order": 0,
+        "icon": "res://assets/lobby/skills/cure.png",
+        "disabled_icon": "res://assets/lobby/skills/cure_disabled.png",
+        "description": "立刻治疗自己和周围队友。"
+      },
+      {
+        "id": "shock",
+        "class": "guardian",
+        "name": "冲击波",
+        "active": true,
+        "sort_order": 1,
+        "icon": "res://assets/lobby/skills/shock.png",
+        "disabled_icon": "res://assets/lobby/skills/shock_disabled.png",
+        "description": "瞬间释放能量,将附近的敌人击退。"
+      },
+      {
+        "id": "vitals",
+        "class": "guardian",
+        "name": "要害",
+        "active": false,
+        "sort_order": 2,
+        "icon": "res://assets/lobby/skills/vitals.png",
+        "disabled_icon": "res://assets/lobby/skills/vitals_disabled.png",
+        "description": "因对人体结构的了解,护卫兵使用\"步枪\"有一定几率命中敌人要害,使敌人立刻陷入\"虚弱\"状态。\"虚弱\"会让敌人承受更多的伤害。\n（将\"步枪\"类武器拖入快捷栏,才能使用该技能。）"
+      },
+      {
+        "id": "rain",
+        "class": "guardian",
+        "name": "箭雨",
+        "active": true,
+        "sort_order": 3,
+        "icon": "res://assets/lobby/skills/rain.png",
+        "disabled_icon": "res://assets/lobby/skills/rain_disabled.png",
+        "description": "迅速射出若干箭矢。\n（将\"弓\"类武器拖入快捷栏,才能使用该技能。）"
+      },
+      {
+        "id": "energy",
+        "class": "guardian",
+        "name": "活力振荡器",
+        "active": true,
+        "sort_order": 4,
+        "icon": "res://assets/lobby/skills/energy.png",
+        "disabled_icon": "res://assets/lobby/skills/energy_disabled.png",
+        "description": "抛射出一台\"活力振荡器\",散发出治疗脉冲,持续治疗周围队友。\"活力振荡器\"只会受到枪弹和僵尸的伤害,对其它伤害免疫。"
+      }
+    ],
+    "assassin": [
+      {
+        "id": "latent",
+        "class": "assassin",
+        "name": "隐身",
+        "active": true,
+        "sort_order": 0,
+        "icon": "res://assets/lobby/skills/latent.png",
+        "disabled_icon": "res://assets/lobby/skills/latent_disabled.png",
+        "description": "隐形一段时间,与敌人距离太近会被察觉,施展技能或使用武器会脱离隐身状态。"
+      },
+      {
+        "id": "piercing",
+        "class": "assassin",
+        "name": "致命打击",
+        "active": false,
+        "sort_order": 1,
+        "icon": "res://assets/lobby/skills/piercing.png",
+        "disabled_icon": "res://assets/lobby/skills/piercing_disabled.png",
+        "description": "用\"狙击枪\"瞄准敌人的弱点给出致命一击,提高\"暴击率\"和\"暴击伤害\"。\n（将\"狙击枪\"类武器拖入快捷栏,才能使用该技能。）"
+      },
+      {
+        "id": "poison",
+        "class": "assassin",
+        "name": "毒刃",
+        "active": false,
+        "sort_order": 2,
+        "icon": "res://assets/lobby/skills/poison.png",
+        "disabled_icon": "res://assets/lobby/skills/poison_disabled.png",
+        "description": "在兵刃上涂毒，有一定几率使敌人中毒后造成持续伤害（持续12秒）。学习\"毒刃\"技能也会增加一定的抗毒能力，破甲属性会额外增加\"毒刃\"伤害。\n（将\"刀\"类武器拖入快捷栏，才能使用该技能。）"
+      },
+      {
+        "id": "spurt",
+        "class": "assassin",
+        "name": "冲刺",
+        "active": true,
+        "sort_order": 3,
+        "icon": "res://assets/lobby/skills/spurt.png",
+        "disabled_icon": "res://assets/lobby/skills/spurt_disabled.png",
+        "description": "瞬间举刀前冲,冲刺路线上所有敌人都会受到伤害。之后仍然保持高速奔跑,并逐渐回复正常。如果学习\"毒刃\"技能,冲刺会100%使目标中毒。\n（将\"刀\"类武器拖入快捷栏,才能使用该技能。）"
+      },
+      {
+        "id": "snare",
+        "class": "assassin",
+        "name": "陷阱",
+        "active": true,
+        "sort_order": 4,
+        "icon": "res://assets/lobby/skills/snare.png",
+        "disabled_icon": "res://assets/lobby/skills/snare_disabled.png",
+        "description": "抛出爆炸装置，当敌人靠近时触发。对一定范围内的所有敌人造成伤害，破甲属性会额外增加陷阱伤害。"
+      }
+    ],
+    "gunner": [
+      {
+        "id": "shield",
+        "class": "gunner",
+        "name": "防护罩",
+        "active": true,
+        "sort_order": 0,
+        "icon": "res://assets/lobby/skills/shield.png",
+        "disabled_icon": "res://assets/lobby/skills/shield_disabled.png",
+        "description": "同时让自己和周围队友身上笼罩着能量场，免受一定伤害。重装兵的血量越高，防御量越高。"
+      },
+      {
+        "id": "gallop",
+        "class": "gunner",
+        "name": "飞毛腿",
+        "active": true,
+        "sort_order": 1,
+        "icon": "res://assets/lobby/skills/gallop.png",
+        "disabled_icon": "res://assets/lobby/skills/gallop_disabled.png",
+        "description": "使自己和周围队友奔跑速度提升。"
+      },
+      {
+        "id": "tenacity",
+        "class": "gunner",
+        "name": "坚韧",
+        "active": false,
+        "sort_order": 2,
+        "icon": "res://assets/lobby/skills/tenacity.png",
+        "disabled_icon": "res://assets/lobby/skills/tenacity_disabled.png",
+        "description": "降低\"重装兵\"所承受的伤害。当\"重装兵\"的生命值低于50%时,会\"唤醒\"自己的意志力,持续恢复生命值,直到生命值大于等于50%。"
+      },
+      {
+        "id": "heavy",
+        "class": "gunner",
+        "name": "狂暴火力",
+        "active": false,
+        "sort_order": 3,
+        "icon": "res://assets/lobby/skills/heavy.png",
+        "disabled_icon": "res://assets/lobby/skills/heavy_disabled.png",
+        "description": "提升机关枪射速,射速提升使震动频率提高,因此会降低机关枪的精准度。\n（将\"机关枪\"类武器拖入快捷栏,才能使用该技能。）"
+      },
+      {
+        "id": "transfer",
+        "class": "gunner",
+        "name": "伤害转移",
+        "active": false,
+        "sort_order": 4,
+        "icon": "res://assets/lobby/skills/transfer.png",
+        "disabled_icon": "res://assets/lobby/skills/transfer_disabled.png",
+        "description": "将受到的伤害（还包括\"防护罩\"吸收的伤害和盾牌抵挡的伤害）转化成能量储存起来。能量存满后,如果敌人接近你,会自动将所有能量释放到周围敌人身上,造成一定伤害。重装兵的血量越高，所释放的伤害越高。"
+      }
+    ],
+    "biochemist": [
+      {
+        "id": "conduction",
+        "class": "biochemist",
+        "name": "生命传导",
+        "active": true,
+        "sort_order": 0,
+        "icon": "res://assets/lobby/skills/conduction.png",
+        "disabled_icon": "res://assets/lobby/skills/conduction_disabled.png",
+        "description": "消耗自身一定生命值，按比例治疗一定范围内当前生命值最低的受伤队友。同时你会得到一个“活力增量”的效果，让你在一定时间内，受到治疗时更高效的恢复生命。"
+      },
+      {
+        "id": "suckblood",
+        "class": "biochemist",
+        "name": "生命抽取",
+        "active": false,
+        "sort_order": 1,
+        "icon": "res://assets/lobby/skills/suckblood.png",
+        "disabled_icon": "res://assets/lobby/skills/suckblood_disabled.png",
+        "description": "当使用“弩”命中敌方目标时，弩所射出的针筒会抽取目标的生命，并传播给生化专家自己。传播生命量为弩所造成伤害的一定百分比。抽取生命后有一定概率使目标变成“生命傀儡”，当傀儡受到攻击流失生命时，其中部分生命会被生化专家回收并补充自己的生命值。使用条件：快捷栏中装备“弩”。"
+      },
+      {
+        "id": "plague",
+        "class": "biochemist",
+        "name": "瘟疫传播",
+        "active": false,
+        "sort_order": 2,
+        "icon": "res://assets/lobby/skills/plague.png",
+        "disabled_icon": "res://assets/lobby/skills/plague_disabled.png",
+        "description": "受到生化专家“喷雾器”伤害的目标，有一定概率感染瘟疫，感染瘟疫的目标会持续受到伤害，并间歇性传染给一定范围内的友方玩家。只有将自己生命值补满才会彻底治愈。“活力”属性会提高瘟疫的伤害。\n使用条件：快捷栏中装备“喷雾器”。"
+      },
+      {
+        "id": "gasbomb",
+        "class": "biochemist",
+        "name": "毒气弹",
+        "active": false,
+        "sort_order": 3,
+        "icon": "res://assets/lobby/skills/gasbomb.png",
+        "disabled_icon": "res://assets/lobby/skills/gasbomb_disabled.png",
+        "description": "使榴弹发射器的榴弹更换为毒气弹。毒气弹爆炸后会产生一定范围的毒雾（该范围与榴弹爆炸范围一致），接触到毒雾的敌人一定概率会中毒，造成持续伤害(持续12秒）。“活力”属性会提高中毒的伤害。\n使用条件：快捷栏中装备“榴弹发射器”。"
+      },
+      {
+        "id": "overreaction",
+        "class": "biochemist",
+        "name": "过激反应",
+        "active": true,
+        "sort_order": 4,
+        "icon": "res://assets/lobby/skills/overreaction.png",
+        "disabled_icon": "res://assets/lobby/skills/overreaction_disabled.png",
+        "description": "“生化专家”向自己体内注射一种浓缩的生物毒素，每当受到敌人的攻击并受伤时，就会过量分泌肾上腺素，做出过激反应，一定时间内奔跑速度加快，生命上限有一定比例的提升。注射毒素如果超出安全剂量，神经系统受到刺激而狂躁不安，无法使用武器并不顾一切的挥舞双手，毒素通过汗腺渗出体外，手臂接触到敌人就会感染目标。使目标变成“生命傀儡”同时随机感染“瘟疫”和“中毒”效果。（效果分别等同于激活后的生命抽取、瘟疫传播、毒气弹的技能效果。）"
+      }
+    ]
+  },
+  "dungeon": [
+    {
+      "id": "defenseup",
+      "name": "超耐磨-铁壁防御",
+      "active": false,
+      "icon": "res://assets/lobby/skills/defenseup.png",
+      "disabled_icon": "res://assets/lobby/skills/defenseup_disabled.png",
+      "description": "该技能会在\"重伤\"状态下触发，减少受到的所有伤害，直到脱离\"重伤\"状态。\n(任何角色在生命值低于30%情况下都会进入\"重伤\"状态，通常会受到额外伤害。)"
+    },
+    {
+      "id": "firehurt",
+      "name": "超耐热-炼狱燃烧",
+      "active": false,
+      "icon": "res://assets/lobby/skills/firehurt.png",
+      "disabled_icon": "res://assets/lobby/skills/firehurt_disabled.png",
+      "description": "生命值低于30%情况下，所有武器伤害提升，直到生命值恢复至30%以上，该buff消失。触发时进入自身一定范围内的敌方玩家会被施加持续失血的效果，持续一定时间。"
+    }
+  ]
+}

@@ -1,0 +1,2422 @@
+{
+  "smg_01": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_02": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_03": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_04": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_05": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_06": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_07": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_08": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_09": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_10": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_11": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_12": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_13": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_14": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_15": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_16": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_17": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_20": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_21": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_22": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_23": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_24": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_26": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_27": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_28": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_29": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_30": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_31": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_32": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_33": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_34": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_36": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_38": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_39": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_40": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_41": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_42": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_44": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_45": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_46": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "smg_51": {
+    "swap": "res://assets/battle/smg_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_smg_1b.wav",
+    "source_sound_name": "smg"
+  },
+  "shotgun_01": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_02": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_03": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_04": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_05": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_06": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_07": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_08": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_09": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_10": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_11": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_12": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_13": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_14": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_15": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_16": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_17": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_20": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_21": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_26": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_27": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_28": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_30": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_31": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_33": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_34": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_36": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_38": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_39": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_40": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_41": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_42": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_44": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "shotgun_45": {
+    "swap": "res://assets/battle/shotgun_swap_mono.wav",
+    "reload": "res://assets/battle/reload_guardian_shotgun.wav",
+    "source_sound_name": "shotgun"
+  },
+  "bow_01": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_02": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_03": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_04": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_05": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_06": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_07": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_08": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_09": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_10": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_11": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_12": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_13": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_14": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_15": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_16": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_17": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_20": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_21": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_22": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_25": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_26": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_27": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_28": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_29": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_30": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_31": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_32": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_33": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_34": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_35": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_36": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_38": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_39": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_40": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_41": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_42": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_43": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_44": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_45": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "bow_47": {
+    "swap": "res://assets/battle/bow_swap.wav",
+    "reload": "",
+    "source_sound_name": "bow"
+  },
+  "pistol_01": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_02": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_03": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_04": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_05": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_06": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_07": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_08": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_09": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_10": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_11": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_12": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_13": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_14": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_15": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_16": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_17": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_20": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_21": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_26": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_27": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_28": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_30": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_31": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_33": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_34": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_36": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_38": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_39": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_40": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_41": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_42": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_44": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "pistol_45": {
+    "swap": "res://assets/battle/pistol_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_pistol_1a.wav",
+    "source_sound_name": "pistol"
+  },
+  "sniperrifle_01": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_02": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_03": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_04": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_05": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_06": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_07": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_08": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_09": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_10": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_11": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_12": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_13": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_14": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_15": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_16": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_17": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_20": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_21": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_22": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_23": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_24": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_26": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_27": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_28": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_29": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_30": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_31": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_32": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_33": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_34": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_36": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_38": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_39": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_40": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_41": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_42": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_44": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_45": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_46": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "sniperrifle_51": {
+    "swap": "res://assets/battle/sniper_swap_mono.wav",
+    "reload": "res://assets/battle/reload_ranger_sniper_1a.wav",
+    "source_sound_name": "sniperrifle"
+  },
+  "knives_01": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_02": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_03": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_04": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_05": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_06": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_07": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_08": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_09": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_10": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_11": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_12": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_13": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_14": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_15": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_16": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_17": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_20": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_21": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_22": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_25": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_26": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_27": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_28": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_29": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_30": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_31": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_32": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_33": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_34": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_35": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_36": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_38": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_39": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_40": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_41": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_42": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_43": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_44": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_45": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_47": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_sh01": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  },
+  "knives_sh02": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "knives_sh03": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "knives_sh04": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "knives_sh05": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "werewolf"
+  },
+  "knives_sh06": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "werewolf"
+  },
+  "grenade_01": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_02": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_05": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_08": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_09": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_10": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_101": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_102": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_103": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_11": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_13": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_15": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_21": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_22": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_26": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_27": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_28": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_29": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_30": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_31": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_33": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_34": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_36": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_38": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_39": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_40": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_41": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_42": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_43": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_44": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_45": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_49": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "grenade_50": {
+    "swap": "res://assets/battle/grenade_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "grenade"
+  },
+  "rpg_01": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_02": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_03": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_04": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_05": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_06": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_07": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_08": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_09": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_10": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_11": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_12": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_13": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_14": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_15": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_16": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_17": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_20": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_21": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_22": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_25": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_26": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_27": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_28": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_29": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_30": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_31": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_33": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_34": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_35": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_36": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_38": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_39": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_40": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_41": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_42": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_43": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_44": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "rpg_45": {
+    "swap": "res://assets/battle/rocket_swap_sh_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_rpg_1a.wav",
+    "source_sound_name": "rpg"
+  },
+  "machinegun_01": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_02": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_03": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_04": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_05": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_06": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_07": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_08": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_09": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_10": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_11": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_12": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_13": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_14": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_15": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_16": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_17": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_20": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_21": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_22": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_23": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_24": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_26": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_27": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_28": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_29": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_30": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_31": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_32": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_33": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_34": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_36": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_38": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_39": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_40": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_41": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_42": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_44": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_45": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_46": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "machinegun_51": {
+    "swap": "res://assets/battle/machine_swap_mono.wav",
+    "reload": "res://assets/battle/reload_heavy_mg_1a.wav",
+    "source_sound_name": "machinegun"
+  },
+  "grenadelauncher_01": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_02": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_03": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_04": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_05": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_06": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_07": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_08": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_12": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_13": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_14": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_15": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_16": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_21": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_22": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_24": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_26": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_27": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_28": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_29": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_31": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_32": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_33": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_34": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_36": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_38": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_39": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_40": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_41": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_42": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_44": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_45": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_46": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "grenadelauncher_51": {
+    "swap": "res://assets/battle/sb-at_grenlauncher-swap.wav",
+    "reload": "res://assets/battle/sb-at_grenlauncher-reload.wav",
+    "source_sound_name": "grenadelauncher"
+  },
+  "sprayer_01": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_02": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_03": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_04": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_05": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_06": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer_06"
+  },
+  "sprayer_07": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_08": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_12": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_13": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_14": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_15": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_16": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_21": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_26": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_27": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_28": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_31": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_33": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_34": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_36": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_38": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_39": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_40": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_41": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_42": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_44": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "sprayer_45": {
+    "swap": "res://assets/battle/sb-at_sprayer-swap.wav",
+    "reload": "res://assets/battle/sb-at_sprayer-reload.wav",
+    "source_sound_name": "sprayer"
+  },
+  "crossbow_01": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_02": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_03": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_04": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_05": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_06": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_07": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_08": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_12": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_13": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_14": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_15": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_16": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_21": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_22": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_26": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_27": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_28": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_29": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_31": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_32": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_33": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_34": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_35": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_36": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_38": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_39": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_40": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_41": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_42": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_43": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_44": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_45": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "crossbow_47": {
+    "swap": "res://assets/battle/sb-at_crossbow-swap.wav",
+    "reload": "",
+    "source_sound_name": "crossbow"
+  },
+  "shield_01": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_02": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_03": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_04": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_05": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_06": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_07": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_08": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_09": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_10": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_11": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_12": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_13": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_14": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_15": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_16": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_17": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_20": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_21": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_26": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_27": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_28": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_30": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_31": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_32": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_33": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_34": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_36": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_38": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_39": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_40": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_41": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_42": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_44": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_45": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "shield_47": {
+    "swap": "res://assets/battle/shield_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "shield"
+  },
+  "stick_sh01": {
+    "swap": "res://assets/battle/knife_swap_mono.wav",
+    "reload": "",
+    "source_sound_name": "knives"
+  }
+}
